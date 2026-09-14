@@ -43,3 +43,4 @@ MANIFEST
 dataset/
 results/
 *.csv
+.venv
