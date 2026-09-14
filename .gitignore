@@ -1,8 +1,45 @@
+# --- Python ---
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
-.venv/
+*.py[cod]
+*$py.class
+*.so
+.Python
 env/
-results/figures/*.png
-results/tables/*.csv
-results/csv/*.csv
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+s3cache/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# --- IDEs & Editor (VS Code / PyCharm) ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- Dati e Risultati (Dataset pesanti e output locali) ---
+# Se i dataset originali sono molto grandi (gigabyte), è meglio non caricarli su GitHub.
+# Se invece sono piccoli CSV di pochi KB, puoi anche decidere di lasciarli tracciare.
+dataset/
+results/
+*.csv
