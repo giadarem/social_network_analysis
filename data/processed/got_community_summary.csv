@@ -1,0 +1,21 @@
+misura,valore
+Risoluzione gamma selezionata,0.5
+Ampiezza del plateau di risoluzione,0.4-0.6
+Louvain: n comunita,6
+Louvain: modularita,0.5119
+Q media modello nullo,0.218
+z-score della modularita,4.4
+p empirico modularita,0.0099
+Stabilita media dei nodi (50 semi),0.954
+Leiden: n comunita,6
+Leiden: modularita,0.5105
+ARI Louvain vs Leiden,0.94
+NMI Louvain vs Leiden,0.938
+ARI scena vs finestra15,0.755
+NMI scena vs finestra15,0.752
+Personaggi con casata nota,136
+ARI comunita vs casata,0.059
+NMI comunita vs casata,0.358
+z-score NMI comunita vs casata,9.2
+p empirico NMI comunita vs casata,0.001
+Rapporto peso inter/intra casata,3.522

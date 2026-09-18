@@ -1,0 +1,8 @@
+misura,valore
+k_min selezionato (min KS),11.0
+esponente alpha stimato,2.234
+distanza KS,0.0621
+nodi nella coda,125.0
+CV del grado osservato,1.494
+CV del grado atteso (Erdos-Renyi),0.298
+rapporto CV osservato/casuale,5.02

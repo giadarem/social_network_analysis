@@ -1,0 +1,11 @@
+Conclusione verificata,Che cosa e' stato cambiato,Esito
+Classifica di Degree,Unita' di relazione: scena → finestra di 15 parole,"Spearman 0.87, 9/10 dei primi 10 in comune"
+Classifica di Closeness,Unita' di relazione: scena → finestra di 15 parole,"Spearman 0.73, 9/10 dei primi 10 in comune"
+Classifica di Betweenness,Unita' di relazione: scena → finestra di 15 parole,"Spearman 0.70, 8/10 dei primi 10 in comune"
+Classifica di Eigenvector,Unita' di relazione: scena → finestra di 15 parole,"Spearman 0.81, 8/10 dei primi 10 in comune"
+Classifica di PageRank,Unita' di relazione: scena → finestra di 15 parole,"Spearman 0.81, 8/10 dei primi 10 in comune"
+Partizione in comunita',Algoritmo di community detection: Louvain → Leiden,NMI = 0.94
+Partizione in comunita',Unita' di relazione: scena → finestra di 15 parole,NMI = 0.75
+Esistenza della struttura a comunita',Confronto con 100 reti a gradi conservati,z = 4 deviazioni standard sopra il nullo
+Numero di comunita',Risoluzione gamma esplorata su tutto l'intervallo,"partizione stabile (NMI ≥ 0,9) per gamma fra 0.4 e 2.0"
+Fragilita' agli attacchi mirati,Rete rimescolata a gradi conservati,R osservato 0.108 contro 0.184: differenza contenuta

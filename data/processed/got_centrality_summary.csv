@@ -1,0 +1,9 @@
+misura,valore
+Nodi analizzati (componente principale),461.0
+Nodi esclusi dalla rete completa,0.0
+Correlazione Spearman degree-pagerank,0.916
+Correlazione Spearman degree-betweenness,0.691
+Correlazione Spearman eigenvector-pagerank,0.768
+Jaccard primi 10 degree-pagerank,0.667
+Personaggi stabili nei primi 10 (bootstrap >= 95%),7.0
+Spearman minima fra i due modelli di rete,0.698

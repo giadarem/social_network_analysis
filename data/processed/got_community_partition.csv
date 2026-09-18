@@ -1,0 +1,462 @@
+personaggio,comunita_louvain,comunita_leiden,casata,stabilita
+Addam Marbrand,0,0,Marbrand,0.9859259259259261
+Kevan Lannister,0,0,Lannister,0.9859259259259259
+Leo Lefford,0,0,Lefford,0.9859259259259259
+Tyrion Lannister,0,0,Lannister,0.9859259259259261
+Tywin Lannister,0,0,Lannister,0.9859259259259261
+Adrack Humble,1,1,Unknown,0.98
+Ralf Kenning,1,1,Unknown,0.98
+Ramsay Bolton,1,1,Bolton,0.9800000000000001
+Theon Greyjoy,1,1,Greyjoy,0.98
+Aemon,2,2,Targaryen,0.964047619047619
+Alliser Thorne,2,2,Unknown,0.964047619047619
+Gilly,2,2,Free Folk,0.964047619047619
+Janos Slynt,2,2,Unknown,0.964047619047619
+Jeor Mormont,2,2,Mormont,0.964047619047619
+Jon Snow,2,2,Stark,0.964047619047619
+Mallister supporter,2,2,Unknown,0.964047619047619
+Othell Yarwyck,2,2,Unknown,0.964047619047619
+Pypar,2,2,Unknown,0.964047619047619
+Samwell Tarly,2,2,Tarly,0.964047619047619
+Tormund,2,2,Free Folk,0.964047619047619
+Aeron Greyjoy,1,1,Greyjoy,0.9621052631578952
+Euron Greyjoy,1,0,Greyjoy,0.698526315789474
+Ironborn #1,1,1,Unknown,0.9621052631578952
+Ironborn #3,1,1,Unknown,0.9621052631578952
+Yara Greyjoy,1,1,Greyjoy,0.98
+Aerys II Targaryen,1,1,Targaryen,0.9800000000000001
+Benjen Stark,1,1,Stark,0.98
+Brandon Stark,1,1,Stark,0.9800000000000001
+Eddard Stark,0,0,Stark,0.9859259259259259
+Meera Reed,1,1,Unknown,0.98
+Aggo,4,4,Unknown,1.0
+Daario Naharis,4,4,Unknown,1.0
+Daenerys Targaryen,4,4,Targaryen,1.0
+Jorah Mormont,4,4,Mormont,1.0
+Moro,4,4,Unknown,1.0
+Moro's bloodrider #1,4,4,Unknown,1.0
+Moro's bloodrider #2,4,4,Unknown,1.0
+Moro's wife #1,4,4,Unknown,1.0
+Moro's wife #2,4,4,Unknown,1.0
+Qhono,4,4,Unknown,1.0
+Black Brother #2,2,2,Unknown,0.964047619047619
+Black Brother #3,2,2,Unknown,0.964047619047619
+Bowen Marsh,2,2,Unknown,0.964047619047619
+Davos Seaworth,2,2,Seaworth,0.964047619047619
+Eddison Tollett,2,2,Unknown,0.964047619047619
+Endrew Tarth,2,2,Unknown,0.964047619047619
+Grenn,2,2,Unknown,0.964047619047619
+Jaremy Rykker,2,2,Unknown,0.964047619047619
+Locke,2,2,Unknown,0.839047619047619
+Loyal Night's Watch man #1,2,2,Unknown,0.964047619047619
+Loyal Night's Watch man #2,2,2,Unknown,0.964047619047619
+Melisandre,2,2,Unknown,0.964047619047619
+Night's Watch Officer,2,2,Unknown,0.964047619047619
+Night's Watch man #1,2,2,Unknown,0.9640476190476193
+Night's Watch man #2,2,2,Unknown,0.964047619047619
+Night's Watch officer #2,2,2,Unknown,0.964047619047619
+Olly,2,2,Unknown,0.964047619047619
+Rast,2,2,Unknown,0.964047619047619
+Stannis Baratheon,2,2,Baratheon,0.964047619047619
+Alton Lannister,1,1,Lannister,0.98
+Cersei Lannister,0,0,Lannister,0.9859259259259261
+Jaime Lannister,0,0,Lannister,0.9859259259259259
+Petyr Baelish,0,0,Unknown,0.9859259259259259
+Pycelle,0,0,Unknown,0.9859259259259261
+Rickard Karstark,1,1,Karstark,0.9800000000000001
+Robb Stark,1,1,Stark,0.9800000000000001
+Rodrik Cassel,1,1,Cassel,0.98
+Roose Bolton,1,1,Bolton,0.98
+Talisa Maegyr,1,1,Unknown,0.98
+Torrhen Karstark,1,1,Karstark,0.9612631578947374
+Varys,0,0,Unknown,0.9859259259259261
+Alys Karstark,2,0,Karstark,0.5816666666666669
+Lyanna Mormont,2,0,Mormont,0.5816666666666668
+Robett Glover,2,0,Glover,0.5816666666666669
+Sansa Stark,0,0,Stark,0.9859259259259259
+Yohn Royce,0,0,Royce,0.8920000000000001
+Amory Lorch,3,3,Unknown,0.9449350649350649
+Arya Stark,3,3,Stark,0.9449350649350649
+Hot Pie,3,3,Unknown,0.9449350649350649
+Jaqen H'ghar,3,3,Unknown,0.944935064935065
+Lannister Captain,3,3,Lannister,0.9449350649350649
+Lommy,3,3,Unknown,0.9449350649350649
+Melee Herald,3,3,Unknown,0.9449350649350649
+Polliver,3,3,Unknown,0.9449350649350649
+Reginald Lannister,3,3,Lannister,0.9449350649350649
+Rorge,3,3,Unknown,0.9449350649350649
+Yoren,3,3,Unknown,0.9449350649350649
+Anguy,3,3,Unknown,0.9449350649350649
+Beric Dondarrion,3,3,Dondarrion,0.9449350649350649
+Gendry,3,3,Unknown,0.9449350649350649
+Sandor Clegane,3,3,Clegane,0.944935064935065
+Thoros,3,3,Unknown,0.9449350649350649
+Anya Waynwood,0,0,Waynwood,0.9859259259259261
+Vance Corbray,0,0,Corbray,0.9859259259259261
+Archmaester (Eastwatch),2,2,Unknown,0.964047619047619
+Ebrose,2,2,Unknown,0.964047619047619
+Sandhu,2,2,Unknown,0.964047619047619
+Areo Hotah,0,0,Unknown,0.9859259259259261
+Bronn,0,0,Unknown,0.9859259259259261
+Doran Martell,0,0,Martell,0.9859259259259261
+Ellaria Sand,0,0,Unknown,0.9859259259259261
+Myrcella Baratheon,0,0,Baratheon,0.9859259259259259
+Nymeria Sand,0,0,Unknown,0.9859259259259261
+Obara Sand,0,0,Unknown,0.9859259259259261
+Trystane Martell,0,0,Martell,0.9859259259259261
+Tyene Sand,0,0,Unknown,0.9859259259259261
+Armeca,3,3,Unknown,0.9449350649350649
+Singing Lannister soldier,3,3,Lannister,0.9449350649350649
+Arthur Dayne,1,1,Unknown,0.98
+The three-eyed raven,1,1,Unknown,0.98
+Bianca,3,3,Unknown,0.8781818181818183
+Bobono,3,3,Unknown,0.8781818181818183
+Braavosi Captain,3,3,Unknown,0.9449350649350649
+Brienne of Tarth,0,0,Unknown,0.9859259259259261
+Brusco,3,3,Unknown,0.8763636363636365
+Camello,3,3,Unknown,0.8781818181818183
+Catelyn Stark,1,1,Stark,0.98
+Clarenzo,3,3,Unknown,0.8781818181818184
+Crossroads Inn patron #1,3,3,Unknown,0.9449350649350649
+Crossroads Inn patron #2,3,3,Unknown,0.9449350649350649
+Despondent man,3,3,Unknown,0.944935064935065
+Donnel Waynwood,3,3,Waynwood,0.7838961038961041
+Dying man,3,3,Unknown,0.944935064935065
+Eddie,3,3,Unknown,0.944935064935065
+Edmure Tully,1,1,Tully,0.9800000000000001
+Farmer,3,3,Unknown,0.9449350649350649
+Frey Soldier #1,3,3,Frey,0.9449350649350649
+Frey Soldier #2,3,3,Frey,0.9449350649350649
+Geoff,3,3,Unknown,0.9449350649350649
+Ghita,3,3,Unknown,0.9272727272727277
+Gold Cloak #3,3,3,Unknown,0.9449350649350649
+Goldcloak #1,3,3,Unknown,0.9449350649350649
+Goldcloak #2,3,3,Unknown,0.944935064935065
+Gregor Clegane,3,3,Clegane,0.9106493506493504
+Grey Worm,4,4,Unknown,1.0
+Henk,3,3,Unknown,0.944935064935065
+Hog farmer,3,3,Unknown,0.9449350649350649
+Innkeeper,3,3,Unknown,0.9449350649350649
+Izembaro,3,3,Unknown,0.8781818181818183
+Joffrey Baratheon,0,0,Baratheon,0.9859259259259261
+Jory Cassel,0,0,Cassel,0.9859259259259261
+Joss,3,3,Unknown,0.8576623376623378
+King's Landing baker,3,3,Unknown,0.9449350649350649
+King's Landing urchin,3,3,Unknown,0.9449350649350649
+Koner,3,3,Unknown,0.9449350649350649
+Lady Crane,3,3,Unknown,0.8781818181818183
+Lannister guard #1,3,3,Lannister,0.8763636363636365
+Lannister guardsman #1,3,3,Lannister,0.944935064935065
+Lhara,3,3,Unknown,0.8924675324675323
+Mace Tyrell,0,0,Tyrell,0.9859259259259261
+Martell,3,3,Martell,0.2641558441558441
+Meryn Trant,0,0,Unknown,0.9859259259259261
+Missandei,4,4,Unknown,1.0
+Mordane,0,0,Unknown,0.9859259259259261
+Mycah,0,0,Unknown,0.9666666666666669
+Nora,3,3,Unknown,0.9449350649350649
+Nora's Daughter,3,3,Unknown,0.9449350649350649
+Old Woman Prisoner,3,3,Unknown,0.9449350649350649
+Podrick Payne,0,0,Payne,0.9859259259259261
+Robert Baratheon,0,0,Baratheon,0.9859259259259259
+Sailor,0,0,Unknown,0.9666666666666669
+Stableboy,3,3,Unknown,0.9449350649350649
+Street tough #1,3,3,Unknown,0.9449350649350649
+Syrio Forel,3,3,Unknown,0.9449350649350649
+Ternesio Terys,3,3,Unknown,0.9449350649350649
+The Tickler,3,3,Unknown,0.9449350649350649
+The Waif,3,3,Unknown,0.944935064935065
+The thin man,3,3,Unknown,0.9449350649350649
+Theo,3,3,Unknown,0.9449350649350649
+Tortured prisoner,3,3,Unknown,0.9449350649350649
+Tycho Nestoris,0,0,Unknown,0.9859259259259261
+Une,3,3,Unknown,0.26415584415584403
+Unnamed Lord #1 (The Iron Throne),3,3,Unknown,0.2641558441558441
+Unnamed Lord #2 (The Iron Throne),3,3,Unknown,0.2641558441558441
+Unsullied #1 (The Bells),3,3,Unknown,0.8753246753246754
+Unsullied Captain (The Iron Throne),1,3,Unknown,0.9210526315789471
+Walder Frey,1,1,Frey,0.9800000000000001
+Westerosi trader,3,3,Unknown,0.944935064935065
+Ash,4,4,Unknown,1.0
+Kesh,4,4,Unknown,1.0
+Attendant (The Winds of Winter),1,1,Unknown,0.98
+Axell Florent,2,2,Florent,0.964047619047619
+Selyse Baratheon,2,2,Baratheon,0.9640476190476193
+Balon Greyjoy,1,1,Greyjoy,0.98
+Baratheon General,2,2,Baratheon,0.964047619047619
+Baratheon soldier #1,2,2,Baratheon,0.964047619047619
+Baratheon officer,2,2,Baratheon,0.964047619047619
+Baratheon soldier #2,1,1,Baratheon,0.98
+Barristan Selmy,4,4,Selmy,1.0
+Fennesz,4,4,Unknown,1.0
+Goatherd,4,4,Unknown,1.0
+Greizhen mo Ullhor,4,4,Unknown,1.0
+Hizdahr zo Loraq,4,4,Unknown,1.0
+Kraznys mo Nakloz,4,4,Unknown,1.0
+Lancel,0,0,Unknown,0.9859259259259259
+Lancel Lannister,0,0,Lannister,0.9859259259259261
+Little Bird,4,4,Unknown,1.0
+Mero,4,4,Unknown,1.0
+Mossador,4,4,Unknown,1.0
+Prendahl na Ghezn,4,4,Unknown,1.0
+Razdal mo Eraz,4,4,Unknown,1.0
+Renly Baratheon,0,0,Baratheon,0.9859259259259261
+Royal Steward,0,0,Unknown,0.9859259259259261
+Yunkai'i slave #1,4,4,Unknown,1.0
+Yunkai'i slave #2,4,4,Unknown,1.0
+Yunkai'i slave #3,4,4,Unknown,1.0
+Belicho Paenymion,4,4,Unknown,1.0
+Yezzan zo Qaggaz,4,4,Unknown,1.0
+Hodor,1,1,Unknown,0.98
+Lyanna Stark,1,1,Stark,0.98
+Nan,1,1,Unknown,0.98
+Lem,3,3,Unknown,0.9449350649350649
+Teela,2,2,Unknown,0.964047619047619
+Bernadette,0,0,Unknown,0.9859259259259261
+Black Brother #1,2,2,Unknown,0.964047619047619
+Blackmont,0,0,Unknown,0.9859259259259261
+Boake,0,0,Unknown,0.9859259259259261
+Lead Kingsguard,0,0,Unknown,0.9859259259259261
+Tommen Baratheon,0,0,Baratheon,0.9859259259259261
+Boat commander,2,2,Unknown,0.964047619047619
+Bolton general,1,1,Bolton,0.98
+Bolton guard,1,1,Bolton,0.98
+First Mate,1,1,Unknown,0.98
+Myranda,1,1,Unknown,0.98
+Bolton officer #1,0,0,Bolton,0.9859259259259261
+Bolton officer #2,0,0,Bolton,0.9859259259259259
+Braavosi Madam,3,3,Unknown,0.8763636363636365
+Child of the Forest,1,1,Unknown,0.98
+Dagmer,1,1,Unknown,0.98
+Farlen,1,1,Unknown,0.98
+Jojen Reed,1,1,Unknown,0.98
+Karl Tanner,2,2,Unknown,0.964047619047619
+Leadranach,1,1,Unknown,0.98
+Leaf,1,1,Unknown,0.98
+Lord Portan,1,1,Unknown,0.9800000000000001
+Lorren,1,1,Unknown,0.98
+Luwin,1,1,Unknown,0.98
+Night King,1,1,Unknown,0.9800000000000001
+Old Man,1,1,Unknown,0.9800000000000001
+Osha,1,1,Free Folk,0.9800000000000001
+Rhaegar Targaryen,1,1,Targaryen,0.98
+Rickon Stark,1,1,Stark,0.9800000000000001
+Sarra,2,2,Unknown,0.6595238095238094
+Stark soldier (The Queen's Justice),0,0,Stark,0.8920000000000001
+Stiv,1,1,Unknown,0.98
+Wallen,1,1,Unknown,0.98
+Willa,2,2,Unknown,0.6595238095238094
+Winterfell shepher,1,1,Unknown,0.98
+Wolkan,0,0,Unknown,0.8920000000000001
+Brant,2,2,Unknown,0.964047619047619
+Derek,2,2,Unknown,0.964047619047619
+Brynden Tully,1,1,Tully,0.9800000000000001
+Colen of Greenpools,0,0,Unknown,0.9859259259259259
+Dontos Hollard,0,0,Hollard,0.9859259259259259
+Dwarf #1,0,0,Unknown,0.9859259259259261
+Emmon Cuy,0,0,Unknown,0.9278518518518515
+Eyrie Guard,0,0,Unknown,0.9859259259259261
+Gerald,0,0,Unknown,0.9278518518518516
+Inn waitress,0,0,Unknown,0.9859259259259261
+Jacks,1,1,Unknown,0.9612631578947374
+Karstark soldier #1,1,1,Karstark,0.9612631578947373
+Lannister soldier (No One),1,1,Lannister,0.9800000000000001
+Lannister soldier (The Dragon and the Wolf),0,0,Lannister,0.9859259259259261
+Loras Tyrell,0,0,Tyrell,0.9859259259259259
+Margaery Tyrell,0,0,Tyrell,0.9859259259259259
+Musician #1,0,0,Unknown,0.9859259259259261
+Oberyn Martell,0,0,Martell,0.9859259259259261
+Olenna Tyrell,0,0,Tyrell,0.9859259259259261
+Riverlands traveller,0,0,Unknown,0.9859259259259261
+Stark soldier #1,0,0,Stark,0.9859259259259259
+Tom,0,0,Unknown,0.9859259259259261
+Tully bannerman (No One),1,1,Tully,0.9800000000000001
+Walder Rivers,1,1,Unknown,0.98
+Walton,0,0,Unknown,0.9859259259259261
+Winter town man,0,0,Unknown,0.9859259259259261
+Craya,0,0,Unknown,0.9859259259259259
+Dickon Tarly,0,0,Tarly,0.9859259259259261
+Dirah,0,0,Unknown,0.9859259259259259
+Eon Hunter,0,0,Hunter,0.9666666666666669
+Hallyne,0,0,Unknown,0.9859259259259261
+"Knight of House Frey (Cripples, Bastards, and Broken Things)",1,1,Frey,0.8747368421052628
+Kurleket,1,1,Unknown,0.8747368421052628
+Lannister General,0,0,Lannister,0.9859259259259261
+Lannister messenger #1,0,0,Lannister,0.9859259259259261
+Lead Dornish guard,0,0,Unknown,0.9859259259259261
+Lollys Stokeworth,0,0,Stokeworth,0.9859259259259261
+Lothar Frey,1,1,Frey,0.98
+Lysa Arryn,0,0,Arryn,0.9859259259259259
+Marei,0,0,Unknown,0.9859259259259261
+Marillion,1,1,Unknown,0.8747368421052629
+Masha Heddle,1,1,Unknown,0.8747368421052629
+Mirelle,0,0,Unknown,0.9859259259259261
+Morgan,0,0,Unknown,0.9468148148148148
+Morgan's friend,0,0,Unknown,0.9859259259259259
+Olyvar,0,0,Unknown,0.9859259259259259
+Protestor,0,0,Unknown,0.9859259259259259
+Qyburn,0,0,Unknown,0.9859259259259261
+Randyll Tarly,0,0,Tarly,0.9859259259259261
+Robin Arryn,0,0,Arryn,0.9859259259259261
+Ros,0,0,Unknown,0.9859259259259259
+Shae,0,0,Unknown,0.9859259259259261
+Shagga,0,0,Unknown,0.9859259259259261
+Vardis Egen,0,0,Unknown,0.9666666666666669
+Willis Wode,1,1,Unknown,0.8747368421052629
+Brothel guard,0,0,Unknown,0.9859259259259259
+Brozho,4,4,Unknown,1.0
+Forzho,4,4,Unknown,1.0
+Qorro,4,4,Unknown,1.0
+Rhalko,4,4,Unknown,1.0
+Caleotte,0,0,Unknown,0.9859259259259261
+Captain of the Archers,0,0,Unknown,0.9859259259259261
+Captain's Daughter,1,1,Unknown,0.98
+Jon Umber,1,1,Umber,0.98
+Karstark lookout,1,1,Karstark,0.98
+Lannister scout #1,1,1,Lannister,0.98
+Petyr Baelish man #1,1,1,Unknown,0.98
+Ryger Rivers,1,1,Unknown,0.98
+Stark guard #1,1,1,Stark,0.98
+Stevron Frey,1,1,Frey,0.98
+Dwarf Hunter #1,0,0,Hunter,0.9859259259259261
+Dwarf Hunter #2,0,0,Hunter,0.9859259259259259
+Handmaiden,0,0,Unknown,0.9859259259259261
+Harry Strickland,1,0,Unknown,0.698526315789474
+High Septon,0,0,Unknown,0.9859259259259259
+High Sparrow,0,0,Unknown,0.9859259259259261
+King's Landing tailor,0,0,Unknown,0.9859259259259261
+Lannister captain,0,0,Lannister,0.9859259259259261
+Little Bird #1,0,0,Unknown,0.9859259259259261
+Little Bird #2,0,0,Unknown,0.9859259259259261
+Maggy,0,0,Unknown,0.9859259259259261
+Mandon Moore,0,0,Unknown,0.9859259259259261
+Matthos Seaworth,2,2,Seaworth,0.964047619047619
+Melara Hethersoon,0,0,Unknown,0.9859259259259261
+Salladhor Saan,2,2,Unknown,0.964047619047619
+The High Septon,0,0,Unknown,0.9859259259259259
+Unella,0,0,Unknown,0.9859259259259261
+Citadel maester (The Winds of Winter),2,2,Unknown,0.964047619047619
+Clea,0,0,Unknown,0.9859259259259261
+Whore (Mother of Dragons),0,0,Unknown,0.9859259259259261
+Cley Cerwyn,2,0,Unknown,0.5816666666666668
+Wyman Manderly,2,0,Manderly,0.5816666666666669
+Cooper,2,2,Unknown,0.964047619047619
+Donnel Hill,2,2,Unknown,0.964047619047619
+Craster,2,2,Unknown,0.964047619047619
+Craster's wife,2,2,Unknown,0.964047619047619
+Cressen,2,2,Unknown,0.964047619047619
+Fighting pit announcer,4,4,Unknown,1.0
+Ornela,4,4,Unknown,1.0
+Pit Fighter #1,4,4,Unknown,1.0
+Strong Fighter,4,4,Unknown,1.0
+Doreah,4,4,Unknown,1.0
+Drogo,4,4,Unknown,1.0
+Great Master,4,4,Unknown,1.0
+High Priestess of the Dosh Khaleen,4,4,Unknown,1.0
+Illyrio Mopatis,4,4,Unknown,1.0
+Irri,4,4,Unknown,1.0
+Jhiqui,4,4,Unknown,1.0
+Kovarro,4,4,Unknown,1.0
+Mago,4,4,Unknown,1.0
+Mirri Maz Duur,4,4,Unknown,1.0
+Ned Umber,0,0,Umber,0.8724444444444446
+Pentoshi servant (Winter Is Coming),4,4,Unknown,1.0
+Pyat Pree,4,4,Unknown,1.0
+Qartheen woman,4,4,Unknown,1.0
+Qotho,4,4,Unknown,1.0
+Quaithe,4,4,Unknown,1.0
+Rakharo,4,4,Unknown,1.0
+Septon,4,4,Unknown,1.0
+Silk King,4,4,Unknown,1.0
+The Spice King,4,4,Unknown,1.0
+Unsullied #1,4,4,Unknown,1.0
+Viserys Targaryen,4,4,Targaryen,1.0
+Wineseller,4,4,Unknown,1.0
+Xaro Xhoan Daxos,4,4,Unknown,1.0
+Master of hounds,1,1,Unknown,0.98
+Winterfell Farmer,1,1,Unknown,0.98
+Daisy,0,0,Unknown,0.9859259259259261
+Mhaegen,0,0,Unknown,0.9859259259259259
+Gold Cloak #1 (Eastwatch),3,3,Unknown,0.944935064935065
+Gold Cloak #2 (Eastwatch),3,3,Unknown,0.9449350649350649
+Harald Karstark,1,1,Karstark,0.4943157894736842
+Harrag,1,1,Unknown,0.98
+Mance Rayder,2,2,Free Folk,0.9640476190476193
+Shireen Baratheon,2,2,Baratheon,0.964047619047619
+Melessa Tarly,2,2,Tarly,0.964047619047619
+Talla Tarly,2,2,Tarly,0.964047619047619
+Dim Dalba,2,2,Unknown,0.9640476190476193
+Wun Weg Wun Dar Wun,2,2,Unknown,0.964047619047619
+Drennan,1,1,Unknown,0.9800000000000001
+Drowned Priest,1,1,Unknown,0.9800000000000001
+Rickard Stark,1,1,Stark,0.98
+Tobho Mott,0,0,Unknown,0.9859259259259261
+Tomard,0,0,Unknown,0.9859259259259261
+Will,5,5,Unknown,1.0
+Johnna's sister,2,2,Unknown,0.964047619047619
+Karsi,2,2,Unknown,0.964047619047619
+Loboda,2,2,Unknown,0.964047619047619
+Morag,2,2,Unknown,0.964047619047619
+Night's Watch man,2,2,Unknown,0.964047619047619
+Todder,2,2,Unknown,0.964047619047619
+Roslin Tully,1,1,Tully,0.98
+Septon #1,1,1,Unknown,0.98
+Elder slave,4,4,Unknown,1.0
+Valyrian slave,4,4,Unknown,1.0
+Styr,2,2,Unknown,0.964047619047619
+Ygritte,2,2,Free Folk,0.964047619047619
+Foreign merchant,0,0,Unknown,0.9859259259259259
+Frances,0,0,Unknown,0.9859259259259259
+Frey Guard,3,3,Frey,0.9449350649350649
+Fruit vendor,0,0,Unknown,0.9859259259259261
+Gared,5,5,Unknown,1.0
+Waymar Royce,5,5,Royce,1.0
+Gatins,3,3,Unknown,0.944935064935065
+Riddell,3,3,Unknown,0.9449350649350649
+Steve,3,3,Unknown,0.944935064935065
+Jack Bulwer,2,2,Unknown,0.964047619047619
+Kegs,2,2,Unknown,0.9640476190476193
+Mole's Town madam,2,2,Unknown,0.964047619047619
+Mole's Town whore,2,2,Unknown,0.964047619047619
+Guymon,2,2,Unknown,0.964047619047619
+Olly's mother,2,2,Unknown,0.964047619047619
+Helliweg,0,0,Unknown,0.9859259259259261
+Samwell Stone,0,0,Unknown,0.9859259259259261
+Hugh,0,0,Unknown,0.9859259259259259
+Merchant captain,0,0,Unknown,0.9859259259259261
+Night's Watch messenger,2,2,Unknown,0.964047619047619
+Qhorin,2,2,Unknown,0.964047619047619
+Margaery's handmaiden,0,0,Unknown,0.9859259259259261
+Orphan kid,0,0,Unknown,0.9859259259259259
+Lord of Bones,2,2,Unknown,0.964047619047619
+Orell,2,2,Unknown,0.964047619047619
+Tansy,1,1,Unknown,0.98
+Wildling elder,2,2,Unknown,0.9640476190476193
+Jonos Bracken,1,1,Bracken,0.9800000000000001
+Malko,0,4,Unknown,0.38192592592592584
+Slaver #1,0,4,Unknown,0.38192592592592584
+King's Landing boaster,2,2,Unknown,0.964047619047619
+Kinvara,0,0,Unknown,0.9859259259259259
+Zanrush,0,0,Unknown,0.9859259259259259
+Ray,3,3,Unknown,0.9449350649350649
+Walda Bolton,1,1,Bolton,0.98
+Tyrell servant,0,0,Tyrell,0.9859259259259261
+Lordsport dockhand,1,1,Unknown,0.9800000000000001
+Ros' customer,0,0,Unknown,0.9859259259259261
+Martha,0,0,Unknown,0.9859259259259261
+Martyn Lannister,1,1,Lannister,0.98
+Willem Lannister,1,1,Lannister,0.9800000000000001
+Master Torturer,1,1,Unknown,0.98
+Merry Frey,1,1,Frey,0.98
+Mord,0,0,Unknown,0.9859259259259261
+Violet,1,1,Unknown,0.9800000000000001
+Old woman #1,0,0,Unknown,0.9859259259259259
+Tyrell lady,0,0,Tyrell,0.9859259259259261
+Timett,0,0,Unknown,0.9859259259259259
+Smalljon Umber,1,1,Umber,0.98
+Red Priestess,0,0,Unknown,0.9859259259259261
+Red Priestess (No One),0,0,Unknown,0.9859259259259259
+Stark messenger,1,1,Stark,0.98
+Wounded Lannister,1,1,Lannister,0.9800000000000001
+Steffon,1,1,Unknown,0.9604210526315794
+Vala,0,0,Unknown,0.9859259259259259

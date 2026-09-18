@@ -1,0 +1,1464 @@
+season,episode,title,scene,personaggi,segmenti,token
+1,1,The North Remembers,1,1,1,4
+1,1,The North Remembers,2,1,2,9
+1,1,The North Remembers,3,3,20,179
+1,1,The North Remembers,4,3,5,25
+1,1,The North Remembers,10,6,20,104
+1,1,The North Remembers,11,4,13,92
+1,1,The North Remembers,12,3,18,169
+1,1,The North Remembers,13,2,9,77
+1,1,The North Remembers,14,6,35,198
+1,1,The North Remembers,17,2,18,203
+1,1,The North Remembers,20,2,17,148
+1,1,The North Remembers,21,5,15,149
+1,1,The North Remembers,22,2,7,43
+1,1,The North Remembers,23,2,7,44
+1,1,The North Remembers,24,6,36,193
+1,1,The North Remembers,25,2,23,235
+1,1,The North Remembers,26,3,34,267
+1,1,The North Remembers,27,2,9,71
+1,1,The North Remembers,28,3,20,145
+1,1,The North Remembers,29,2,17,166
+1,1,The North Remembers,30,3,24,213
+1,1,The North Remembers,31,2,20,130
+1,1,The North Remembers,32,1,4,21
+1,1,The North Remembers,33,3,40,326
+1,1,The North Remembers,34,3,18,118
+1,1,The North Remembers,35,3,21,144
+1,1,The North Remembers,36,2,12,111
+1,1,The North Remembers,37,2,6,36
+1,1,The North Remembers,38,3,37,336
+1,1,The North Remembers,39,5,25,209
+1,1,The North Remembers,40,2,5,24
+1,1,The North Remembers,41,5,19,167
+1,1,The North Remembers,43,3,13,66
+1,2,The Kingsroad,1,2,9,93
+1,2,The Kingsroad,2,4,15,129
+1,2,The Kingsroad,3,3,23,192
+1,2,The Kingsroad,4,4,34,309
+1,2,The Kingsroad,5,2,23,195
+1,2,The Kingsroad,6,2,17,166
+1,2,The Kingsroad,7,2,33,225
+1,2,The Kingsroad,8,2,10,109
+1,2,The Kingsroad,9,2,13,88
+1,2,The Kingsroad,10,2,11,63
+1,2,The Kingsroad,11,2,11,85
+1,2,The Kingsroad,12,2,55,538
+1,2,The Kingsroad,14,3,34,333
+1,2,The Kingsroad,15,3,26,194
+1,2,The Kingsroad,16,1,5,28
+1,2,The Kingsroad,17,4,29,225
+1,2,The Kingsroad,18,1,1,2
+1,2,The Kingsroad,20,5,39,326
+1,2,The Kingsroad,21,2,21,204
+1,2,The Kingsroad,22,1,3,12
+1,2,The Kingsroad,23,3,20,146
+1,2,The Kingsroad,24,4,49,301
+1,2,The Kingsroad,25,1,7,29
+1,2,The Kingsroad,26,7,101,626
+1,2,The Kingsroad,27,2,3,17
+1,3,Lord Snow,1,3,8,65
+1,3,Lord Snow,2,2,33,310
+1,3,Lord Snow,3,5,58,517
+1,3,Lord Snow,4,2,51,505
+1,3,Lord Snow,5,4,25,167
+1,3,Lord Snow,6,2,60,418
+1,3,Lord Snow,7,3,37,367
+1,3,Lord Snow,8,3,13,99
+1,3,Lord Snow,9,3,37,273
+1,3,Lord Snow,10,3,18,152
+1,3,Lord Snow,11,3,8,47
+1,3,Lord Snow,12,3,8,44
+1,3,Lord Snow,13,5,29,276
+1,3,Lord Snow,14,2,14,138
+1,3,Lord Snow,15,2,26,197
+1,3,Lord Snow,16,2,18,126
+1,3,Lord Snow,17,4,67,534
+1,3,Lord Snow,18,5,37,271
+1,3,Lord Snow,20,2,16,112
+1,3,Lord Snow,21,3,59,649
+1,3,Lord Snow,22,2,5,33
+1,3,Lord Snow,23,3,43,304
+1,3,Lord Snow,24,1,5,40
+1,3,Lord Snow,25,3,24,252
+1,3,Lord Snow,26,2,3,13
+1,3,Lord Snow,27,2,12,118
+1,3,Lord Snow,28,2,60,341
+1,4,"Cripples, Bastards, and Broken Things",2,4,14,102
+1,4,"Cripples, Bastards, and Broken Things",3,4,40,338
+1,4,"Cripples, Bastards, and Broken Things",4,3,34,269
+1,4,"Cripples, Bastards, and Broken Things",5,6,61,409
+1,4,"Cripples, Bastards, and Broken Things",6,3,24,190
+1,4,"Cripples, Bastards, and Broken Things",7,2,60,572
+1,4,"Cripples, Bastards, and Broken Things",8,2,35,298
+1,4,"Cripples, Bastards, and Broken Things",9,6,23,259
+1,4,"Cripples, Bastards, and Broken Things",10,2,19,173
+1,4,"Cripples, Bastards, and Broken Things",11,2,37,358
+1,4,"Cripples, Bastards, and Broken Things",12,2,23,197
+1,4,"Cripples, Bastards, and Broken Things",13,2,25,251
+1,4,"Cripples, Bastards, and Broken Things",14,2,33,289
+1,4,"Cripples, Bastards, and Broken Things",15,2,13,99
+1,4,"Cripples, Bastards, and Broken Things",16,2,8,70
+1,4,"Cripples, Bastards, and Broken Things",17,4,34,266
+1,4,"Cripples, Bastards, and Broken Things",18,3,43,256
+1,4,"Cripples, Bastards, and Broken Things",19,3,16,130
+1,4,"Cripples, Bastards, and Broken Things",20,1,1,5
+1,4,"Cripples, Bastards, and Broken Things",21,2,12,70
+1,4,"Cripples, Bastards, and Broken Things",22,4,34,233
+1,4,"Cripples, Bastards, and Broken Things",23,3,90,802
+1,4,"Cripples, Bastards, and Broken Things",24,2,18,149
+1,4,"Cripples, Bastards, and Broken Things",25,5,38,361
+1,4,"Cripples, Bastards, and Broken Things",26,2,26,249
+1,4,"Cripples, Bastards, and Broken Things",27,10,51,444
+1,5,The Wolf and the Lion,1,2,11,75
+1,5,The Wolf and the Lion,2,4,76,576
+1,5,The Wolf and the Lion,3,8,29,199
+1,5,The Wolf and the Lion,4,5,47,339
+1,5,The Wolf and the Lion,5,3,59,398
+1,5,The Wolf and the Lion,6,2,35,281
+1,5,The Wolf and the Lion,7,1,2,11
+1,5,The Wolf and the Lion,8,2,41,360
+1,5,The Wolf and the Lion,9,2,20,155
+1,5,The Wolf and the Lion,10,3,61,582
+1,5,The Wolf and the Lion,11,3,14,141
+1,5,The Wolf and the Lion,12,4,46,356
+1,5,The Wolf and the Lion,13,4,16,121
+1,5,The Wolf and the Lion,14,7,80,692
+1,5,The Wolf and the Lion,15,3,21,171
+1,5,The Wolf and the Lion,16,4,41,320
+1,5,The Wolf and the Lion,17,1,2,14
+1,5,The Wolf and the Lion,18,2,81,726
+1,5,The Wolf and the Lion,19,2,75,763
+1,5,The Wolf and the Lion,20,4,30,241
+1,5,The Wolf and the Lion,21,4,27,219
+1,6,A Golden Crown,1,3,59,509
+1,6,A Golden Crown,2,2,3,10
+1,6,A Golden Crown,5,6,70,476
+1,6,A Golden Crown,6,2,14,69
+1,6,A Golden Crown,7,2,22,174
+1,6,A Golden Crown,8,3,20,165
+1,6,A Golden Crown,9,2,31,275
+1,6,A Golden Crown,10,2,31,198
+1,6,A Golden Crown,11,7,79,710
+1,6,A Golden Crown,12,5,33,284
+1,6,A Golden Crown,13,5,51,564
+1,6,A Golden Crown,14,4,16,77
+1,6,A Golden Crown,15,3,40,290
+1,6,A Golden Crown,16,3,24,211
+1,6,A Golden Crown,17,3,40,307
+1,6,A Golden Crown,18,4,58,301
+1,7,You Win or You Die,1,2,56,549
+1,7,You Win or You Die,2,2,46,484
+1,7,You Win or You Die,3,2,84,662
+1,7,You Win or You Die,4,3,58,483
+1,7,You Win or You Die,5,2,13,80
+1,7,You Win or You Die,6,1,3,13
+1,7,You Win or You Die,7,3,48,384
+1,7,You Win or You Die,8,3,15,130
+1,7,You Win or You Die,9,3,39,362
+1,7,You Win or You Die,10,1,5,25
+1,7,You Win or You Die,11,4,47,343
+1,7,You Win or You Die,12,1,2,5
+1,7,You Win or You Die,13,6,65,537
+1,7,You Win or You Die,14,2,15,152
+1,7,You Win or You Die,15,3,31,323
+1,7,You Win or You Die,16,2,35,289
+1,7,You Win or You Die,17,3,50,462
+1,7,You Win or You Die,18,3,6,34
+1,7,You Win or You Die,19,3,31,345
+1,7,You Win or You Die,21,4,15,102
+1,7,You Win or You Die,22,7,37,348
+1,8,The Pointy End,0,1,1,2
+1,8,The Pointy End,1,1,1,6
+1,8,The Pointy End,3,1,1,6
+1,8,The Pointy End,5,2,14,88
+1,8,The Pointy End,6,4,39,259
+1,8,The Pointy End,7,1,2,6
+1,8,The Pointy End,8,2,5,27
+1,8,The Pointy End,9,2,10,47
+1,8,The Pointy End,10,2,39,330
+1,8,The Pointy End,11,5,21,159
+1,8,The Pointy End,12,2,10,89
+1,8,The Pointy End,13,5,38,345
+1,8,The Pointy End,14,3,21,150
+1,8,The Pointy End,15,3,36,273
+1,8,The Pointy End,16,2,21,211
+1,8,The Pointy End,17,3,32,307
+1,8,The Pointy End,18,3,8,52
+1,8,The Pointy End,19,2,10,30
+1,8,The Pointy End,20,3,22,190
+1,8,The Pointy End,21,4,23,222
+1,8,The Pointy End,22,2,3,28
+1,8,The Pointy End,23,4,21,173
+1,8,The Pointy End,24,2,13,156
+1,8,The Pointy End,25,3,30,216
+1,8,The Pointy End,26,3,35,276
+1,8,The Pointy End,27,3,11,93
+1,8,The Pointy End,28,2,2,14
+1,8,The Pointy End,29,5,49,406
+1,8,The Pointy End,30,2,7,64
+1,8,The Pointy End,31,6,48,461
+1,8,The Pointy End,32,7,38,295
+1,8,The Pointy End,34,8,73,725
+1,9,Baelor,1,2,59,546
+1,9,Baelor,2,4,30,268
+1,9,Baelor,3,4,57,507
+1,9,Baelor,4,2,34,325
+1,9,Baelor,5,3,24,123
+1,9,Baelor,6,3,28,185
+1,9,Baelor,7,2,45,453
+1,9,Baelor,8,3,25,145
+1,9,Baelor,9,3,24,258
+1,9,Baelor,10,3,41,333
+1,9,Baelor,11,6,84,535
+1,9,Baelor,12,5,16,76
+1,9,Baelor,13,3,118,1033
+1,9,Baelor,14,3,12,66
+1,9,Baelor,15,2,13,65
+1,9,Baelor,16,3,19,110
+1,9,Baelor,17,6,31,262
+1,9,Baelor,18,4,14,79
+1,9,Baelor,19,8,37,315
+1,10,Fire and Blood,1,2,11,91
+1,10,Fire and Blood,2,2,11,89
+1,10,Fire and Blood,3,3,23,163
+1,10,Fire and Blood,4,2,3,27
+1,10,Fire and Blood,5,2,15,61
+1,10,Fire and Blood,6,4,47,315
+1,10,Fire and Blood,7,3,34,252
+1,10,Fire and Blood,8,5,25,253
+1,10,Fire and Blood,9,3,38,303
+1,10,Fire and Blood,10,2,7,48
+1,10,Fire and Blood,11,5,48,422
+1,10,Fire and Blood,12,3,29,179
+1,10,Fire and Blood,13,3,38,328
+1,10,Fire and Blood,14,2,16,95
+1,10,Fire and Blood,15,2,22,210
+1,10,Fire and Blood,16,4,28,194
+1,10,Fire and Blood,17,1,7,91
+1,10,Fire and Blood,18,2,34,314
+1,10,Fire and Blood,19,4,35,340
+1,10,Fire and Blood,20,5,54,481
+1,10,Fire and Blood,21,2,29,276
+1,10,Fire and Blood,22,1,6,80
+1,10,Fire and Blood,23,4,28,252
+1,10,Fire and Blood,24,1,1,5
+2,1,The North Remembers,1,8,75,524
+2,1,The North Remembers,2,6,72,605
+2,1,The North Remembers,3,4,27,308
+2,1,The North Remembers,5,2,21,156
+2,1,The North Remembers,6,4,36,305
+2,1,The North Remembers,7,4,24,178
+2,1,The North Remembers,8,4,69,591
+2,1,The North Remembers,9,2,9,39
+2,1,The North Remembers,10,4,31,296
+2,1,The North Remembers,11,5,45,501
+2,1,The North Remembers,12,2,35,368
+2,1,The North Remembers,13,2,30,217
+2,1,The North Remembers,14,3,45,380
+2,1,The North Remembers,15,4,41,431
+2,1,The North Remembers,16,2,43,395
+2,1,The North Remembers,17,2,38,301
+2,1,The North Remembers,18,5,44,255
+2,1,The North Remembers,19,2,11,56
+2,2,The Night Lands,1,6,50,452
+2,2,The Night Lands,2,3,39,349
+2,2,The Night Lands,3,6,36,366
+2,2,The Night Lands,4,4,35,266
+2,2,The Night Lands,5,3,45,316
+2,2,The Night Lands,6,3,18,120
+2,2,The Night Lands,8,2,35,276
+2,2,The Night Lands,9,5,44,363
+2,2,The Night Lands,10,4,78,682
+2,2,The Night Lands,11,4,88,689
+2,2,The Night Lands,12,3,35,306
+2,2,The Night Lands,13,3,66,541
+2,2,The Night Lands,14,4,90,887
+2,2,The Night Lands,15,2,36,342
+2,2,The Night Lands,16,4,48,376
+2,3,What is Dead May Never Die,1,3,7,39
+2,3,What is Dead May Never Die,2,2,24,170
+2,3,What is Dead May Never Die,3,2,18,129
+2,3,What is Dead May Never Die,4,3,38,316
+2,3,What is Dead May Never Die,5,6,43,384
+2,3,What is Dead May Never Die,6,4,28,190
+2,3,What is Dead May Never Die,7,3,70,608
+2,3,What is Dead May Never Die,8,2,32,216
+2,3,What is Dead May Never Die,9,5,45,348
+2,3,What is Dead May Never Die,10,2,26,222
+2,3,What is Dead May Never Die,11,2,12,100
+2,3,What is Dead May Never Die,12,2,30,277
+2,3,What is Dead May Never Die,13,3,51,374
+2,3,What is Dead May Never Die,14,2,26,204
+2,3,What is Dead May Never Die,16,2,11,77
+2,3,What is Dead May Never Die,17,3,24,174
+2,3,What is Dead May Never Die,18,3,50,320
+2,3,What is Dead May Never Die,19,2,31,268
+2,3,What is Dead May Never Die,20,3,55,462
+2,3,What is Dead May Never Die,21,9,51,283
+2,4,Garden of Bones,1,2,32,209
+2,4,Garden of Bones,3,4,77,570
+2,4,Garden of Bones,4,6,51,441
+2,4,Garden of Bones,5,4,28,174
+2,4,Garden of Bones,6,2,25,258
+2,4,Garden of Bones,7,2,31,284
+2,4,Garden of Bones,8,3,10,88
+2,4,Garden of Bones,9,4,12,65
+2,4,Garden of Bones,10,1,11,27
+2,4,Garden of Bones,11,3,46,324
+2,4,Garden of Bones,12,6,52,225
+2,4,Garden of Bones,13,2,3,11
+2,4,Garden of Bones,14,4,49,497
+2,4,Garden of Bones,15,4,60,605
+2,4,Garden of Bones,16,6,29,198
+2,4,Garden of Bones,17,2,74,726
+2,4,Garden of Bones,18,2,28,242
+2,4,Garden of Bones,19,2,30,260
+2,5,The Ghost of Harrenhal,0,2,2,8
+2,5,The Ghost of Harrenhal,1,4,30,260
+2,5,The Ghost of Harrenhal,3,3,36,299
+2,5,The Ghost of Harrenhal,4,2,30,303
+2,5,The Ghost of Harrenhal,5,3,33,298
+2,5,The Ghost of Harrenhal,6,2,43,438
+2,5,The Ghost of Harrenhal,7,3,31,257
+2,5,The Ghost of Harrenhal,8,4,56,522
+2,5,The Ghost of Harrenhal,9,4,51,448
+2,5,The Ghost of Harrenhal,10,2,35,254
+2,5,The Ghost of Harrenhal,11,5,39,329
+2,5,The Ghost of Harrenhal,12,3,34,438
+2,5,The Ghost of Harrenhal,13,3,21,176
+2,5,The Ghost of Harrenhal,14,7,56,466
+2,5,The Ghost of Harrenhal,15,2,40,404
+2,5,The Ghost of Harrenhal,16,5,33,288
+2,5,The Ghost of Harrenhal,17,2,32,263
+2,5,The Ghost of Harrenhal,18,4,46,409
+2,5,The Ghost of Harrenhal,19,3,89,810
+2,5,The Ghost of Harrenhal,20,2,8,31
+2,6,The Old Gods and the New,2,2,33,209
+2,6,The Old Gods and the New,3,9,118,870
+2,6,The Old Gods and the New,4,2,49,445
+2,6,The Old Gods and the New,5,5,70,511
+2,6,The Old Gods and the New,6,3,72,484
+2,6,The Old Gods and the New,7,4,20,156
+2,6,The Old Gods and the New,8,5,46,310
+2,6,The Old Gods and the New,9,3,84,835
+2,6,The Old Gods and the New,10,2,40,249
+2,6,The Old Gods and the New,11,4,22,132
+2,6,The Old Gods and the New,12,4,57,396
+2,6,The Old Gods and the New,13,2,31,169
+2,6,The Old Gods and the New,14,3,29,264
+2,6,The Old Gods and the New,15,2,29,212
+2,6,The Old Gods and the New,16,2,23,148
+2,6,The Old Gods and the New,17,2,6,33
+2,6,The Old Gods and the New,18,2,19,177
+2,7,A Man Without Honor,2,2,14,84
+2,7,A Man Without Honor,3,3,20,181
+2,7,A Man Without Honor,4,4,22,171
+2,7,A Man Without Honor,5,2,54,450
+2,7,A Man Without Honor,6,3,103,744
+2,7,A Man Without Honor,7,2,16,138
+2,7,A Man Without Honor,8,2,17,187
+2,7,A Man Without Honor,9,2,20,221
+2,7,A Man Without Honor,10,5,47,386
+2,7,A Man Without Honor,11,5,27,205
+2,7,A Man Without Honor,12,2,48,337
+2,7,A Man Without Honor,13,2,34,325
+2,7,A Man Without Honor,14,1,1,4
+2,7,A Man Without Honor,15,3,10,55
+2,7,A Man Without Honor,16,2,36,391
+2,7,A Man Without Honor,17,3,95,812
+2,7,A Man Without Honor,18,2,16,104
+2,7,A Man Without Honor,19,5,37,384
+2,7,A Man Without Honor,20,3,8,38
+2,7,A Man Without Honor,21,5,41,322
+2,7,A Man Without Honor,22,2,48,457
+2,7,A Man Without Honor,23,2,7,50
+2,7,A Man Without Honor,24,2,44,384
+2,7,A Man Without Honor,25,2,8,68
+2,8,The Prince of Winterfell,2,2,64,504
+2,8,The Prince of Winterfell,3,4,28,217
+2,8,The Prince of Winterfell,4,3,40,378
+2,8,The Prince of Winterfell,5,4,29,249
+2,8,The Prince of Winterfell,6,3,49,352
+2,8,The Prince of Winterfell,7,2,26,273
+2,8,The Prince of Winterfell,8,4,26,170
+2,8,The Prince of Winterfell,9,3,10,93
+2,8,The Prince of Winterfell,10,3,69,564
+2,8,The Prince of Winterfell,11,3,31,241
+2,8,The Prince of Winterfell,12,2,43,281
+2,8,The Prince of Winterfell,13,3,87,682
+2,8,The Prince of Winterfell,14,3,21,117
+2,8,The Prince of Winterfell,15,3,87,786
+2,8,The Prince of Winterfell,16,3,23,161
+2,8,The Prince of Winterfell,17,2,59,532
+2,8,The Prince of Winterfell,18,3,55,528
+2,8,The Prince of Winterfell,19,2,35,275
+2,8,The Prince of Winterfell,20,2,13,96
+2,8,The Prince of Winterfell,21,2,11,99
+2,9,Blackwater,1,2,26,257
+2,9,Blackwater,2,2,12,107
+2,9,Blackwater,3,2,21,192
+2,9,Blackwater,4,4,45,299
+2,9,Blackwater,5,2,41,398
+2,9,Blackwater,6,2,6,32
+2,9,Blackwater,7,5,54,397
+2,9,Blackwater,8,4,16,195
+2,9,Blackwater,9,2,7,56
+2,9,Blackwater,10,4,35,284
+2,9,Blackwater,11,3,3,15
+2,9,Blackwater,13,3,8,41
+2,9,Blackwater,14,2,7,28
+2,9,Blackwater,16,1,3,8
+2,9,Blackwater,18,1,2,5
+2,9,Blackwater,24,2,10,53
+2,9,Blackwater,25,2,56,503
+2,9,Blackwater,27,5,14,104
+2,9,Blackwater,29,1,2,4
+2,9,Blackwater,31,1,1,2
+2,9,Blackwater,32,3,3,25
+2,9,Blackwater,33,4,53,422
+2,9,Blackwater,34,6,50,412
+2,9,Blackwater,35,4,27,170
+2,9,Blackwater,36,2,26,157
+2,9,Blackwater,37,1,3,11
+2,9,Blackwater,38,2,18,106
+2,9,Blackwater,39,2,2,12
+2,9,Blackwater,40,1,3,28
+2,9,Blackwater,41,1,5,82
+2,9,Blackwater,43,1,3,38
+2,9,Blackwater,45,1,2,13
+2,9,Blackwater,46,1,3,13
+2,9,Blackwater,47,2,3,11
+2,10,Valar Morghulis,1,3,14,99
+2,10,Valar Morghulis,2,8,49,675
+2,10,Valar Morghulis,3,2,34,285
+2,10,Valar Morghulis,4,4,105,723
+2,10,Valar Morghulis,5,2,23,220
+2,10,Valar Morghulis,6,2,45,323
+2,10,Valar Morghulis,7,2,61,607
+2,10,Valar Morghulis,8,5,25,237
+2,10,Valar Morghulis,9,4,68,545
+2,10,Valar Morghulis,10,6,26,163
+2,10,Valar Morghulis,11,3,41,311
+2,10,Valar Morghulis,12,1,1,7
+2,10,Valar Morghulis,13,4,35,246
+2,10,Valar Morghulis,15,3,30,308
+2,10,Valar Morghulis,16,4,24,175
+2,10,Valar Morghulis,17,3,4,18
+2,10,Valar Morghulis,18,4,19,112
+2,10,Valar Morghulis,19,3,22,175
+3,1,Valar Dohaeris,1,2,9,77
+3,1,Valar Dohaeris,3,5,73,656
+3,1,Valar Dohaeris,4,3,15,98
+3,1,Valar Dohaeris,5,2,59,492
+3,1,Valar Dohaeris,6,2,13,105
+3,1,Valar Dohaeris,7,2,26,202
+3,1,Valar Dohaeris,8,2,8,46
+3,1,Valar Dohaeris,9,2,51,428
+3,1,Valar Dohaeris,10,2,8,74
+3,1,Valar Dohaeris,11,6,21,130
+3,1,Valar Dohaeris,12,2,54,605
+3,1,Valar Dohaeris,13,4,60,481
+3,1,Valar Dohaeris,14,2,20,158
+3,1,Valar Dohaeris,16,3,36,303
+3,1,Valar Dohaeris,17,5,34,246
+3,1,Valar Dohaeris,18,4,45,439
+3,1,Valar Dohaeris,19,5,43,444
+3,1,Valar Dohaeris,20,3,23,213
+3,2,"Dark Wings, Dark Words",1,5,7,44
+3,2,"Dark Wings, Dark Words",2,3,23,165
+3,2,"Dark Wings, Dark Words",3,3,11,95
+3,2,"Dark Wings, Dark Words",4,2,14,118
+3,2,"Dark Wings, Dark Words",5,2,4,19
+3,2,"Dark Wings, Dark Words",6,3,76,620
+3,2,"Dark Wings, Dark Words",7,3,37,262
+3,2,"Dark Wings, Dark Words",8,3,20,158
+3,2,"Dark Wings, Dark Words",9,5,111,875
+3,2,"Dark Wings, Dark Words",10,2,18,155
+3,2,"Dark Wings, Dark Words",11,2,40,364
+3,2,"Dark Wings, Dark Words",12,5,29,236
+3,2,"Dark Wings, Dark Words",13,5,45,301
+3,2,"Dark Wings, Dark Words",14,3,17,109
+3,2,"Dark Wings, Dark Words",15,5,73,539
+3,2,"Dark Wings, Dark Words",16,3,65,451
+3,2,"Dark Wings, Dark Words",17,2,71,535
+3,2,"Dark Wings, Dark Words",18,3,46,239
+3,2,"Dark Wings, Dark Words",19,4,39,314
+3,2,"Dark Wings, Dark Words",20,5,50,346
+3,2,"Dark Wings, Dark Words",21,4,46,385
+3,3,Walk of Punishment,2,3,44,392
+3,3,Walk of Punishment,3,6,35,389
+3,3,Walk of Punishment,4,2,35,292
+3,3,Walk of Punishment,5,6,51,368
+3,3,Walk of Punishment,6,2,29,325
+3,3,Walk of Punishment,7,2,18,106
+3,3,Walk of Punishment,8,5,35,270
+3,3,Walk of Punishment,9,3,7,35
+3,3,Walk of Punishment,10,3,21,193
+3,3,Walk of Punishment,11,2,9,43
+3,3,Walk of Punishment,12,2,4,24
+3,3,Walk of Punishment,13,2,11,53
+3,3,Walk of Punishment,14,2,33,215
+3,3,Walk of Punishment,15,4,38,368
+3,3,Walk of Punishment,16,6,51,411
+3,3,Walk of Punishment,17,4,34,275
+3,3,Walk of Punishment,18,6,76,600
+3,3,Walk of Punishment,19,3,56,497
+3,3,Walk of Punishment,20,3,19,94
+3,3,Walk of Punishment,21,3,70,619
+3,4,And Now His Watch is Ended,1,3,19,109
+3,4,And Now His Watch is Ended,2,2,57,597
+3,4,And Now His Watch is Ended,3,3,24,227
+3,4,And Now His Watch is Ended,4,2,20,113
+3,4,And Now His Watch is Ended,5,3,19,77
+3,4,And Now His Watch is Ended,7,2,41,318
+3,4,And Now His Watch is Ended,8,4,59,564
+3,4,And Now His Watch is Ended,9,2,18,173
+3,4,And Now His Watch is Ended,10,2,50,338
+3,4,And Now His Watch is Ended,11,2,20,137
+3,4,And Now His Watch is Ended,12,2,32,307
+3,4,And Now His Watch is Ended,13,3,93,742
+3,4,And Now His Watch is Ended,14,2,50,498
+3,4,And Now His Watch is Ended,15,5,21,195
+3,4,And Now His Watch is Ended,16,6,54,403
+3,4,And Now His Watch is Ended,17,3,8,57
+3,4,And Now His Watch is Ended,18,6,80,667
+3,4,And Now His Watch is Ended,19,3,37,258
+3,5,Kissed by Fire,1,5,21,142
+3,5,Kissed by Fire,2,4,55,362
+3,5,Kissed by Fire,3,3,38,234
+3,5,Kissed by Fire,4,5,17,113
+3,5,Kissed by Fire,5,4,26,159
+3,5,Kissed by Fire,6,2,21,149
+3,5,Kissed by Fire,7,2,18,164
+3,5,Kissed by Fire,8,3,61,479
+3,5,Kissed by Fire,9,2,28,210
+3,5,Kissed by Fire,10,3,8,31
+3,5,Kissed by Fire,11,6,60,425
+3,5,Kissed by Fire,12,3,14,130
+3,5,Kissed by Fire,13,3,58,406
+3,5,Kissed by Fire,14,2,46,293
+3,5,Kissed by Fire,15,2,27,162
+3,5,Kissed by Fire,16,2,86,745
+3,5,Kissed by Fire,17,2,52,335
+3,5,Kissed by Fire,18,5,82,770
+3,5,Kissed by Fire,19,2,35,283
+3,5,Kissed by Fire,20,4,14,106
+3,5,Kissed by Fire,21,2,8,61
+3,5,Kissed by Fire,22,2,6,36
+3,5,Kissed by Fire,23,2,31,244
+3,5,Kissed by Fire,24,3,76,661
+3,6,The Climb,1,2,50,319
+3,6,The Climb,2,6,52,418
+3,6,The Climb,3,4,47,442
+3,6,The Climb,4,4,40,279
+3,6,The Climb,5,3,32,300
+3,6,The Climb,6,6,35,270
+3,6,The Climb,7,2,4,27
+3,6,The Climb,8,2,78,495
+3,6,The Climb,9,6,63,590
+3,6,The Climb,10,3,34,357
+3,6,The Climb,11,2,58,570
+3,6,The Climb,12,3,4,16
+3,6,The Climb,13,3,22,179
+3,6,The Climb,14,2,43,437
+3,6,The Climb,15,3,31,251
+3,6,The Climb,16,2,33,328
+3,6,The Climb,17,1,2,19
+3,6,The Climb,18,1,5,39
+3,7,The Bear and the Maiden Fair,1,3,37,343
+3,7,The Bear and the Maiden Fair,2,5,21,168
+3,7,The Bear and the Maiden Fair,3,2,35,203
+3,7,The Bear and the Maiden Fair,4,3,31,258
+3,7,The Bear and the Maiden Fair,5,3,58,458
+3,7,The Bear and the Maiden Fair,6,2,28,248
+3,7,The Bear and the Maiden Fair,7,2,35,378
+3,7,The Bear and the Maiden Fair,8,3,17,165
+3,7,The Bear and the Maiden Fair,9,5,54,500
+3,7,The Bear and the Maiden Fair,10,2,45,322
+3,7,The Bear and the Maiden Fair,11,2,26,198
+3,7,The Bear and the Maiden Fair,12,4,38,247
+3,7,The Bear and the Maiden Fair,13,1,2,15
+3,7,The Bear and the Maiden Fair,14,2,15,107
+3,7,The Bear and the Maiden Fair,15,4,14,115
+3,7,The Bear and the Maiden Fair,16,4,72,368
+3,7,The Bear and the Maiden Fair,17,2,61,466
+3,7,The Bear and the Maiden Fair,18,5,76,608
+3,7,The Bear and the Maiden Fair,19,3,64,516
+3,7,The Bear and the Maiden Fair,20,4,30,235
+3,8,Second Sons,1,1,5,38
+3,8,Second Sons,2,2,29,263
+3,8,Second Sons,3,3,22,176
+3,8,Second Sons,4,7,56,531
+3,8,Second Sons,6,2,15,128
+3,8,Second Sons,7,2,68,617
+3,8,Second Sons,8,3,39,314
+3,8,Second Sons,9,2,27,211
+3,8,Second Sons,10,6,44,410
+3,8,Second Sons,11,3,71,549
+3,8,Second Sons,12,7,81,645
+3,8,Second Sons,13,2,22,128
+3,8,Second Sons,14,3,49,347
+3,8,Second Sons,15,2,2,11
+3,8,Second Sons,16,2,57,356
+3,9,The Rains of Castamere,1,2,17,168
+3,9,The Rains of Castamere,2,3,62,559
+3,9,The Rains of Castamere,3,5,35,282
+3,9,The Rains of Castamere,4,2,17,176
+3,9,The Rains of Castamere,5,3,31,180
+3,9,The Rains of Castamere,6,5,17,149
+3,9,The Rains of Castamere,7,4,23,187
+3,9,The Rains of Castamere,8,2,27,244
+3,9,The Rains of Castamere,9,6,45,252
+3,9,The Rains of Castamere,11,4,5,22
+3,9,The Rains of Castamere,12,3,15,98
+3,9,The Rains of Castamere,13,2,9,58
+3,9,The Rains of Castamere,14,4,17,91
+3,9,The Rains of Castamere,15,1,2,12
+3,9,The Rains of Castamere,16,1,1,7
+3,9,The Rains of Castamere,17,2,9,62
+3,9,The Rains of Castamere,19,3,16,129
+3,9,The Rains of Castamere,20,5,61,459
+3,9,The Rains of Castamere,21,3,9,72
+3,9,The Rains of Castamere,22,8,62,534
+3,9,The Rains of Castamere,23,2,9,68
+3,9,The Rains of Castamere,24,4,8,56
+3,9,The Rains of Castamere,25,1,1,5
+3,9,The Rains of Castamere,26,4,22,159
+3,10,Mhysa,2,3,39,312
+3,10,Mhysa,3,6,105,896
+3,10,Mhysa,4,1,1,2
+3,10,Mhysa,5,2,2,11
+3,10,Mhysa,6,4,25,241
+3,10,Mhysa,7,2,40,340
+3,10,Mhysa,8,3,41,237
+3,10,Mhysa,9,6,51,360
+3,10,Mhysa,10,2,29,322
+3,10,Mhysa,11,5,22,137
+3,10,Mhysa,12,2,56,430
+3,10,Mhysa,13,2,47,455
+3,10,Mhysa,14,3,44,384
+3,10,Mhysa,15,4,31,241
+3,10,Mhysa,16,2,9,70
+3,10,Mhysa,17,3,43,295
+3,10,Mhysa,18,2,27,236
+3,10,Mhysa,19,3,30,305
+3,10,Mhysa,20,2,4,23
+3,10,Mhysa,21,2,28,194
+3,10,Mhysa,22,4,13,44
+3,10,Mhysa,23,2,4,17
+3,10,Mhysa,24,3,41,360
+3,10,Mhysa,25,7,26,169
+4,1,Two Swords,3,2,63,487
+4,1,Two Swords,4,4,46,454
+4,1,Two Swords,5,8,93,630
+4,1,Two Swords,6,2,35,317
+4,1,Two Swords,7,1,3,18
+4,1,Two Swords,8,5,19,155
+4,1,Two Swords,9,3,39,318
+4,1,Two Swords,10,2,42,262
+4,1,Two Swords,11,4,74,532
+4,1,Two Swords,12,4,39,335
+4,1,Two Swords,13,4,20,162
+4,1,Two Swords,14,4,57,508
+4,1,Two Swords,15,3,35,316
+4,1,Two Swords,16,3,45,300
+4,1,Two Swords,17,5,37,302
+4,1,Two Swords,18,4,53,414
+4,1,Two Swords,19,4,120,907
+4,2,The Lion and the Rose,1,5,43,201
+4,2,The Lion and the Rose,2,3,37,262
+4,2,The Lion and the Rose,3,3,22,184
+4,2,The Lion and the Rose,4,5,83,624
+4,2,The Lion and the Rose,5,7,46,449
+4,2,The Lion and the Rose,6,2,42,321
+4,2,The Lion and the Rose,7,5,28,203
+4,2,The Lion and the Rose,8,3,29,232
+4,2,The Lion and the Rose,9,2,30,220
+4,2,The Lion and the Rose,10,1,1,2
+4,2,The Lion and the Rose,11,3,17,151
+4,2,The Lion and the Rose,12,2,3,20
+4,2,The Lion and the Rose,13,4,5,58
+4,2,The Lion and the Rose,14,18,264,2082
+4,3,Breaker of Chains,1,3,10,48
+4,3,Breaker of Chains,2,3,50,364
+4,3,Breaker of Chains,3,2,26,275
+4,3,Breaker of Chains,4,5,117,805
+4,3,Breaker of Chains,5,3,40,304
+4,3,Breaker of Chains,6,3,43,451
+4,3,Breaker of Chains,7,3,20,140
+4,3,Breaker of Chains,8,5,56,361
+4,3,Breaker of Chains,9,2,36,305
+4,3,Breaker of Chains,10,2,41,374
+4,3,Breaker of Chains,11,4,35,211
+4,3,Breaker of Chains,12,4,98,845
+4,3,Breaker of Chains,13,2,99,824
+4,3,Breaker of Chains,14,5,19,111
+4,3,Breaker of Chains,15,5,18,185
+4,3,Breaker of Chains,16,5,25,237
+4,3,Breaker of Chains,17,6,58,497
+4,4,Oathkeeper,1,3,29,174
+4,4,Oathkeeper,2,4,27,230
+4,4,Oathkeeper,4,3,8,68
+4,4,Oathkeeper,5,2,26,233
+4,4,Oathkeeper,6,2,55,443
+4,4,Oathkeeper,7,2,46,380
+4,4,Oathkeeper,8,3,41,415
+4,4,Oathkeeper,9,6,66,441
+4,4,Oathkeeper,10,2,39,320
+4,4,Oathkeeper,11,2,39,286
+4,4,Oathkeeper,12,2,23,188
+4,4,Oathkeeper,13,4,22,124
+4,4,Oathkeeper,14,3,30,249
+4,4,Oathkeeper,15,3,23,246
+4,4,Oathkeeper,16,3,48,328
+4,4,Oathkeeper,17,1,3,8
+4,4,Oathkeeper,18,4,7,34
+4,4,Oathkeeper,20,3,9,44
+4,4,Oathkeeper,21,4,18,118
+4,4,Oathkeeper,22,4,32,232
+4,5,First of His Name,1,7,51,441
+4,5,First of His Name,2,4,48,435
+4,5,First of His Name,3,3,17,182
+4,5,First of His Name,4,4,74,641
+4,5,First of His Name,6,2,61,531
+4,5,First of His Name,7,2,24,156
+4,5,First of His Name,8,2,79,620
+4,5,First of His Name,9,2,25,219
+4,5,First of His Name,10,2,42,257
+4,5,First of His Name,11,2,55,398
+4,5,First of His Name,12,2,28,199
+4,5,First of His Name,13,4,25,132
+4,5,First of His Name,14,4,20,135
+4,5,First of His Name,15,5,50,287
+4,5,First of His Name,17,3,13,66
+4,5,First of His Name,18,1,1,2
+4,5,First of His Name,19,1,3,6
+4,5,First of His Name,21,3,20,102
+4,5,First of His Name,22,2,14,88
+4,5,First of His Name,23,3,6,36
+4,5,First of His Name,25,4,16,120
+4,6,The Laws of Gods and Men,2,3,71,683
+4,6,The Laws of Gods and Men,3,3,37,345
+4,6,The Laws of Gods and Men,4,6,53,423
+4,6,The Laws of Gods and Men,5,2,29,171
+4,6,The Laws of Gods and Men,7,4,53,568
+4,6,The Laws of Gods and Men,8,6,56,476
+4,6,The Laws of Gods and Men,9,2,43,306
+4,6,The Laws of Gods and Men,10,2,4,23
+4,6,The Laws of Gods and Men,11,10,78,867
+4,6,The Laws of Gods and Men,12,2,45,386
+4,6,The Laws of Gods and Men,13,6,104,837
+4,7,Mockingbird,1,2,49,482
+4,7,Mockingbird,2,2,6,33
+4,7,Mockingbird,3,4,60,387
+4,7,Mockingbird,4,3,6,39
+4,7,Mockingbird,5,5,37,331
+4,7,Mockingbird,6,2,71,617
+4,7,Mockingbird,7,2,31,257
+4,7,Mockingbird,8,3,56,503
+4,7,Mockingbird,9,2,49,486
+4,7,Mockingbird,10,2,31,271
+4,7,Mockingbird,11,3,51,412
+4,7,Mockingbird,12,3,58,406
+4,7,Mockingbird,13,2,64,644
+4,7,Mockingbird,14,3,68,558
+4,7,Mockingbird,15,3,50,337
+4,8,The Mountain and the Viper,0,4,28,178
+4,8,The Mountain and the Viper,1,2,2,10
+4,8,The Mountain and the Viper,2,5,36,306
+4,8,The Mountain and the Viper,3,1,1,8
+4,8,The Mountain and the Viper,4,2,18,126
+4,8,The Mountain and the Viper,5,2,30,206
+4,8,The Mountain and the Viper,6,4,65,497
+4,8,The Mountain and the Viper,7,2,10,62
+4,8,The Mountain and the Viper,8,5,108,969
+4,8,The Mountain and the Viper,9,3,37,363
+4,8,The Mountain and the Viper,10,2,3,9
+4,8,The Mountain and the Viper,11,2,13,79
+4,8,The Mountain and the Viper,12,2,54,394
+4,8,The Mountain and the Viper,14,2,31,217
+4,8,The Mountain and the Viper,15,2,14,118
+4,8,The Mountain and the Viper,16,3,38,316
+4,8,The Mountain and the Viper,17,3,15,115
+4,8,The Mountain and the Viper,18,2,101,865
+4,8,The Mountain and the Viper,19,6,64,429
+4,9,The Watchers on the Wall,1,2,44,338
+4,9,The Watchers on the Wall,2,3,36,344
+4,9,The Watchers on the Wall,3,2,52,474
+4,9,The Watchers on the Wall,4,3,32,224
+4,9,The Watchers on the Wall,6,1,1,4
+4,9,The Watchers on the Wall,7,3,20,193
+4,9,The Watchers on the Wall,8,2,22,186
+4,9,The Watchers on the Wall,9,2,21,231
+4,9,The Watchers on the Wall,10,2,8,64
+4,9,The Watchers on the Wall,13,3,10,55
+4,9,The Watchers on the Wall,14,2,3,12
+4,9,The Watchers on the Wall,15,2,9,41
+4,9,The Watchers on the Wall,16,3,9,38
+4,9,The Watchers on the Wall,17,1,1,3
+4,9,The Watchers on the Wall,18,1,12,85
+4,9,The Watchers on the Wall,19,4,27,171
+4,9,The Watchers on the Wall,20,3,12,59
+4,9,The Watchers on the Wall,21,2,2,4
+4,9,The Watchers on the Wall,22,3,12,62
+4,9,The Watchers on the Wall,23,3,18,98
+4,9,The Watchers on the Wall,24,3,14,91
+4,9,The Watchers on the Wall,25,3,17,110
+4,9,The Watchers on the Wall,26,4,13,80
+4,9,The Watchers on the Wall,27,3,14,80
+4,9,The Watchers on the Wall,28,1,2,14
+4,9,The Watchers on the Wall,29,2,35,257
+4,9,The Watchers on the Wall,30,2,10,65
+4,10,The Children,1,2,78,679
+4,10,The Children,2,4,38,324
+4,10,The Children,3,4,36,262
+4,10,The Children,4,2,50,509
+4,10,The Children,5,2,45,315
+4,10,The Children,6,6,62,579
+4,10,The Children,8,2,6,77
+4,10,The Children,9,2,34,204
+4,10,The Children,11,5,33,146
+4,10,The Children,12,3,18,135
+4,10,The Children,13,4,90,573
+4,10,The Children,14,2,11,51
+4,10,The Children,15,2,44,255
+4,10,The Children,16,2,18,116
+4,10,The Children,17,2,4,13
+4,10,The Children,18,2,47,284
+4,10,The Children,19,1,4,20
+4,10,The Children,22,2,23,129
+5,1,The Wars to Come,1,3,47,303
+5,1,The Wars to Come,2,2,6,56
+5,1,The Wars to Come,3,2,29,248
+5,1,The Wars to Come,4,2,29,260
+5,1,The Wars to Come,5,2,4,19
+5,1,The Wars to Come,6,4,21,192
+5,1,The Wars to Come,7,2,8,71
+5,1,The Wars to Come,8,6,34,238
+5,1,The Wars to Come,9,2,7,32
+5,1,The Wars to Come,10,4,46,373
+5,1,The Wars to Come,11,5,24,169
+5,1,The Wars to Come,12,2,28,215
+5,1,The Wars to Come,13,2,13,138
+5,1,The Wars to Come,14,5,24,187
+5,1,The Wars to Come,15,2,18,157
+5,1,The Wars to Come,16,3,45,274
+5,1,The Wars to Come,17,2,54,502
+5,1,The Wars to Come,18,2,3,30
+5,1,The Wars to Come,19,2,26,226
+5,1,The Wars to Come,20,2,37,389
+5,1,The Wars to Come,21,1,5,10
+5,1,The Wars to Come,22,2,60,528
+5,1,The Wars to Come,23,3,14,131
+5,2,The House of Black and White,1,2,6,54
+5,2,The House of Black and White,2,3,17,90
+5,2,The House of Black and White,3,1,13,35
+5,2,The House of Black and White,4,1,7,20
+5,2,The House of Black and White,5,6,90,620
+5,2,The House of Black and White,6,3,30,148
+5,2,The House of Black and White,7,2,37,327
+5,2,The House of Black and White,8,3,59,444
+5,2,The House of Black and White,9,4,33,288
+5,2,The House of Black and White,10,2,17,149
+5,2,The House of Black and White,11,5,57,501
+5,2,The House of Black and White,12,2,51,402
+5,2,The House of Black and White,13,5,16,104
+5,2,The House of Black and White,14,4,43,477
+5,2,The House of Black and White,15,5,65,463
+5,2,The House of Black and White,16,3,46,397
+5,2,The House of Black and White,17,7,58,615
+5,2,The House of Black and White,18,2,12,56
+5,2,The House of Black and White,19,2,9,55
+5,2,The House of Black and White,20,1,2,27
+5,2,The House of Black and White,21,1,1,2
+5,2,The House of Black and White,22,2,19,189
+5,2,The House of Black and White,23,4,9,80
+5,2,The House of Black and White,24,3,4,22
+5,3,High Sparrow,1,3,25,153
+5,3,High Sparrow,2,2,3,26
+5,3,High Sparrow,3,2,59,435
+5,3,High Sparrow,4,2,23,182
+5,3,High Sparrow,5,2,38,291
+5,3,High Sparrow,6,2,25,290
+5,3,High Sparrow,7,2,49,328
+5,3,High Sparrow,8,2,7,41
+5,3,High Sparrow,9,2,79,817
+5,3,High Sparrow,10,4,78,716
+5,3,High Sparrow,11,3,29,172
+5,3,High Sparrow,13,1,1,11
+5,3,High Sparrow,14,3,5,28
+5,3,High Sparrow,15,2,5,29
+5,3,High Sparrow,16,4,62,425
+5,3,High Sparrow,17,3,15,95
+5,3,High Sparrow,18,1,1,2
+5,3,High Sparrow,19,5,25,248
+5,3,High Sparrow,20,3,45,429
+5,3,High Sparrow,21,2,13,89
+5,3,High Sparrow,22,3,55,510
+5,3,High Sparrow,23,2,14,135
+5,3,High Sparrow,24,3,26,191
+5,3,High Sparrow,25,2,3,25
+5,3,High Sparrow,26,4,43,291
+5,3,High Sparrow,27,2,9,69
+5,4,Sons of the Harpy,2,2,3,13
+5,4,Sons of the Harpy,3,2,40,370
+5,4,Sons of the Harpy,4,3,26,222
+5,4,Sons of the Harpy,5,2,26,293
+5,4,Sons of the Harpy,6,2,4,19
+5,4,Sons of the Harpy,7,2,5,34
+5,4,Sons of the Harpy,8,2,16,124
+5,4,Sons of the Harpy,9,2,12,109
+5,4,Sons of the Harpy,10,3,7,53
+5,4,Sons of the Harpy,11,2,13,105
+5,4,Sons of the Harpy,12,5,22,166
+5,4,Sons of the Harpy,13,3,53,386
+5,4,Sons of the Harpy,14,2,31,318
+5,4,Sons of the Harpy,15,2,72,640
+5,4,Sons of the Harpy,17,2,20,162
+5,4,Sons of the Harpy,18,3,51,370
+5,4,Sons of the Harpy,19,4,24,242
+5,4,Sons of the Harpy,20,2,46,331
+5,4,Sons of the Harpy,21,3,36,268
+5,4,Sons of the Harpy,22,2,14,167
+5,4,Sons of the Harpy,23,1,1,5
+5,5,Kill the Boy,2,3,14,149
+5,5,Kill the Boy,3,3,16,110
+5,5,Kill the Boy,4,3,27,250
+5,5,Kill the Boy,5,2,55,528
+5,5,Kill the Boy,6,8,28,223
+5,5,Kill the Boy,7,2,18,141
+5,5,Kill the Boy,8,3,27,170
+5,5,Kill the Boy,9,2,27,200
+5,5,Kill the Boy,10,2,7,57
+5,5,Kill the Boy,11,3,30,178
+5,5,Kill the Boy,12,2,20,91
+5,5,Kill the Boy,13,5,63,441
+5,5,Kill the Boy,14,2,38,324
+5,5,Kill the Boy,15,3,55,405
+5,5,Kill the Boy,16,2,21,166
+5,5,Kill the Boy,17,5,22,164
+5,5,Kill the Boy,18,2,20,127
+5,5,Kill the Boy,19,2,14,190
+5,5,Kill the Boy,20,2,16,141
+5,5,Kill the Boy,21,2,32,215
+5,5,Kill the Boy,22,2,28,199
+5,5,Kill the Boy,23,2,23,157
+5,6,"Unbowed, Unbent, Unbroken",1,2,37,239
+5,6,"Unbowed, Unbent, Unbroken",2,2,31,213
+5,6,"Unbowed, Unbent, Unbroken",3,2,36,296
+5,6,"Unbowed, Unbent, Unbroken",4,3,21,144
+5,6,"Unbowed, Unbent, Unbroken",5,1,8,59
+5,6,"Unbowed, Unbent, Unbroken",6,4,92,707
+5,6,"Unbowed, Unbent, Unbroken",7,2,15,117
+5,6,"Unbowed, Unbent, Unbroken",8,2,69,689
+5,6,"Unbowed, Unbent, Unbroken",9,3,21,143
+5,6,"Unbowed, Unbent, Unbroken",10,3,8,60
+5,6,"Unbowed, Unbent, Unbroken",11,2,16,119
+5,6,"Unbowed, Unbent, Unbroken",13,8,35,199
+5,6,"Unbowed, Unbent, Unbroken",15,1,5,33
+5,6,"Unbowed, Unbent, Unbroken",16,2,14,124
+5,6,"Unbowed, Unbent, Unbroken",17,2,32,320
+5,6,"Unbowed, Unbent, Unbroken",18,6,80,552
+5,6,"Unbowed, Unbent, Unbroken",19,2,39,308
+5,6,"Unbowed, Unbent, Unbroken",20,2,9,65
+5,6,"Unbowed, Unbent, Unbroken",21,4,12,89
+5,6,"Unbowed, Unbent, Unbroken",22,2,29,175
+5,7,The Gift,1,3,10,96
+5,7,The Gift,2,2,10,59
+5,7,The Gift,3,2,30,204
+5,7,The Gift,5,1,1,4
+5,7,The Gift,7,3,14,75
+5,7,The Gift,8,2,8,106
+5,7,The Gift,9,2,44,365
+5,7,The Gift,10,1,1,7
+5,7,The Gift,11,3,57,439
+5,7,The Gift,12,4,69,463
+5,7,The Gift,13,3,34,261
+5,7,The Gift,14,2,29,275
+5,7,The Gift,15,2,55,503
+5,7,The Gift,17,2,37,355
+5,7,The Gift,18,4,27,207
+5,7,The Gift,19,4,50,366
+5,7,The Gift,20,2,31,281
+5,7,The Gift,21,5,37,308
+5,7,The Gift,22,2,30,245
+5,7,The Gift,23,2,56,492
+5,7,The Gift,24,1,3,21
+5,8,Hardhome,1,3,57,733
+5,8,Hardhome,2,2,6,26
+5,8,Hardhome,3,5,64,555
+5,8,Hardhome,4,2,37,319
+5,8,Hardhome,5,2,51,319
+5,8,Hardhome,6,2,18,201
+5,8,Hardhome,7,2,94,892
+5,8,Hardhome,8,2,10,86
+5,8,Hardhome,9,2,9,60
+5,8,Hardhome,10,3,51,374
+5,8,Hardhome,11,3,28,204
+5,8,Hardhome,12,6,91,788
+5,8,Hardhome,13,8,58,316
+5,9,The Dance of Dragons,2,2,16,181
+5,9,The Dance of Dragons,3,1,1,4
+5,9,The Dance of Dragons,4,3,12,77
+5,9,The Dance of Dragons,5,2,21,215
+5,9,The Dance of Dragons,6,2,29,258
+5,9,The Dance of Dragons,7,5,61,528
+5,9,The Dance of Dragons,8,5,29,176
+5,9,The Dance of Dragons,9,3,12,80
+5,9,The Dance of Dragons,10,6,51,419
+5,9,The Dance of Dragons,11,5,16,99
+5,9,The Dance of Dragons,12,3,25,124
+5,9,The Dance of Dragons,13,2,7,33
+5,9,The Dance of Dragons,14,1,4,33
+5,9,The Dance of Dragons,15,2,20,193
+5,9,The Dance of Dragons,16,2,38,299
+5,9,The Dance of Dragons,17,4,66,367
+5,9,The Dance of Dragons,18,8,75,675
+5,10,Mother's Mercy,1,4,18,106
+5,10,Mother's Mercy,2,2,5,29
+5,10,Mother's Mercy,3,2,55,465
+5,10,Mother's Mercy,7,2,8,40
+5,10,Mother's Mercy,10,2,8,51
+5,10,Mother's Mercy,11,2,10,112
+5,10,Mother's Mercy,12,2,6,30
+5,10,Mother's Mercy,13,3,21,166
+5,10,Mother's Mercy,14,2,16,108
+5,10,Mother's Mercy,15,3,29,170
+5,10,Mother's Mercy,16,5,10,76
+5,10,Mother's Mercy,17,2,42,333
+5,10,Mother's Mercy,19,5,95,703
+5,10,Mother's Mercy,20,2,17,194
+5,10,Mother's Mercy,21,1,11,72
+5,10,Mother's Mercy,23,1,2,4
+5,10,Mother's Mercy,24,2,62,434
+5,10,Mother's Mercy,26,3,95,349
+5,10,Mother's Mercy,27,2,13,88
+5,10,Mother's Mercy,28,5,18,102
+6,1,The Red Woman,1,2,3,19
+6,1,The Red Woman,2,3,9,65
+6,1,The Red Woman,3,5,25,215
+6,1,The Red Woman,4,3,21,190
+6,1,The Red Woman,5,2,16,125
+6,1,The Red Woman,6,2,24,217
+6,1,The Red Woman,7,6,40,266
+6,1,The Red Woman,8,2,3,22
+6,1,The Red Woman,9,2,47,373
+6,1,The Red Woman,10,3,30,225
+6,1,The Red Woman,11,3,29,208
+6,1,The Red Woman,12,3,11,65
+6,1,The Red Woman,13,3,41,427
+6,1,The Red Woman,14,2,30,216
+6,1,The Red Woman,15,8,56,572
+6,1,The Red Woman,16,2,10,53
+6,1,The Red Woman,17,4,27,268
+6,2,Home,1,8,33,241
+6,2,Home,2,5,27,182
+6,2,Home,3,4,14,122
+6,2,Home,4,2,4,26
+6,2,Home,5,1,9,136
+6,2,Home,7,2,9,89
+6,2,Home,8,3,66,527
+6,2,Home,9,2,20,147
+6,2,Home,10,4,40,330
+6,2,Home,11,1,12,127
+6,2,Home,12,3,16,110
+6,2,Home,13,4,46,379
+6,2,Home,14,2,28,128
+6,2,Home,15,3,35,307
+6,2,Home,16,3,48,435
+6,2,Home,17,2,13,130
+6,2,Home,18,2,37,276
+6,2,Home,19,1,1,2
+6,3,Oathbreaker,1,3,32,218
+6,3,Oathbreaker,2,3,12,82
+6,3,Oathbreaker,3,2,49,418
+6,3,Oathbreaker,4,4,31,197
+6,3,Oathbreaker,5,2,26,187
+6,3,Oathbreaker,6,4,36,295
+6,3,Oathbreaker,7,2,53,531
+6,3,Oathbreaker,8,4,73,541
+6,3,Oathbreaker,9,6,45,377
+6,3,Oathbreaker,10,5,36,352
+6,3,Oathbreaker,11,2,56,502
+6,3,Oathbreaker,12,3,38,242
+6,3,Oathbreaker,13,2,49,435
+6,3,Oathbreaker,14,5,25,185
+6,4,Book of the Stranger,0,2,2,8
+6,4,Book of the Stranger,1,2,14,93
+6,4,Book of the Stranger,2,2,52,424
+6,4,Book of the Stranger,3,3,26,159
+6,4,Book of the Stranger,4,3,44,387
+6,4,Book of the Stranger,5,4,16,145
+6,4,Book of the Stranger,6,6,43,469
+6,4,Book of the Stranger,7,5,41,337
+6,4,Book of the Stranger,8,3,31,252
+6,4,Book of the Stranger,9,2,45,385
+6,4,Book of the Stranger,10,3,14,104
+6,4,Book of the Stranger,11,3,20,167
+6,4,Book of the Stranger,12,4,25,161
+6,4,Book of the Stranger,13,2,51,549
+6,4,Book of the Stranger,14,2,24,137
+6,4,Book of the Stranger,15,3,54,422
+6,4,Book of the Stranger,16,4,40,461
+6,4,Book of the Stranger,18,2,46,288
+6,4,Book of the Stranger,19,2,35,255
+6,4,Book of the Stranger,20,5,44,399
+6,4,Book of the Stranger,21,6,59,508
+6,5,The Door,0,1,1,2
+6,5,The Door,1,1,1,7
+6,5,The Door,2,3,62,567
+6,5,The Door,3,3,25,222
+6,5,The Door,4,6,61,481
+6,5,The Door,5,6,24,168
+6,5,The Door,6,2,17,122
+6,5,The Door,7,3,12,47
+6,5,The Door,8,6,78,707
+6,5,The Door,11,1,3,26
+6,5,The Door,12,1,4,35
+6,5,The Door,13,1,1,11
+6,5,The Door,14,1,2,13
+6,5,The Door,15,1,1,10
+6,5,The Door,16,1,2,14
+6,5,The Door,17,2,3,20
+6,5,The Door,18,2,9,64
+6,5,The Door,19,2,26,205
+6,5,The Door,21,4,23,230
+6,5,The Door,22,4,54,625
+6,5,The Door,25,4,22,114
+6,5,The Door,26,3,38,462
+6,5,The Door,27,2,27,211
+6,5,The Door,28,4,15,102
+6,5,The Door,29,7,115,449
+6,6,Blood of My Blood,1,5,12,49
+6,6,Blood of My Blood,2,2,31,320
+6,6,Blood of My Blood,3,4,40,228
+6,6,Blood of My Blood,4,2,12,110
+6,6,Blood of My Blood,5,2,51,393
+6,6,Blood of My Blood,6,2,3,16
+6,6,Blood of My Blood,7,6,103,783
+6,6,Blood of My Blood,8,2,18,120
+6,6,Blood of My Blood,9,2,11,60
+6,6,Blood of My Blood,10,7,102,767
+6,6,Blood of My Blood,12,2,6,25
+6,6,Blood of My Blood,14,5,35,333
+6,6,Blood of My Blood,15,2,13,141
+6,6,Blood of My Blood,16,3,39,371
+6,6,Blood of My Blood,17,2,30,323
+6,6,Blood of My Blood,18,3,30,228
+6,6,Blood of My Blood,19,2,28,237
+6,7,The Broken Man,1,1,8,47
+6,7,The Broken Man,3,2,42,396
+6,7,The Broken Man,4,2,37,374
+6,7,The Broken Man,5,2,42,316
+6,7,The Broken Man,6,4,33,355
+6,7,The Broken Man,7,2,39,331
+6,7,The Broken Man,8,5,63,515
+6,7,The Broken Man,9,4,78,772
+6,7,The Broken Man,10,3,42,318
+6,7,The Broken Man,11,3,33,293
+6,7,The Broken Man,12,2,50,374
+6,7,The Broken Man,13,3,28,253
+6,7,The Broken Man,15,2,48,432
+6,7,The Broken Man,16,2,27,213
+6,7,The Broken Man,17,2,16,101
+6,7,The Broken Man,18,1,1,3
+6,8,No One,0,1,1,3
+6,8,No One,1,3,23,203
+6,8,No One,2,2,44,324
+6,8,No One,3,5,28,197
+6,8,No One,4,3,26,237
+6,8,No One,5,3,23,218
+6,8,No One,6,2,7,50
+6,8,No One,7,3,42,302
+6,8,No One,8,3,56,493
+6,8,No One,9,3,36,325
+6,8,No One,10,5,24,256
+6,8,No One,11,3,67,510
+6,8,No One,12,1,1,8
+6,8,No One,13,2,86,748
+6,8,No One,14,7,46,368
+6,8,No One,15,3,19,137
+6,8,No One,16,4,46,263
+6,8,No One,17,3,28,251
+6,8,No One,18,2,18,101
+6,8,No One,19,2,6,39
+6,9,Battle of the Bastards,1,2,32,290
+6,9,Battle of the Bastards,2,5,16,174
+6,9,Battle of the Bastards,3,6,22,195
+6,9,Battle of the Bastards,4,3,49,419
+6,9,Battle of the Bastards,5,4,82,739
+6,9,Battle of the Bastards,6,2,33,294
+6,9,Battle of the Bastards,7,2,25,189
+6,9,Battle of the Bastards,9,4,70,669
+6,9,Battle of the Bastards,10,5,48,186
+6,9,Battle of the Bastards,11,2,8,54
+6,9,Battle of the Bastards,12,2,3,21
+6,9,Battle of the Bastards,13,2,25,116
+6,10,The Winds of Winter,4,1,2,11
+6,10,The Winds of Winter,6,3,4,13
+6,10,The Winds of Winter,7,4,27,273
+6,10,The Winds of Winter,9,1,5,22
+6,10,The Winds of Winter,10,2,3,17
+6,10,The Winds of Winter,11,1,1,16
+6,10,The Winds of Winter,12,3,4,40
+6,10,The Winds of Winter,14,1,1,4
+6,10,The Winds of Winter,15,2,9,61
+6,10,The Winds of Winter,19,1,3,44
+6,10,The Winds of Winter,22,1,2,18
+6,10,The Winds of Winter,28,2,12,111
+6,10,The Winds of Winter,30,1,3,13
+6,10,The Winds of Winter,32,1,3,14
+6,10,The Winds of Winter,33,1,1,4
+6,10,The Winds of Winter,41,2,41,278
+6,10,The Winds of Winter,42,2,3,15
+6,10,The Winds of Winter,43,3,52,475
+6,10,The Winds of Winter,44,2,8,69
+6,10,The Winds of Winter,46,2,17,115
+6,10,The Winds of Winter,48,3,50,378
+6,10,The Winds of Winter,49,2,24,166
+6,10,The Winds of Winter,50,5,35,229
+6,10,The Winds of Winter,51,2,58,457
+6,10,The Winds of Winter,52,2,40,372
+6,10,The Winds of Winter,53,2,17,127
+6,10,The Winds of Winter,54,2,27,272
+6,10,The Winds of Winter,55,3,15,125
+6,10,The Winds of Winter,56,2,27,137
+6,10,The Winds of Winter,57,7,40,410
+6,10,The Winds of Winter,58,1,1,3
+6,10,The Winds of Winter,59,1,2,34
+7,1,Dragonstone,1,1,33,276
+7,1,Dragonstone,3,3,12,86
+7,1,Dragonstone,4,7,55,681
+7,1,Dragonstone,5,3,53,504
+7,1,Dragonstone,6,2,77,624
+7,1,Dragonstone,7,2,20,167
+7,1,Dragonstone,8,3,57,585
+7,1,Dragonstone,10,2,52,486
+7,1,Dragonstone,12,4,25,167
+7,1,Dragonstone,13,4,61,552
+7,1,Dragonstone,14,3,99,723
+7,1,Dragonstone,15,2,10,62
+7,1,Dragonstone,16,2,13,95
+7,1,Dragonstone,17,2,5,19
+7,1,Dragonstone,18,1,1,4
+7,2,Stormborn,1,4,79,841
+7,2,Stormborn,2,5,51,526
+7,2,Stormborn,3,3,23,203
+7,2,Stormborn,4,5,59,604
+7,2,Stormborn,5,3,32,226
+7,2,Stormborn,6,3,18,185
+7,2,Stormborn,7,5,70,644
+7,2,Stormborn,8,2,32,205
+7,2,Stormborn,9,2,29,246
+7,2,Stormborn,10,2,22,196
+7,2,Stormborn,11,4,64,381
+7,2,Stormborn,12,1,1,7
+7,2,Stormborn,13,6,65,574
+7,2,Stormborn,14,2,21,205
+7,2,Stormborn,16,1,7,40
+7,2,Stormborn,17,7,56,359
+7,3,The Queen's Justice,1,4,52,375
+7,3,The Queen's Justice,2,2,27,235
+7,3,The Queen's Justice,3,6,147,1580
+7,3,The Queen's Justice,4,2,7,38
+7,3,The Queen's Justice,5,1,6,49
+7,3,The Queen's Justice,6,3,24,243
+7,3,The Queen's Justice,7,3,64,661
+7,3,The Queen's Justice,8,1,1,2
+7,3,The Queen's Justice,9,3,9,63
+7,3,The Queen's Justice,10,2,46,468
+7,3,The Queen's Justice,11,2,53,597
+7,3,The Queen's Justice,12,2,38,325
+7,3,The Queen's Justice,13,2,20,183
+7,3,The Queen's Justice,14,6,49,446
+7,3,The Queen's Justice,15,2,30,224
+7,3,The Queen's Justice,16,3,31,227
+7,3,The Queen's Justice,17,2,28,195
+7,3,The Queen's Justice,18,4,22,178
+7,3,The Queen's Justice,19,1,10,78
+7,3,The Queen's Justice,20,1,12,128
+7,3,The Queen's Justice,21,2,17,168
+7,3,The Queen's Justice,22,2,77,682
+7,4,The Spoils of War,1,5,41,402
+7,4,The Spoils of War,2,2,25,261
+7,4,The Spoils of War,3,3,42,363
+7,4,The Spoils of War,4,3,44,325
+7,4,The Spoils of War,5,3,12,80
+7,4,The Spoils of War,6,2,35,213
+7,4,The Spoils of War,7,3,32,202
+7,4,The Spoils of War,8,2,6,37
+7,4,The Spoils of War,9,3,40,281
+7,4,The Spoils of War,10,4,41,342
+7,4,The Spoils of War,11,3,22,171
+7,4,The Spoils of War,12,3,47,363
+7,4,The Spoils of War,13,4,15,86
+7,4,The Spoils of War,14,7,69,396
+7,5,Eastwatch,1,2,20,151
+7,5,Eastwatch,3,4,47,471
+7,5,Eastwatch,4,3,42,411
+7,5,Eastwatch,5,4,32,249
+7,5,Eastwatch,6,1,2,8
+7,5,Eastwatch,7,4,46,500
+7,5,Eastwatch,8,2,26,231
+7,5,Eastwatch,9,6,50,534
+7,5,Eastwatch,10,4,40,353
+7,5,Eastwatch,11,2,10,81
+7,5,Eastwatch,12,3,42,365
+7,5,Eastwatch,13,2,30,257
+7,5,Eastwatch,14,5,50,348
+7,5,Eastwatch,15,3,36,268
+7,5,Eastwatch,16,3,40,339
+7,5,Eastwatch,17,4,14,132
+7,5,Eastwatch,18,2,18,205
+7,5,Eastwatch,20,2,3,29
+7,5,Eastwatch,22,2,6,43
+7,5,Eastwatch,24,4,17,121
+7,5,Eastwatch,25,8,35,315
+7,6,Beyond the Wall,1,7,96,709
+7,6,Beyond the Wall,2,2,105,938
+7,6,Beyond the Wall,3,5,90,648
+7,6,Beyond the Wall,4,2,96,972
+7,6,Beyond the Wall,5,6,14,57
+7,6,Beyond the Wall,6,2,36,331
+7,6,Beyond the Wall,7,5,27,172
+7,6,Beyond the Wall,10,2,6,23
+7,6,Beyond the Wall,11,4,34,280
+7,6,Beyond the Wall,12,3,33,292
+7,6,Beyond the Wall,13,2,15,113
+7,6,Beyond the Wall,14,5,16,50
+7,6,Beyond the Wall,15,2,2,11
+7,6,Beyond the Wall,16,2,2,13
+7,6,Beyond the Wall,18,2,39,346
+7,6,Beyond the Wall,19,2,29,192
+7,7,The Dragon and the Wolf,1,3,22,149
+7,7,The Dragon and the Wolf,2,2,6,50
+7,7,The Dragon and the Wolf,4,2,12,101
+7,7,The Dragon and the Wolf,5,15,221,1916
+7,7,The Dragon and the Wolf,6,3,91,834
+7,7,The Dragon and the Wolf,7,3,38,306
+7,7,The Dragon and the Wolf,8,2,51,426
+7,7,The Dragon and the Wolf,9,3,15,185
+7,7,The Dragon and the Wolf,10,2,41,337
+7,7,The Dragon and the Wolf,11,2,33,228
+7,7,The Dragon and the Wolf,12,1,1,9
+7,7,The Dragon and the Wolf,13,5,71,623
+7,7,The Dragon and the Wolf,14,3,100,911
+7,7,The Dragon and the Wolf,18,2,46,306
+7,7,The Dragon and the Wolf,19,3,10,77
+7,7,The Dragon and the Wolf,20,1,2,9
+7,7,The Dragon and the Wolf,21,2,5,25
+7,7,The Dragon and the Wolf,22,1,4,27
+7,7,The Dragon and the Wolf,23,2,23,175
+7,7,The Dragon and the Wolf,25,2,6,28
+8,1,Winterfell,1,3,7,55
+8,1,Winterfell,2,4,14,101
+8,1,Winterfell,3,7,40,382
+8,1,Winterfell,4,4,28,209
+8,1,Winterfell,5,2,23,128
+8,1,Winterfell,6,2,3,21
+8,1,Winterfell,7,2,13,96
+8,1,Winterfell,8,3,33,231
+8,1,Winterfell,9,5,44,382
+8,1,Winterfell,10,2,14,119
+8,1,Winterfell,12,2,13,102
+8,1,Winterfell,13,4,28,267
+8,1,Winterfell,14,3,9,76
+8,1,Winterfell,15,2,11,66
+8,1,Winterfell,16,2,6,48
+8,1,Winterfell,17,3,33,236
+8,1,Winterfell,18,2,24,222
+8,1,Winterfell,19,3,32,230
+8,1,Winterfell,20,2,9,56
+8,1,Winterfell,21,2,54,386
+8,1,Winterfell,22,3,3,21
+8,1,Winterfell,23,3,9,68
+8,2,A Knight of the Seven Kingdoms,1,7,54,521
+8,2,A Knight of the Seven Kingdoms,2,2,7,81
+8,2,A Knight of the Seven Kingdoms,3,2,39,243
+8,2,A Knight of the Seven Kingdoms,4,2,15,119
+8,2,A Knight of the Seven Kingdoms,5,2,37,304
+8,2,A Knight of the Seven Kingdoms,6,3,33,199
+8,2,A Knight of the Seven Kingdoms,7,2,20,166
+8,2,A Knight of the Seven Kingdoms,8,4,52,476
+8,2,A Knight of the Seven Kingdoms,9,2,6,63
+8,2,A Knight of the Seven Kingdoms,10,7,31,259
+8,2,A Knight of the Seven Kingdoms,11,11,72,588
+8,2,A Knight of the Seven Kingdoms,12,2,12,112
+8,2,A Knight of the Seven Kingdoms,13,3,28,193
+8,2,A Knight of the Seven Kingdoms,14,6,61,456
+8,2,A Knight of the Seven Kingdoms,15,3,28,235
+8,2,A Knight of the Seven Kingdoms,16,2,33,211
+8,2,A Knight of the Seven Kingdoms,17,5,39,286
+8,2,A Knight of the Seven Kingdoms,18,3,31,234
+8,2,A Knight of the Seven Kingdoms,19,5,23,142
+8,2,A Knight of the Seven Kingdoms,20,3,28,233
+8,3,The Long Night,1,2,5,25
+8,3,The Long Night,2,3,7,42
+8,3,The Long Night,4,3,3,16
+8,3,The Long Night,6,4,10,49
+8,3,The Long Night,9,7,26,75
+8,3,The Long Night,10,3,5,20
+8,3,The Long Night,11,4,27,219
+8,3,The Long Night,12,2,10,48
+8,3,The Long Night,13,4,15,51
+8,3,The Long Night,14,4,13,59
+8,3,The Long Night,18,4,17,99
+8,3,The Long Night,19,1,4,16
+8,3,The Long Night,20,2,2,5
+8,3,The Long Night,22,1,2,6
+8,3,The Long Night,24,2,2,4
+8,3,The Long Night,31,1,1,2
+8,3,The Long Night,37,1,3,11
+8,3,The Long Night,48,1,1,4
+8,4,The Last of the Starks,1,1,8,112
+8,4,The Last of the Starks,2,15,164,1159
+8,4,The Last of the Starks,3,2,19,162
+8,4,The Last of the Starks,4,2,34,211
+8,4,The Last of the Starks,5,2,50,421
+8,4,The Last of the Starks,7,8,42,503
+8,4,The Last of the Starks,8,4,40,296
+8,4,The Last of the Starks,9,3,93,773
+8,4,The Last of the Starks,10,2,18,103
+8,4,The Last of the Starks,12,2,33,313
+8,4,The Last of the Starks,13,4,31,260
+8,4,The Last of the Starks,14,2,36,284
+8,4,The Last of the Starks,15,2,2,7
+8,4,The Last of the Starks,16,1,3,6
+8,4,The Last of the Starks,17,3,13,134
+8,4,The Last of the Starks,18,4,24,282
+8,4,The Last of the Starks,19,2,59,541
+8,4,The Last of the Starks,20,3,7,59
+8,4,The Last of the Starks,21,2,18,135
+8,4,The Last of the Starks,22,4,40,316
+8,5,The Bells,1,2,14,71
+8,5,The Bells,2,2,30,258
+8,5,The Bells,3,2,35,224
+8,5,The Bells,4,3,8,56
+8,5,The Bells,5,2,19,148
+8,5,The Bells,6,2,30,281
+8,5,The Bells,9,3,7,52
+8,5,The Bells,10,5,82,712
+8,5,The Bells,11,5,14,52
+8,5,The Bells,12,1,4,11
+8,5,The Bells,13,2,14,97
+8,5,The Bells,16,2,9,23
+8,5,The Bells,17,2,12,89
+8,5,The Bells,20,2,4,47
+8,5,The Bells,21,1,5,31
+8,5,The Bells,22,2,16,110
+8,5,The Bells,23,3,7,44
+8,5,The Bells,24,2,3,13
+8,5,The Bells,26,2,7,20
+8,5,The Bells,27,1,1,3
+8,5,The Bells,28,4,29,104
+8,5,The Bells,29,2,23,125
+8,6,The Iron Throne,1,2,4,24
+8,6,The Iron Throne,2,3,20,128
+8,6,The Iron Throne,4,4,35,281
+8,6,The Iron Throne,5,2,100,884
+8,6,The Iron Throne,7,2,49,396
+8,6,The Iron Throne,9,16,138,1134
+8,6,The Iron Throne,10,2,18,189
+8,6,The Iron Throne,11,6,23,157
+8,6,The Iron Throne,13,6,63,545
