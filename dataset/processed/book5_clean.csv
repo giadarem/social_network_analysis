@@ -1,0 +1,759 @@
+Source,Target,book,weight
+Aegon I Targaryen,Daenerys Targaryen,5.0,4
+Aegon Targaryen,Daenerys Targaryen,5.0,11
+Aegon Targaryen,Elia Martell,5.0,4
+Aegon Targaryen,Franklyn Flowers,5.0,3
+Aegon Targaryen,Haldon,5.0,14
+Aegon Targaryen,Harry Strickland,5.0,9
+Aegon Targaryen,Jon Connington,5.0,16
+Aegon Targaryen,Lemore,5.0,10
+Aegon Targaryen,Rhaegar Targaryen,5.0,9
+Aegon Targaryen,Rhaenys Targaryen,5.0,4
+Aegon Targaryen,Rolly Duckfield,5.0,11
+Aegon Targaryen,Tyrion Lannister,5.0,23
+Aegon Targaryen,Tywin Lannister,5.0,3
+Aegon Targaryen,Viserys Targaryen,5.0,3
+Aegon Targaryen,Yandry,5.0,6
+Aegon Targaryen,Ysilla,5.0,4
+Aemon Targaryen,Clydas,5.0,7
+Aemon Targaryen,Gilly,5.0,3
+Aemon Targaryen,Jon Snow,5.0,12
+Aemon Targaryen,Samwell Tarly,5.0,16
+Aemon Targaryen,Stannis Baratheon,5.0,3
+Aenys Frey,Hosteen Frey,5.0,6
+Aenys Frey,Theon Greyjoy,5.0,3
+Aenys Frey,Wyman Manderly,5.0,4
+Aeron Greyjoy,Euron Greyjoy,5.0,4
+Aeron Greyjoy,Victarion Greyjoy,5.0,3
+Aerys II Targaryen,Rhaegar Targaryen,5.0,5
+Aerys II Targaryen,Robert Baratheon,5.0,5
+Aerys II Targaryen,Tywin Lannister,5.0,6
+Aggo,Barristan Selmy,5.0,3
+Aggo,Daario Naharis,5.0,4
+Aggo,Daenerys Targaryen,5.0,9
+Aggo,Grey Worm,5.0,5
+Aggo,Jhogo,5.0,6
+Aggo,Rakharo,5.0,9
+Alliser Thorne,Jon Snow,5.0,6
+Alys Karstark,Jon Snow,5.0,13
+Alys Karstark,Melisandre,5.0,6
+Alys Karstark,Sigorn,5.0,5
+Alysane Mormont,Asha Greyjoy,5.0,18
+Alysane Mormont,Justin Massey,5.0,5
+Alysane Mormont,Stannis Baratheon,5.0,5
+Archibald Yronwood,Cletus Yronwood,5.0,5
+Archibald Yronwood,Gerris Drinkwater,5.0,13
+Archibald Yronwood,Quentyn Martell,5.0,21
+Archibald Yronwood,Tattered Prince,5.0,4
+Areo Hotah,Arianne Martell,5.0,11
+Areo Hotah,Arys Oakheart,5.0,4
+Areo Hotah,Balon Swann,5.0,4
+Areo Hotah,Doran Martell,5.0,12
+Areo Hotah,Ellaria Sand,5.0,3
+Areo Hotah,Obara Sand,5.0,6
+Arianne Martell,Balon Swann,5.0,5
+Arianne Martell,Doran Martell,5.0,11
+Arianne Martell,Ellaria Sand,5.0,3
+Arianne Martell,Myrcella Baratheon,5.0,4
+Arianne Martell,Obara Sand,5.0,5
+Arnolf Karstark,Arthor Karstark,5.0,3
+Arnolf Karstark,Asha Greyjoy,5.0,3
+Arnolf Karstark,Mors Umber,5.0,4
+Arnolf Karstark,Rickard Karstark,5.0,3
+Arnolf Karstark,Stannis Baratheon,5.0,7
+Arron,Emrick,5.0,6
+Arron,Hareth,5.0,4
+Arron,Satin,5.0,4
+Arya Stark,Bran Stark,5.0,7
+Arya Stark,Brusco,5.0,4
+Arya Stark,Eddard Stark,5.0,4
+Arya Stark,Jeyne Poole,5.0,4
+Arya Stark,Jon Snow,5.0,12
+Arya Stark,Kindly Man,5.0,4
+Arya Stark,Mance Rayder,5.0,3
+Arya Stark,Melisandre,5.0,4
+Arya Stark,Ramsay Snow,5.0,5
+Arya Stark,Sansa Stark,5.0,4
+Arya Stark,Theon Greyjoy,5.0,7
+Arya Stark,Waif,5.0,3
+Arys Oakheart,Gerold Dayne,5.0,3
+Asha Greyjoy,Clayton Suggs,5.0,4
+Asha Greyjoy,Euron Greyjoy,5.0,4
+Asha Greyjoy,Galbart Glover,5.0,8
+Asha Greyjoy,Godry Farring,5.0,3
+Asha Greyjoy,Grimtongue,5.0,3
+Asha Greyjoy,Hagen,5.0,3
+Asha Greyjoy,Justin Massey,5.0,15
+Asha Greyjoy,Qarl the Maid,5.0,8
+Asha Greyjoy,Robert Baratheon,5.0,4
+Asha Greyjoy,Rolfe the Dwarf,5.0,3
+Asha Greyjoy,Stannis Baratheon,5.0,16
+Asha Greyjoy,Sybelle Glover,5.0,3
+Asha Greyjoy,Theon Greyjoy,5.0,7
+Asha Greyjoy,Torgon Greyiron,5.0,3
+Asha Greyjoy,Tristifer Botley,5.0,12
+Asha Greyjoy,Tycho Nestoris,5.0,3
+Ashara Dayne,Elia Martell,5.0,3
+Axell Florent,Jon Snow,5.0,4
+Axell Florent,Melisandre,5.0,5
+Axell Florent,Selyse Florent,5.0,8
+Axell Florent,Shireen Baratheon,5.0,3
+Axell Florent,Stannis Baratheon,5.0,3
+Azor Ahai,Stannis Baratheon,5.0,3
+Balon Greyjoy,Euron Greyjoy,5.0,3
+Balon Greyjoy,Theon Greyjoy,5.0,3
+Balon Swann,Doran Martell,5.0,11
+Balon Swann,Gerold Dayne,5.0,3
+Balon Swann,Myrcella Baratheon,5.0,4
+Balon Swann,Tyrion Lannister,5.0,3
+Barbrey Dustin,Jeyne Poole,5.0,5
+Barbrey Dustin,Ramsay Snow,5.0,5
+Barbrey Dustin,Roger Ryswell,5.0,4
+Barbrey Dustin,Roose Bolton,5.0,3
+Barbrey Dustin,Stannis Baratheon,5.0,3
+Barbrey Dustin,Theon Greyjoy,5.0,17
+Barristan Selmy,Belwas,5.0,9
+Barristan Selmy,Ben Plumm,5.0,4
+Barristan Selmy,Bloodbeard,5.0,3
+Barristan Selmy,Daario Naharis,5.0,18
+Barristan Selmy,Daenerys Targaryen,5.0,75
+Barristan Selmy,Galazza Galare,5.0,5
+Barristan Selmy,Gerris Drinkwater,5.0,4
+Barristan Selmy,Grazhar,5.0,3
+Barristan Selmy,Grey Worm,5.0,6
+Barristan Selmy,Groleo,5.0,8
+Barristan Selmy,Hizdahr zo Loraq,5.0,42
+Barristan Selmy,Jhogo,5.0,3
+Barristan Selmy,Khrazz,5.0,8
+Barristan Selmy,Larraq,5.0,3
+Barristan Selmy,Missandei,5.0,8
+Barristan Selmy,Quentyn Martell,5.0,22
+Barristan Selmy,Reznak mo Reznak,5.0,7
+Barristan Selmy,Rhaegar Targaryen,5.0,3
+Barristan Selmy,Skahaz mo Kandaq,5.0,21
+Barristan Selmy,Steelskin,5.0,3
+Barristan Selmy,Tyrion Lannister,5.0,3
+Barristan Selmy,Varys,5.0,3
+Barristan Selmy,Widower,5.0,3
+Barristan Selmy,Xaro Xhoan Daxos,5.0,3
+Barsena,Daenerys Targaryen,5.0,4
+Bartimus,Davos Seaworth,5.0,4
+Belaquo,Goghor the Giant,5.0,7
+Belaquo,Hizdahr zo Loraq,5.0,3
+Belaquo,Irri,5.0,3
+Belaquo,Spotted Cat,5.0,5
+Belwas,Daenerys Targaryen,5.0,13
+Belwas,Hizdahr zo Loraq,5.0,11
+Belwas,Quentyn Martell,5.0,3
+Belwas,Skahaz mo Kandaq,5.0,3
+Ben Bones,Ramsay Snow,5.0,5
+Ben Bones,Theon Greyjoy,5.0,4
+Ben Plumm,Daario Naharis,5.0,9
+Ben Plumm,Daenerys Targaryen,5.0,14
+Ben Plumm,Hizdahr zo Loraq,5.0,3
+Ben Plumm,Kasporio,5.0,3
+Ben Plumm,Penny,5.0,3
+Ben Plumm,Tybero Istarion,5.0,5
+Ben Plumm,Tyrion Lannister,5.0,4
+Benerro,Daenerys Targaryen,5.0,3
+Benerro,Haldon,5.0,4
+Benerro,Moqorro,5.0,4
+Benerro,Tyrion Lannister,5.0,7
+Benethon Scales,Narbert Grandison,5.0,3
+Benethon Scales,Selyse Florent,5.0,4
+Benjen Stark,Jon Snow,5.0,4
+Black Balaq,Franklyn Flowers,5.0,3
+Bloodbeard,Daenerys Targaryen,5.0,3
+Bloodbeard,Hizdahr zo Loraq,5.0,5
+Bloodbeard,Tattered Prince,5.0,3
+Boros Blount,Meryn Trant,5.0,3
+Boros Blount,Tommen Baratheon,5.0,4
+Bowen Marsh,Cellador,5.0,8
+Bowen Marsh,Eddison Tollett,5.0,9
+Bowen Marsh,Jon Snow,5.0,45
+Bowen Marsh,Mance Rayder,5.0,5
+Bowen Marsh,Othell Yarwyck,5.0,19
+Bowen Marsh,Satin,5.0,3
+Bowen Marsh,Stannis Baratheon,5.0,3
+Bowen Marsh,Tormund,5.0,5
+Bowen Marsh,Wick Whittlestick,5.0,5
+Bran Stark,Brynden Rivers,5.0,14
+Bran Stark,Coldhands,5.0,6
+Bran Stark,Eddard Stark,5.0,4
+Bran Stark,Hodor,5.0,50
+Bran Stark,Jojen Reed,5.0,17
+Bran Stark,Jon Snow,5.0,4
+Bran Stark,Leaf,5.0,5
+Bran Stark,Meera Reed,5.0,33
+Bran Stark,Rickon Stark,5.0,7
+Bran Stark,Robb Stark,5.0,6
+Bran Stark,Theon Greyjoy,5.0,8
+Brandon Norrey,Jon Snow,5.0,3
+Brandon Norrey,Torghen Flint,5.0,3
+Brea,Brusco,5.0,3
+Brienne of Tarth,Cersei Lannister,5.0,3
+Brienne of Tarth,Jaime Lannister,5.0,3
+Brus Buckler,Malegorn,5.0,6
+Brus Buckler,Narbert Grandison,5.0,4
+Brus Buckler,Selyse Florent,5.0,5
+Brynden Rivers,Meera Reed,5.0,3
+Brynden Tully,Jaime Lannister,5.0,4
+Bump,Varamyr,5.0,5
+Caggo,Gerris Drinkwater,5.0,3
+Caggo,Lucifer Long,5.0,3
+Caggo,Meris,5.0,7
+Caggo,Quentyn Martell,5.0,7
+Caggo,Tattered Prince,5.0,4
+Caleotte,Doran Martell,5.0,3
+Caleotte,Gregor Clegane,5.0,4
+Camarron,Spotted Cat,5.0,3
+Catelyn Stark,Eddard Stark,5.0,5
+Cellador,Clydas,5.0,3
+Cellador,Jon Snow,5.0,3
+Cellador,Othell Yarwyck,5.0,8
+Cersei Lannister,Daenerys Targaryen,5.0,3
+Cersei Lannister,Doran Martell,5.0,3
+Cersei Lannister,Dunsen,5.0,3
+Cersei Lannister,Gregor Clegane,5.0,4
+Cersei Lannister,High Sparrow,5.0,11
+Cersei Lannister,Ilyn Payne,5.0,4
+Cersei Lannister,Jaime Lannister,5.0,13
+Cersei Lannister,Joffrey Baratheon,5.0,3
+Cersei Lannister,Kevan Lannister,5.0,10
+Cersei Lannister,Lancel Lannister,5.0,6
+Cersei Lannister,Mace Tyrell,5.0,3
+Cersei Lannister,Margaery Tyrell,5.0,6
+Cersei Lannister,Meryn Trant,5.0,3
+Cersei Lannister,Moelle,5.0,4
+Cersei Lannister,Myrcella Baratheon,5.0,4
+Cersei Lannister,Osney Kettleblack,5.0,3
+Cersei Lannister,Qyburn,5.0,3
+Cersei Lannister,Rafford,5.0,3
+Cersei Lannister,Rhaegar Targaryen,5.0,3
+Cersei Lannister,Robert Baratheon,5.0,7
+Cersei Lannister,Robert Strong,5.0,4
+Cersei Lannister,Scolera,5.0,5
+Cersei Lannister,Stannis Baratheon,5.0,5
+Cersei Lannister,Tommen Baratheon,5.0,13
+Cersei Lannister,Tyrion Lannister,5.0,5
+Cersei Lannister,Tywin Lannister,5.0,3
+Cersei Lannister,Unella,5.0,10
+Clayton Suggs,Godry Farring,5.0,5
+Clayton Suggs,Stannis Baratheon,5.0,6
+Cleon,Daenerys Targaryen,5.0,9
+Cleon,Quentyn Martell,5.0,3
+Cletus Yronwood,Daenerys Targaryen,5.0,3
+Cletus Yronwood,Gerris Drinkwater,5.0,5
+Cletus Yronwood,Kedry,5.0,3
+Cletus Yronwood,Quentyn Martell,5.0,7
+Clydas,Jon Snow,5.0,20
+Clydas,Mully,5.0,4
+Clydas,Stannis Baratheon,5.0,3
+Coldhands,Hodor,5.0,4
+Coldhands,Meera Reed,5.0,3
+Corliss Penny,Stannis Baratheon,5.0,3
+Cotter Pyke,Denys Mallister,5.0,4
+Cotter Pyke,Jon Snow,5.0,11
+Cotter Pyke,Selyse Florent,5.0,3
+Cromm,Grimtongue,5.0,4
+Cromm,Hagen,5.0,4
+Daario Naharis,Daenerys Targaryen,5.0,50
+Daario Naharis,Grey Worm,5.0,6
+Daario Naharis,Groleo,5.0,4
+Daario Naharis,Hero,5.0,7
+Daario Naharis,Hizdahr zo Loraq,5.0,14
+Daario Naharis,Irri,5.0,7
+Daario Naharis,Jhiqui,5.0,5
+Daario Naharis,Jhogo,5.0,9
+Daario Naharis,Missandei,5.0,4
+Daario Naharis,Quentyn Martell,5.0,5
+Daario Naharis,Rakharo,5.0,4
+Daario Naharis,Skahaz mo Kandaq,5.0,9
+Daenerys Targaryen,Daeron II Targaryen,5.0,3
+Daenerys Targaryen,Doran Martell,5.0,3
+Daenerys Targaryen,Drogo,5.0,7
+Daenerys Targaryen,Eroeh,5.0,3
+Daenerys Targaryen,Ezzara,5.0,3
+Daenerys Targaryen,Galazza Galare,5.0,19
+Daenerys Targaryen,Gerris Drinkwater,5.0,15
+Daenerys Targaryen,Ghael,5.0,5
+Daenerys Targaryen,Grey Worm,5.0,11
+Daenerys Targaryen,Groleo,5.0,4
+Daenerys Targaryen,Hero,5.0,5
+Daenerys Targaryen,Hizdahr zo Loraq,5.0,96
+Daenerys Targaryen,Illyrio Mopatis,5.0,12
+Daenerys Targaryen,Irri,5.0,25
+Daenerys Targaryen,Jhiqui,5.0,15
+Daenerys Targaryen,Jhogo,5.0,6
+Daenerys Targaryen,Jon Connington,5.0,6
+Daenerys Targaryen,Jorah Mormont,5.0,4
+Daenerys Targaryen,Lysono Maar,5.0,3
+Daenerys Targaryen,Mace Tyrell,5.0,3
+Daenerys Targaryen,Marselen,5.0,3
+Daenerys Targaryen,Meris,5.0,6
+Daenerys Targaryen,Mezzara,5.0,4
+Daenerys Targaryen,Miklaz,5.0,3
+Daenerys Targaryen,Missandei,5.0,37
+Daenerys Targaryen,Moqorro,5.0,3
+Daenerys Targaryen,Penny,5.0,4
+Daenerys Targaryen,Qavo Nogarys,5.0,5
+Daenerys Targaryen,Qezza,5.0,6
+Daenerys Targaryen,Quaithe,5.0,6
+Daenerys Targaryen,Quentyn Martell,5.0,58
+Daenerys Targaryen,Rakharo,5.0,7
+Daenerys Targaryen,Reznak mo Reznak,5.0,19
+Daenerys Targaryen,Rhaegar Targaryen,5.0,10
+Daenerys Targaryen,Robert Baratheon,5.0,3
+Daenerys Targaryen,Skahaz mo Kandaq,5.0,33
+Daenerys Targaryen,Spotted Cat,5.0,3
+Daenerys Targaryen,Symon Stripeback,5.0,4
+Daenerys Targaryen,Tattered Prince,5.0,4
+Daenerys Targaryen,Tyrion Lannister,5.0,17
+Daenerys Targaryen,Varys,5.0,3
+Daenerys Targaryen,Victarion Greyjoy,5.0,7
+Daenerys Targaryen,Viserys Targaryen,5.0,7
+Daenerys Targaryen,Xaro Xhoan Daxos,5.0,16
+Daenerys Targaryen,Yurkhaz zo Yunzak,5.0,4
+Dalla,Gilly,5.0,4
+Dalla,Mance Rayder,5.0,5
+Dalla,Melisandre,5.0,3
+Dalla,Stannis Baratheon,5.0,5
+Dalla,Val,5.0,5
+Damon Dance for Me,Grunt,5.0,3
+Damon Dance for Me,Ramsay Snow,5.0,7
+Damon Dance for Me,Skinner,5.0,7
+Damon Dance for Me,Sour Alyn,5.0,4
+Damon Dance for Me,Theon Greyjoy,5.0,5
+Davos Seaworth,Eddard Stark,5.0,4
+Davos Seaworth,Garth,5.0,4
+Davos Seaworth,Godric Borrell,5.0,9
+Davos Seaworth,Leona Woolfield,5.0,3
+Davos Seaworth,Marlon Manderly,5.0,5
+Davos Seaworth,Melisandre,5.0,4
+Davos Seaworth,Robb Stark,5.0,3
+Davos Seaworth,Robett Glover,5.0,4
+Davos Seaworth,Salladhor Saan,5.0,11
+Davos Seaworth,Stannis Baratheon,5.0,21
+Davos Seaworth,Sybell Spicer,5.0,3
+Davos Seaworth,Wyman Manderly,5.0,32
+Denys Mallister,Jon Snow,5.0,4
+Denzo Dhan,Meris,5.0,3
+Devan Seaworth,Jon Snow,5.0,5
+Devan Seaworth,Melisandre,5.0,4
+Devan Seaworth,Stannis Baratheon,5.0,14
+Dick Straw,Hugh Hungerford,5.0,3
+Dick Straw,Tattered Prince,5.0,4
+Donal Noye,Jon Snow,5.0,7
+Donal Noye,Qhorin Halfhand,5.0,3
+Doran Martell,Ellaria Sand,5.0,3
+Doran Martell,Gregor Clegane,5.0,4
+Doran Martell,Myrcella Baratheon,5.0,5
+Doran Martell,Nymeria Sand,5.0,3
+Doran Martell,Obara Sand,5.0,4
+Doran Martell,Oberyn Martell,5.0,5
+Doran Martell,Quentyn Martell,5.0,4
+Doran Martell,Robert Baratheon,5.0,3
+Doran Martell,Viserys Targaryen,5.0,3
+Draqaz,Miklaz,5.0,3
+Drogo,Viserys Targaryen,5.0,4
+Dryn,Tormund,5.0,3
+Dunsen,Gregor Clegane,5.0,3
+Dunsen,Ilyn Payne,5.0,3
+Dunsen,Meryn Trant,5.0,3
+Dunsen,Rafford,5.0,3
+Eddard Stark,Jon Snow,5.0,10
+Eddard Stark,Ramsay Snow,5.0,4
+Eddard Stark,Robb Stark,5.0,6
+Eddard Stark,Robert Baratheon,5.0,7
+Eddard Stark,Roose Bolton,5.0,5
+Eddard Stark,Sansa Stark,5.0,3
+Eddard Stark,Stannis Baratheon,5.0,6
+Eddard Stark,Theon Greyjoy,5.0,9
+Eddard Stark,Willam Dustin,5.0,4
+Eddard Stark,Wyman Manderly,5.0,4
+Eddison Tollett,Emmett,5.0,8
+Eddison Tollett,Gilly,5.0,3
+Eddison Tollett,Hobb,5.0,4
+Eddison Tollett,Janos Slynt,5.0,4
+Eddison Tollett,Jon Snow,5.0,25
+Eddison Tollett,Mully,5.0,3
+Eddison Tollett,Satin,5.0,3
+Elia Martell,Rhaegar Targaryen,5.0,6
+Emmett,Hareth,5.0,3
+Emmett,Hop Robin,5.0,4
+Emmett,Janos Slynt,5.0,4
+Emmett,Jon Snow,5.0,15
+Emrick,Hareth,5.0,3
+Emrick,Satin,5.0,3
+Euron Greyjoy,Victarion Greyjoy,5.0,7
+Franklyn Flowers,Jon Connington,5.0,4
+Frenya,Holly,5.0,6
+Frenya,Theon Greyjoy,5.0,3
+Fulk,Jon Snow,5.0,4
+Fulk,Mully,5.0,5
+Galazza Galare,Grazhar,5.0,4
+Galazza Galare,Hizdahr zo Loraq,5.0,12
+Galazza Galare,Reznak mo Reznak,5.0,5
+Galazza Galare,Skahaz mo Kandaq,5.0,12
+Garth,Sybell Spicer,5.0,3
+Garth Greyfeather,Hairy Hal,5.0,4
+Garth Greyfeather,Jack Bulwer,5.0,4
+Garth Greyfeather,Jon Snow,5.0,3
+Gerold Dayne,Myrcella Baratheon,5.0,3
+Gerrick Kingsblood,Jon Snow,5.0,5
+Gerrick Kingsblood,Raymun Redbeard,5.0,3
+Gerris Drinkwater,Hizdahr zo Loraq,5.0,4
+Gerris Drinkwater,Meris,5.0,4
+Gerris Drinkwater,Quentyn Martell,5.0,49
+Gerris Drinkwater,Tattered Prince,5.0,3
+Gilly,Jon Snow,5.0,10
+Gilly,Mance Rayder,5.0,3
+Gilly,Melisandre,5.0,4
+Gilly,Samwell Tarly,5.0,8
+Godry Farring,Jon Snow,5.0,3
+Godry Farring,Justin Massey,5.0,3
+Godry Farring,Mance Rayder,5.0,3
+Godry Farring,Melisandre,5.0,3
+Godry Farring,Stannis Baratheon,5.0,9
+Goghor the Giant,Hizdahr zo Loraq,5.0,5
+Goghor the Giant,Khrazz,5.0,4
+Goghor the Giant,Spotted Cat,5.0,6
+Grazhar,Qezza,5.0,5
+Gregor Clegane,Ilyn Payne,5.0,3
+Gregor Clegane,Meryn Trant,5.0,3
+Gregor Clegane,Oberyn Martell,5.0,3
+Gregor Clegane,Rafford,5.0,3
+Grenn,Pypar,5.0,3
+Grenn,Todder,5.0,3
+Grey Worm,Hizdahr zo Loraq,5.0,3
+Grey Worm,Irri,5.0,4
+Grey Worm,Skahaz mo Kandaq,5.0,6
+Grimtongue,Hagen,5.0,5
+Grimtongue,Lorren,5.0,5
+Groleo,Hero,5.0,4
+Groleo,Jhogo,5.0,5
+Groleo,Skahaz mo Kandaq,5.0,3
+Grunt,Sour Alyn,5.0,7
+Grunt,Theon Greyjoy,5.0,3
+Hagen,Lorren,5.0,3
+Hagen,Qarl the Maid,5.0,3
+Hagen,Tristifer Botley,5.0,3
+Haggon,Varamyr,5.0,8
+Hairy Hal,Jack Bulwer,5.0,3
+Hairy Hal,Jon Snow,5.0,4
+Haldon,Illyrio Mopatis,5.0,3
+Haldon,Jon Connington,5.0,13
+Haldon,Lemore,5.0,4
+Haldon,Pono,5.0,3
+Haldon,Qavo Nogarys,5.0,5
+Haldon,Rolly Duckfield,5.0,26
+Haldon,Tyrion Lannister,5.0,54
+Haldon,Yandry,5.0,4
+Haldon,Ysilla,5.0,5
+Hareth,Hop Robin,5.0,5
+Hareth,Jon Snow,5.0,10
+Hareth,Leathers,5.0,3
+Hareth,Rory,5.0,4
+Hareth,Satin,5.0,6
+Harl,Lorren,5.0,3
+Harry Strickland,Jon Connington,5.0,18
+Harry Strickland,Myles Toyne,5.0,4
+Harwood Stout,Theon Greyjoy,5.0,5
+Harys Swyft,Pycelle,5.0,4
+Hero,Jhogo,5.0,8
+High Sparrow,Kevan Lannister,5.0,5
+High Sparrow,Unella,5.0,6
+Hizdahr zo Loraq,Irri,5.0,3
+Hizdahr zo Loraq,Jhiqui,5.0,3
+Hizdahr zo Loraq,Khrazz,5.0,9
+Hizdahr zo Loraq,Marghaz zo Loraq,5.0,5
+Hizdahr zo Loraq,Missandei,5.0,6
+Hizdahr zo Loraq,Qezza,5.0,3
+Hizdahr zo Loraq,Quentyn Martell,5.0,15
+Hizdahr zo Loraq,Reznak mo Reznak,5.0,13
+Hizdahr zo Loraq,Skahaz mo Kandaq,5.0,29
+Hizdahr zo Loraq,Spotted Cat,5.0,5
+Hizdahr zo Loraq,Steelskin,5.0,3
+Hobb,Jon Snow,5.0,4
+Hobb,Melisandre,5.0,3
+Hobb,Mully,5.0,3
+Hobb,Owen,5.0,5
+Hodor,Jojen Reed,5.0,11
+Hodor,Meera Reed,5.0,21
+Holly,Jeyne Poole,5.0,4
+Holly,Rowan,5.0,3
+Holly,Theon Greyjoy,5.0,10
+Hop Robin,Jon Snow,5.0,4
+Hosteen Frey,Wyman Manderly,5.0,5
+Hoster Blackwood,Jaime Lannister,5.0,4
+Hother Umber,Jon Umber,5.0,3
+Hother Umber,Mors Umber,5.0,3
+Hother Umber,Ramsay Snow,5.0,5
+Hother Umber,Wyman Manderly,5.0,5
+Illyrio Mopatis,Jon Connington,5.0,6
+Illyrio Mopatis,Rolly Duckfield,5.0,6
+Illyrio Mopatis,Tyrion Lannister,5.0,30
+Ilyn Payne,Meryn Trant,5.0,3
+Ilyn Payne,Rafford,5.0,3
+Irri,Jhiqui,5.0,24
+Irri,Missandei,5.0,9
+Irri,Rakharo,5.0,5
+Irri,Skahaz mo Kandaq,5.0,5
+Jack Bulwer,Jon Snow,5.0,3
+Jaime Lannister,Jonos Bracken,5.0,9
+Jaime Lannister,Josmyn Peckledon,5.0,3
+Jaime Lannister,Kevan Lannister,5.0,3
+Jaime Lannister,Robert Baratheon,5.0,4
+Jaime Lannister,Tyrion Lannister,5.0,4
+Jaime Lannister,Tytos Blackwood,5.0,6
+Janos Slynt,Jon Snow,5.0,16
+Jared Frey,Rhaegar Frey,5.0,3
+Jeor Mormont,Jon Snow,5.0,11
+Jeor Mormont,Qhorin Halfhand,5.0,3
+Jeyne Poole,Ramsay Snow,5.0,12
+Jeyne Poole,Roose Bolton,5.0,3
+Jeyne Poole,Rowan,5.0,3
+Jeyne Poole,Squirrel,5.0,3
+Jeyne Poole,Theon Greyjoy,5.0,24
+Jhiqui,Missandei,5.0,10
+Jhiqui,Rakharo,5.0,5
+Jhiqui,Skahaz mo Kandaq,5.0,3
+Jhogo,Rakharo,5.0,6
+Joffrey Baratheon,Tommen Baratheon,5.0,3
+Joffrey Baratheon,Tyrion Lannister,5.0,10
+Jojen Reed,Meera Reed,5.0,21
+Jon Connington,Lemore,5.0,11
+Jon Connington,Myles Toyne,5.0,9
+Jon Connington,Nyessos Vhassar,5.0,3
+Jon Connington,Rhaegar Targaryen,5.0,7
+Jon Connington,Robert Baratheon,5.0,8
+Jon Connington,Rolly Duckfield,5.0,12
+Jon Connington,Tyrion Lannister,5.0,37
+Jon Connington,Tywin Lannister,5.0,4
+Jon Connington,Varys,5.0,6
+Jon Connington,Yandry,5.0,9
+Jon Snow,Leathers,5.0,18
+Jon Snow,Malegorn,5.0,5
+Jon Snow,Mance Rayder,5.0,25
+Jon Snow,Melisandre,5.0,48
+Jon Snow,Mully,5.0,14
+Jon Snow,Narbert Grandison,5.0,3
+Jon Snow,Othell Yarwyck,5.0,10
+Jon Snow,Owen,5.0,3
+Jon Snow,Patrek of Kings Mountain,5.0,7
+Jon Snow,Pypar,5.0,5
+Jon Snow,Qhorin Halfhand,5.0,3
+Jon Snow,Rattleshirt,5.0,23
+Jon Snow,Robb Stark,5.0,10
+Jon Snow,Rory,5.0,6
+Jon Snow,Samwell Tarly,5.0,14
+Jon Snow,Sansa Stark,5.0,3
+Jon Snow,Satin,5.0,15
+Jon Snow,Selyse Florent,5.0,38
+Jon Snow,Shireen Baratheon,5.0,4
+Jon Snow,Sigorn,5.0,6
+Jon Snow,Soren Shieldbreaker,5.0,3
+Jon Snow,Stannis Baratheon,5.0,73
+Jon Snow,Tom Barleycorn,5.0,4
+Jon Snow,Toregg,5.0,6
+Jon Snow,Tormund,5.0,50
+Jon Snow,Tycho Nestoris,5.0,12
+Jon Snow,Ulmer,5.0,3
+Jon Snow,Val,5.0,37
+Jon Snow,Weeper,5.0,3
+Jon Snow,Wick Whittlestick,5.0,5
+Jon Snow,Wun Weg Wun Dar Wun,5.0,11
+Jon Snow,Ygritte,5.0,14
+Jorah Mormont,Nurse,5.0,4
+Jorah Mormont,Penny,5.0,9
+Jorah Mormont,Tyrion Lannister,5.0,27
+Joramun,Mance Rayder,5.0,3
+Joramun,Melisandre,5.0,4
+Justin Massey,Richard Horpe,5.0,7
+Justin Massey,Stannis Baratheon,5.0,10
+Kasporio,Tybero Istarion,5.0,3
+Kasporio,Tyrion Lannister,5.0,3
+Kedry,Quentyn Martell,5.0,3
+Kerwin,Victarion Greyjoy,5.0,12
+Kevan Lannister,Mace Tyrell,5.0,5
+Kevan Lannister,Pycelle,5.0,5
+Kevan Lannister,Randyll Tarly,5.0,6
+Kevan Lannister,Ronnet Connington,5.0,3
+Kevan Lannister,Tommen Baratheon,5.0,11
+Kevan Lannister,Tywin Lannister,5.0,3
+Kevan Lannister,Varys,5.0,3
+Khrazz,Spotted Cat,5.0,4
+Khrazz,Steelskin,5.0,3
+Kindly Man,Waif,5.0,6
+Leaf,Meera Reed,5.0,6
+Leathers,Toregg,5.0,4
+Leathers,Tormund,5.0,3
+Leathers,Wun Weg Wun Dar Wun,5.0,9
+Lemore,Rolly Duckfield,5.0,5
+Lemore,Tyrion Lannister,5.0,16
+Lemore,Yandry,5.0,5
+Lemore,Ysilla,5.0,3
+Leona Woolfield,Wyman Manderly,5.0,4
+Longwater Pyke,Victarion Greyjoy,5.0,3
+Lorren,Sybelle Glover,5.0,3
+Luton,Skinner,5.0,3
+Lyanna Mormont,Stannis Baratheon,5.0,3
+Lyanna Stark,Rhaegar Targaryen,5.0,4
+Mace Tyrell,Pycelle,5.0,4
+Mace Tyrell,Randyll Tarly,5.0,5
+Mace Tyrell,Robert Strong,5.0,3
+Maege Mormont,Robb Stark,5.0,4
+Malaquo Maegyr,Nyessos Vhassar,5.0,7
+Malegorn,Narbert Grandison,5.0,3
+Malegorn,Selyse Florent,5.0,5
+Mance Rayder,Melisandre,5.0,6
+Mance Rayder,Ramsay Snow,5.0,7
+Mance Rayder,Rowan,5.0,4
+Mance Rayder,Squirrel,5.0,5
+Mance Rayder,Stannis Baratheon,5.0,16
+Mance Rayder,Theon Greyjoy,5.0,9
+Mance Rayder,Tormund,5.0,12
+Mance Rayder,Val,5.0,6
+Mance Rayder,Varamyr,5.0,3
+Marlon Manderly,Stannis Baratheon,5.0,3
+Marselen,Symon Stripeback,5.0,4
+Marya Seaworth,Stannis Baratheon,5.0,3
+Melisandre,Rattleshirt,5.0,6
+Melisandre,Selyse Florent,5.0,11
+Melisandre,Sigorn,5.0,3
+Melisandre,Stannis Baratheon,5.0,32
+Melisandre,Ygritte,5.0,3
+Meris,Quentyn Martell,5.0,14
+Meris,Tattered Prince,5.0,9
+Meryn Trant,Rafford,5.0,3
+Mezzara,Qezza,5.0,3
+Miklaz,Qezza,5.0,4
+Missandei,Quentyn Martell,5.0,3
+Missandei,Skahaz mo Kandaq,5.0,6
+Moelle,Scolera,5.0,10
+Moelle,Unella,5.0,12
+Moqorro,Rodrik Sparr,5.0,4
+Moqorro,Tyrion Lannister,5.0,7
+Moqorro,Victarion Greyjoy,5.0,21
+Morgo,Tyrion Lannister,5.0,4
+Mors Umber,Stannis Baratheon,5.0,7
+Myrcella Baratheon,Stannis Baratheon,5.0,3
+Myrcella Baratheon,Tommen Baratheon,5.0,8
+Myrcella Baratheon,Trystane Martell,5.0,4
+Myrcella Baratheon,Tyrion Lannister,5.0,5
+Narbert Grandison,Patrek of Kings Mountain,5.0,3
+Narbert Grandison,Selyse Florent,5.0,8
+Nurse,Penny,5.0,4
+Nurse,Tyrion Lannister,5.0,8
+Nurse,Yezzan zo Qaggaz,5.0,12
+Nymeria Sand,Obara Sand,5.0,8
+Nymeria Sand,Tyene Sand,5.0,7
+Obara Sand,Tyene Sand,5.0,6
+Old Bill Bone,Quentyn Martell,5.0,3
+Othell Yarwyck,Weeper,5.0,4
+Patchface,Selyse Florent,5.0,3
+Patchface,Shireen Baratheon,5.0,3
+Patrek of Kings Mountain,Selyse Florent,5.0,7
+Patrek of Kings Mountain,Wun Weg Wun Dar Wun,5.0,3
+Penny,Sweets,5.0,4
+Penny,Tyrion Lannister,5.0,59
+Penny,Yezzan zo Qaggaz,5.0,9
+Petyr Baelish,Varys,5.0,4
+Pypar,Todder,5.0,4
+Qarl the Maid,Tristifer Botley,5.0,5
+Qavo Nogarys,Tyrion Lannister,5.0,6
+Quentyn Martell,Tattered Prince,5.0,14
+Qyburn,Robert Strong,5.0,4
+Ralf,Victarion Greyjoy,5.0,3
+Ramsay Snow,Roose Bolton,5.0,14
+Ramsay Snow,Skinner,5.0,5
+Ramsay Snow,Sour Alyn,5.0,6
+Ramsay Snow,Stannis Baratheon,5.0,8
+Ramsay Snow,Theon Greyjoy,5.0,87
+Ramsay Snow,Walder Frey,5.0,3
+Ramsay Snow,Wyman Manderly,5.0,5
+Ramsay Snow,Yellow Dick,5.0,7
+Randyll Tarly,Robert Strong,5.0,3
+Reznak mo Reznak,Skahaz mo Kandaq,5.0,5
+Rhaegar Frey,Wyman Manderly,5.0,3
+Rhaegar Targaryen,Robert Baratheon,5.0,7
+Richard Horpe,Stannis Baratheon,5.0,3
+Rickon Stark,Robb Stark,5.0,3
+Rickon Stark,Theon Greyjoy,5.0,4
+Robb Stark,Rodrik Cassel,5.0,3
+Robb Stark,Stannis Baratheon,5.0,6
+Robb Stark,Theon Greyjoy,5.0,7
+Robb Stark,Wyman Manderly,5.0,3
+Robert Baratheon,Stannis Baratheon,5.0,11
+Robert Baratheon,Tommen Baratheon,5.0,4
+Robert Baratheon,Tywin Lannister,5.0,3
+Robert Baratheon,Val,5.0,3
+Robert Baratheon,Viserys Targaryen,5.0,3
+Robert Baratheon,Willam Dustin,5.0,3
+Robett Glover,Stannis Baratheon,5.0,4
+Rodrik Cassel,Theon Greyjoy,5.0,3
+Rodrik Sparr,Victarion Greyjoy,5.0,7
+Roger Ryswell,Theon Greyjoy,5.0,4
+Rolly Duckfield,Tyrion Lannister,5.0,20
+Rolly Duckfield,Yandry,5.0,12
+Rolly Duckfield,Ysilla,5.0,9
+Roose Bolton,Stannis Baratheon,5.0,13
+Roose Bolton,Theon Greyjoy,5.0,14
+Roose Bolton,Walda Frey,5.0,4
+Roose Bolton,Wyman Manderly,5.0,5
+Roose Ryswell,Stannis Baratheon,5.0,3
+Rowan,Squirrel,5.0,5
+Rowan,Theon Greyjoy,5.0,12
+Salladhor Saan,Stannis Baratheon,5.0,8
+Samwell Tarly,Stannis Baratheon,5.0,8
+Satin,Selyse Florent,5.0,4
+Scar,Tyrion Lannister,5.0,8
+Scar,Yezzan zo Qaggaz,5.0,4
+Scolera,Unella,5.0,12
+Selyse Florent,Shireen Baratheon,5.0,8
+Selyse Florent,Stannis Baratheon,5.0,14
+Selyse Florent,Val,5.0,15
+Selyse Florent,Wun Weg Wun Dar Wun,5.0,5
+Shae,Tysha,5.0,4
+Shireen Baratheon,Stannis Baratheon,5.0,4
+Shireen Baratheon,Val,5.0,4
+Shrouded Lord,Tyrion Lannister,5.0,4
+Sigorn,Stannis Baratheon,5.0,3
+Skinner,Sour Alyn,5.0,6
+Skinner,Theon Greyjoy,5.0,4
+Sour Alyn,Theon Greyjoy,5.0,8
+Sour Alyn,Yellow Dick,5.0,3
+Squirrel,Theon Greyjoy,5.0,7
+Stannis Baratheon,Theomore,5.0,3
+Stannis Baratheon,Theon Greyjoy,5.0,10
+Stannis Baratheon,Tommen Baratheon,5.0,7
+Stannis Baratheon,Tycho Nestoris,5.0,7
+Stannis Baratheon,Tyrion Lannister,5.0,3
+Stannis Baratheon,Tywin Lannister,5.0,3
+Stannis Baratheon,Val,5.0,15
+Stannis Baratheon,William Foxglove,5.0,3
+Stannis Baratheon,Wyman Manderly,5.0,19
+Sweets,Tyrion Lannister,5.0,7
+Sweets,Yezzan zo Qaggaz,5.0,6
+Sybell Spicer,Wyman Manderly,5.0,3
+Theomore,Wyman Manderly,5.0,3
+Theon Greyjoy,Walda Frey,5.0,3
+Theon Greyjoy,Walder Frey,5.0,12
+Theon Greyjoy,Wex Pyke,5.0,3
+Theon Greyjoy,Willow Witch eye,5.0,4
+Theon Greyjoy,Wyman Manderly,5.0,3
+Theon Greyjoy,Yellow Dick,5.0,5
+Thistle,Varamyr,5.0,7
+Toregg,Tormund,5.0,8
+Tormund,Val,5.0,9
+Tormund,Weeper,5.0,9
+Tybero Istarion,Tyrion Lannister,5.0,8
+Tyrion Lannister,Tysha,5.0,4
+Tyrion Lannister,Tywin Lannister,5.0,18
+Tyrion Lannister,Varys,5.0,7
+Tyrion Lannister,Yandry,5.0,15
+Tyrion Lannister,Yezzan zo Qaggaz,5.0,17
+Tyrion Lannister,Ysilla,5.0,11
+Tywin Lannister,Wylis Manderly,5.0,3
+Victarion Greyjoy,Wulfe,5.0,3
+Yandry,Ysilla,5.0,14

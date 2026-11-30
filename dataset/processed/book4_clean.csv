@@ -1,0 +1,683 @@
+Source,Target,book,weight
+Addam Marbrand,Brynden Tully,4.0,3
+Addam Marbrand,Cersei Lannister,4.0,3
+Addam Marbrand,Jaime Lannister,4.0,8
+Addam Marbrand,Lyle Crakehall,4.0,4
+Aegon Targaryen,Rhaegar Targaryen,4.0,3
+Aegon V Targaryen,Aemon Targaryen,4.0,3
+Aemon Targaryen,Alleras,4.0,4
+Aemon Targaryen,Clydas,4.0,5
+Aemon Targaryen,Dareon,4.0,5
+Aemon Targaryen,Gilly,4.0,17
+Aemon Targaryen,Jon Snow,4.0,17
+Aemon Targaryen,Samwell Tarly,4.0,41
+Aeron Greyjoy,Asha Greyjoy,4.0,7
+Aeron Greyjoy,Baelor Blacktyde,4.0,4
+Aeron Greyjoy,Balon Greyjoy,4.0,17
+Aeron Greyjoy,Dunstan Drumm,4.0,4
+Aeron Greyjoy,Emmond,4.0,4
+Aeron Greyjoy,Euron Greyjoy,4.0,23
+Aeron Greyjoy,Gormond Goodbrother,4.0,6
+Aeron Greyjoy,Gorold Goodbrother,4.0,10
+Aeron Greyjoy,Greydon Goodbrother,4.0,4
+Aeron Greyjoy,Meldred Merlyn,4.0,7
+Aeron Greyjoy,Murenmure,4.0,11
+Aeron Greyjoy,Rus,4.0,5
+Aeron Greyjoy,Theon Greyjoy,4.0,3
+Aeron Greyjoy,Victarion Greyjoy,4.0,17
+Aerys II Targaryen,Barristan Selmy,4.0,4
+Aerys II Targaryen,Cersei Lannister,4.0,3
+Aerys II Targaryen,Denys Darklyn,4.0,4
+Aerys II Targaryen,Elbert Arryn,4.0,3
+Aerys II Targaryen,Jaime Lannister,4.0,6
+Aerys II Targaryen,Owen Merryweather,4.0,3
+Aerys II Targaryen,Rhaegar Targaryen,4.0,5
+Aerys II Targaryen,Robert Baratheon,4.0,3
+Aerys II Targaryen,Tywin Lannister,4.0,10
+Alla Tyrell,Elinor Tyrell,4.0,8
+Alla Tyrell,Margaery Tyrell,4.0,7
+Alla Tyrell,Megga Tyrell,4.0,10
+Alla Tyrell,Osney Kettleblack,4.0,3
+Alleras,Armen,4.0,5
+Alleras,Leo Tyrell,4.0,7
+Alleras,Marwyn,4.0,3
+Alleras,Mollander,4.0,7
+Alleras,Pate,4.0,8
+Alleras,Roone,4.0,6
+Alleras,Samwell Tarly,4.0,8
+Alys Arryn,Elys Waynwood,4.0,4
+Alys Arryn,Jon Arryn,4.0,3
+Amerei Frey,Jaime Lannister,4.0,6
+Amerei Frey,Lancel Lannister,4.0,10
+Amerei Frey,Lyle Crakehall,4.0,4
+Anders Yronwood,Quentyn Martell,4.0,4
+Andrey Dalt,Arianne Martell,4.0,10
+Andrey Dalt,Garin,4.0,11
+Andrey Dalt,Myrcella Baratheon,4.0,4
+Andrey Dalt,Sylva Santagar,4.0,8
+Andrey Dalt,Tyene Sand,4.0,4
+Anya Waynwood,Benedar Belmore,4.0,4
+Anya Waynwood,Gilwood Hunter,4.0,6
+Anya Waynwood,Harrold Hardyng,4.0,6
+Anya Waynwood,Horton Redfort,4.0,7
+Anya Waynwood,Petyr Baelish,4.0,10
+Anya Waynwood,Symond Templeton,4.0,6
+Anya Waynwood,Yohn Royce,4.0,5
+Areo Hotah,Arianne Martell,4.0,17
+Areo Hotah,Arys Oakheart,4.0,7
+Areo Hotah,Caleotte,4.0,7
+Areo Hotah,Doran Martell,4.0,32
+Areo Hotah,Myrcella Baratheon,4.0,5
+Areo Hotah,Obara Sand,4.0,7
+Areo Hotah,Oberyn Martell,4.0,3
+Arianne Martell,Arys Oakheart,4.0,19
+Arianne Martell,Cedra,4.0,8
+Arianne Martell,Doran Martell,4.0,15
+Arianne Martell,Franklyn Fowler,4.0,3
+Arianne Martell,Garin,4.0,18
+Arianne Martell,Gerold Dayne,4.0,11
+Arianne Martell,Mellei,4.0,3
+Arianne Martell,Morra,4.0,3
+Arianne Martell,Myrcella Baratheon,4.0,12
+Arianne Martell,Oberyn Martell,4.0,3
+Arianne Martell,Quentyn Martell,4.0,8
+Arianne Martell,Ricasso,4.0,3
+Arianne Martell,Sylva Santagar,4.0,10
+Arianne Martell,Timoth,4.0,3
+Arianne Martell,Tyene Sand,4.0,4
+Armen,Leo Tyrell,4.0,3
+Armen,Marwyn,4.0,3
+Armen,Mollander,4.0,3
+Armen,Pate,4.0,5
+Armen,Roone,4.0,4
+Arya Stark,Bellegere Otherys,4.0,3
+Arya Stark,Brea,4.0,5
+Arya Stark,Brusco,4.0,6
+Arya Stark,Dareon,4.0,5
+Arya Stark,Denyo Terys,4.0,8
+Arya Stark,Kindly Man,4.0,13
+Arya Stark,Meralyn,4.0,9
+Arya Stark,Nan,4.0,5
+Arya Stark,Sandor Clegane,4.0,3
+Arya Stark,Sansa Stark,4.0,4
+Arya Stark,Syrio Forel,4.0,4
+Arya Stark,Talea,4.0,4
+Arya Stark,Ternesio Terys,4.0,5
+Arya Stark,Umma,4.0,6
+Arya Stark,Waif,4.0,17
+Arya Stark,Yorko Terys,4.0,6
+Arys Oakheart,Doran Martell,4.0,3
+Arys Oakheart,Garin,4.0,3
+Arys Oakheart,Gerold Dayne,4.0,3
+Arys Oakheart,Myrcella Baratheon,4.0,18
+Asha Greyjoy,Balon Greyjoy,4.0,12
+Asha Greyjoy,Euron Greyjoy,4.0,19
+Asha Greyjoy,Red Oarsman,4.0,3
+Asha Greyjoy,Rodrik Harlaw,4.0,7
+Asha Greyjoy,Theon Greyjoy,4.0,6
+Asha Greyjoy,Tristifer Botley,4.0,4
+Asha Greyjoy,Victarion Greyjoy,4.0,10
+Aurane Waters,Cersei Lannister,4.0,9
+Aurane Waters,Gyles Rosby,4.0,3
+Aurane Waters,Harys Swyft,4.0,5
+Aurane Waters,Loras Tyrell,4.0,3
+Aurane Waters,Margaery Tyrell,4.0,5
+Aurane Waters,Orton Merryweather,4.0,3
+Aurane Waters,Paxter Redwyne,4.0,3
+Aurane Waters,Stannis Baratheon,4.0,3
+Aurane Waters,Tommen Baratheon,4.0,3
+Baelor Blacktyde,Balon Greyjoy,4.0,3
+Baelor Blacktyde,Euron Greyjoy,4.0,4
+Baelor Blacktyde,Victarion Greyjoy,4.0,4
+Baelor I Targaryen,Cersei Lannister,4.0,5
+Balman Byrch,Bronn,4.0,7
+Balman Byrch,Cersei Lannister,4.0,7
+Balman Byrch,Falyse Stokeworth,4.0,10
+Balon Greyjoy,Euron Greyjoy,4.0,20
+Balon Greyjoy,Stannis Baratheon,4.0,4
+Balon Greyjoy,Victarion Greyjoy,4.0,13
+Balon Swann,Gregor Clegane,4.0,3
+Balon Swann,Jaime Lannister,4.0,3
+Balon Swann,Loras Tyrell,4.0,4
+Benedar Belmore,Gilwood Hunter,4.0,3
+Benedar Belmore,Horton Redfort,4.0,5
+Benedar Belmore,Petyr Baelish,4.0,5
+Benedar Belmore,Symond Templeton,4.0,4
+Beric Dondarrion,Catelyn Stark,4.0,3
+Beric Dondarrion,Jaime Lannister,4.0,7
+Beric Dondarrion,Mariya Darry,4.0,5
+Beric Dondarrion,Sandor Clegane,4.0,3
+Beric Dondarrion,Thoros of Myr,4.0,5
+Biter,Brienne of Tarth,4.0,5
+Blue Bard,Cersei Lannister,4.0,7
+Blue Bard,Lambert Turnberry,4.0,3
+Blue Bard,Margaery Tyrell,4.0,6
+Blue Bard,Qyburn,4.0,4
+Blue Bard,Tallad,4.0,3
+Bonifer Hasty,Jaime Lannister,4.0,4
+Boros Blount,Cersei Lannister,4.0,3
+Boros Blount,Jaime Lannister,4.0,3
+Boros Blount,Meryn Trant,4.0,4
+Boros Blount,Osmund Kettleblack,4.0,8
+Boros Blount,Osney Kettleblack,4.0,3
+Bran Stark,Jon Snow,4.0,6
+Bran Stark,Rickon Stark,4.0,5
+Bran Stark,Robb Stark,4.0,5
+Bran Stark,Tommen Baratheon,4.0,3
+Brea,Brusco,4.0,3
+Brea,Talea,4.0,4
+Brella,Sansa Stark,4.0,4
+Brienne of Tarth,Catelyn Stark,4.0,10
+Brienne of Tarth,Clarence Crabb,4.0,4
+Brienne of Tarth,Creighton Longbough,4.0,8
+Brienne of Tarth,Dick Crabb,4.0,21
+Brienne of Tarth,Dontos Hollard,4.0,7
+Brienne of Tarth,Elder Brother,4.0,4
+Brienne of Tarth,Gendry,4.0,6
+Brienne of Tarth,Hyle Hunt,4.0,17
+Brienne of Tarth,Illifer,4.0,8
+Brienne of Tarth,Jaime Lannister,4.0,18
+Brienne of Tarth,Jeyne Heddle,4.0,4
+Brienne of Tarth,Joffrey Baratheon,4.0,4
+Brienne of Tarth,Lysa Arryn,4.0,3
+Brienne of Tarth,Meribald,4.0,17
+Brienne of Tarth,Narbert,4.0,6
+Brienne of Tarth,Podrick Payne,4.0,36
+Brienne of Tarth,Pyg,4.0,4
+Brienne of Tarth,Randyll Tarly,4.0,8
+Brienne of Tarth,Renly Baratheon,4.0,9
+Brienne of Tarth,Sandor Clegane,4.0,12
+Brienne of Tarth,Sansa Stark,4.0,19
+Brienne of Tarth,Shagwell,4.0,9
+Brienne of Tarth,Timeon,4.0,5
+Brienne of Tarth,Tommen Baratheon,4.0,3
+Brienne of Tarth,Tyrion Lannister,4.0,3
+Brienne of Tarth,Tywin Lannister,4.0,3
+Brienne of Tarth,Willow Heddle,4.0,5
+Bronn,Cersei Lannister,4.0,4
+Bronn,Falyse Stokeworth,4.0,3
+Bronn,Lollys Stokeworth,4.0,4
+Bronn,Tyrion Lannister,4.0,4
+Brynden Tully,Catelyn Stark,4.0,3
+Brynden Tully,Daven Lannister,4.0,3
+Brynden Tully,Edmure Tully,4.0,15
+Brynden Tully,Edwyn Frey,4.0,3
+Brynden Tully,Emmon Frey,4.0,7
+Brynden Tully,Jaime Lannister,4.0,18
+Brynden Tully,Lyle Crakehall,4.0,4
+Brynden Tully,Ryman Frey,4.0,3
+Caleotte,Doran Martell,4.0,8
+Caleotte,Obara Sand,4.0,5
+Catelyn Stark,Hyle Hunt,4.0,3
+Catelyn Stark,Jaime Lannister,4.0,15
+Catelyn Stark,Petyr Baelish,4.0,3
+Catelyn Stark,Randyll Tarly,4.0,3
+Catelyn Stark,Renly Baratheon,4.0,4
+Catelyn Stark,Robb Stark,4.0,4
+Catelyn Stark,Sansa Stark,4.0,9
+Catelyn Stark,Tyrion Lannister,4.0,3
+Cedra,Garin,4.0,5
+Cedric Payne,Podrick Payne,4.0,3
+Cersei Lannister,Dorcas,4.0,18
+Cersei Lannister,Dunsen,4.0,4
+Cersei Lannister,Eddard Stark,4.0,3
+Cersei Lannister,Falyse Stokeworth,4.0,14
+Cersei Lannister,Garlan Tyrell,4.0,3
+Cersei Lannister,Garth Tyrell,4.0,3
+Cersei Lannister,Gregor Clegane,4.0,6
+Cersei Lannister,Gyles Rosby,4.0,18
+Cersei Lannister,Harys Swyft,4.0,4
+Cersei Lannister,High Septon,4.0,3
+Cersei Lannister,High Sparrow,4.0,24
+Cersei Lannister,Ilyn Payne,4.0,6
+Cersei Lannister,Jaime Lannister,4.0,49
+Cersei Lannister,Jalabhar Xho,4.0,3
+Cersei Lannister,Jocelyn Swyft,4.0,13
+Cersei Lannister,Joffrey Baratheon,4.0,21
+Cersei Lannister,Jon Snow,4.0,3
+Cersei Lannister,Kevan Lannister,4.0,9
+Cersei Lannister,Lancel Lannister,4.0,9
+Cersei Lannister,Loras Tyrell,4.0,24
+Cersei Lannister,Mace Tyrell,4.0,17
+Cersei Lannister,Maegor I Targaryen,4.0,3
+Cersei Lannister,Maggy,4.0,5
+Cersei Lannister,Margaery Tyrell,4.0,67
+Cersei Lannister,Mark Mullendore,4.0,3
+Cersei Lannister,Melara Hetherspoon,4.0,5
+Cersei Lannister,Meryn Trant,4.0,15
+Cersei Lannister,Moon Boy,4.0,5
+Cersei Lannister,Myrcella Baratheon,4.0,4
+Cersei Lannister,Olenna Redwyne,4.0,6
+Cersei Lannister,Orton Merryweather,4.0,9
+Cersei Lannister,Osfryd Kettleblack,4.0,8
+Cersei Lannister,Osmund Kettleblack,4.0,25
+Cersei Lannister,Osney Kettleblack,4.0,24
+Cersei Lannister,Petyr Baelish,4.0,7
+Cersei Lannister,Pycelle,4.0,15
+Cersei Lannister,Qyburn,4.0,27
+Cersei Lannister,Rafford,4.0,4
+Cersei Lannister,Raynard,4.0,3
+Cersei Lannister,Rhaegar Targaryen,4.0,5
+Cersei Lannister,Robert Baratheon,4.0,29
+Cersei Lannister,Sansa Stark,4.0,6
+Cersei Lannister,Senelle,4.0,9
+Cersei Lannister,Stannis Baratheon,4.0,9
+Cersei Lannister,Taena of Myr,4.0,46
+Cersei Lannister,Tallad,4.0,4
+Cersei Lannister,Tommen Baratheon,4.0,80
+Cersei Lannister,Tyrion Lannister,4.0,36
+Cersei Lannister,Tywin Lannister,4.0,14
+Cersei Lannister,Unella,4.0,3
+Cersei Lannister,Varys,4.0,7
+Cersei Lannister,Walder Frey,4.0,5
+Clement Piper,Jaime Lannister,4.0,3
+Cleos Frey,Jaime Lannister,4.0,4
+Clydas,Samwell Tarly,4.0,3
+Colemon,Gretchel,4.0,5
+Colemon,Maddy,4.0,5
+Colemon,Petyr Baelish,4.0,6
+Colemon,Robert Arryn,4.0,7
+Craster,Gilly,4.0,8
+Craster,Jeor Mormont,4.0,3
+Craster,Jon Snow,4.0,3
+Craster,Samwell Tarly,4.0,6
+Creighton Longbough,Illifer,4.0,15
+Creighton Longbough,Shadrich,4.0,4
+Daemon Sand,Doran Martell,4.0,3
+Daemon Sand,Oberyn Martell,4.0,3
+Dalla,Gilly,4.0,6
+Dareon,Gilly,4.0,7
+Dareon,Lanna,4.0,4
+Dareon,Samwell Tarly,4.0,26
+Daven Lannister,Emmon Frey,4.0,3
+Daven Lannister,Jaime Lannister,4.0,12
+Denyo Terys,Ternesio Terys,4.0,3
+Dick Crabb,Eustace Brune,4.0,3
+Dick Crabb,Jaime Lannister,4.0,3
+Dick Crabb,Podrick Payne,4.0,9
+Dick Crabb,Renly Baratheon,4.0,3
+Dontos Hollard,Joffrey Baratheon,4.0,4
+Dontos Hollard,Sansa Stark,4.0,9
+Dontos Hollard,Tyrion Lannister,4.0,3
+Doran Martell,Gregor Clegane,4.0,4
+Doran Martell,Myrcella Baratheon,4.0,6
+Doran Martell,Nymeria Sand,4.0,4
+Doran Martell,Obara Sand,4.0,8
+Doran Martell,Oberyn Martell,4.0,5
+Doran Martell,Tyene Sand,4.0,6
+Doran Martell,Tywin Lannister,4.0,4
+Dorcas,Jocelyn Swyft,4.0,8
+Dorcas,Margaery Tyrell,4.0,3
+Dorcas,Osney Kettleblack,4.0,3
+Dorcas,Qyburn,4.0,3
+Dorcas,Taena of Myr,4.0,6
+Dunsen,Gregor Clegane,4.0,3
+Dunsen,Ilyn Payne,4.0,4
+Dunsen,Meryn Trant,4.0,4
+Dunsen,Rafford,4.0,4
+Dunstan Drumm,Rodrik Harlaw,4.0,3
+Dunstan Drumm,Victarion Greyjoy,4.0,3
+Eddard Stark,Joffrey Baratheon,4.0,3
+Eddard Stark,Jon Arryn,4.0,4
+Eddard Stark,Jon Snow,4.0,4
+Eddard Stark,Pycelle,4.0,3
+Eddard Stark,Robert Baratheon,4.0,3
+Eddard Stark,Stannis Baratheon,4.0,3
+Eddard Stark,Tyrion Lannister,4.0,4
+Eddison Tollett,Jon Snow,4.0,5
+Eddison Tollett,Samwell Tarly,4.0,4
+Edmure Tully,Emmon Frey,4.0,11
+Edmure Tully,Forley Prester,4.0,3
+Edmure Tully,Ilyn Payne,4.0,4
+Edmure Tully,Jaime Lannister,4.0,24
+Edmure Tully,Roslin Frey,4.0,4
+Edmure Tully,Ryman Frey,4.0,5
+Edmure Tully,Tommen Baratheon,4.0,4
+Edmure Tully,Walder Frey,4.0,4
+Edwyn Frey,Jaime Lannister,4.0,9
+Edwyn Frey,Ryman Frey,4.0,5
+Edwyn Frey,Walder Rivers,4.0,8
+Elder Brother,Meribald,4.0,3
+Elder Brother,Narbert,4.0,4
+Elia Martell,Tywin Lannister,4.0,3
+Elinor Tyrell,Margaery Tyrell,4.0,5
+Elinor Tyrell,Megga Tyrell,4.0,10
+Elinor Tyrell,Tallad,4.0,3
+Emmon Frey,Forley Prester,4.0,3
+Emmon Frey,Genna Lannister,4.0,5
+Emmon Frey,Jaime Lannister,4.0,8
+Emmon Frey,Ryman Frey,4.0,4
+Emmon Frey,Tywin Lannister,4.0,3
+Euron Greyjoy,Hotho Harlaw,4.0,4
+Euron Greyjoy,Humfrey Hewett,4.0,3
+Euron Greyjoy,Nute,4.0,4
+Euron Greyjoy,Quellon Greyjoy,4.0,3
+Euron Greyjoy,Red Oarsman,4.0,6
+Euron Greyjoy,Rodrik Harlaw,4.0,4
+Euron Greyjoy,Sawane Botley,4.0,3
+Euron Greyjoy,Victarion Greyjoy,4.0,43
+Falyse Stokeworth,Qyburn,4.0,7
+Garin,Gerold Dayne,4.0,5
+Garin,Myrcella Baratheon,4.0,5
+Garin,Nymeria Sand,4.0,3
+Garin,Sylva Santagar,4.0,8
+Garin,Tyene Sand,4.0,5
+Garrett Paege,Jaime Lannister,4.0,3
+Gendry,Willow Heddle,4.0,3
+Genna Lannister,Jaime Lannister,4.0,7
+Genna Lannister,Tywin Lannister,4.0,3
+Gerold Dayne,Myrcella Baratheon,4.0,6
+Gerold Grafton,Terrance Lynderly,4.0,3
+Gilly,Jon Snow,4.0,15
+Gilly,Kojja Mo,4.0,7
+Gilly,Melisandre,4.0,3
+Gilly,Samwell Tarly,4.0,41
+Gilwood Hunter,Horton Redfort,4.0,6
+Gilwood Hunter,Lysa Arryn,4.0,3
+Gilwood Hunter,Symond Templeton,4.0,4
+Gormon Tyrell,Walgrave,4.0,3
+Gorold Goodbrother,Victarion Greyjoy,4.0,3
+Gregor Clegane,Ilyn Payne,4.0,4
+Gregor Clegane,Jaime Lannister,4.0,5
+Gregor Clegane,Meryn Trant,4.0,3
+Gregor Clegane,Pycelle,4.0,3
+Gregor Clegane,Qyburn,4.0,6
+Gregor Clegane,Rafford,4.0,4
+Gregor Clegane,Sandor Clegane,4.0,5
+Gregor Clegane,Tywin Lannister,4.0,5
+Grenn,Jon Snow,4.0,3
+Grenn,Pypar,4.0,5
+Gretchel,Maddy,4.0,9
+Gretchel,Robert Arryn,4.0,4
+Gretchel,Sansa Stark,4.0,3
+Gyles Grafton,Robert Arryn,4.0,3
+Gyles Grafton,Terrance Lynderly,4.0,5
+Gyles Rosby,Harys Swyft,4.0,6
+Gyles Rosby,Mace Tyrell,4.0,3
+Gyles Rosby,Margaery Tyrell,4.0,5
+Gyles Rosby,Orton Merryweather,4.0,4
+Gyles Rosby,Pycelle,4.0,12
+Gyles Rosby,Qyburn,4.0,4
+Harras Harlaw,Victarion Greyjoy,4.0,3
+Harrold Hardyng,Robert Arryn,4.0,4
+Harrold Hardyng,Yohn Royce,4.0,3
+Harys Swyft,Orton Merryweather,4.0,3
+Harys Swyft,Pycelle,4.0,8
+Harys Swyft,Stannis Baratheon,4.0,3
+Harys Swyft,Taena of Myr,4.0,3
+Harys Swyft,Tommen Baratheon,4.0,3
+High Septon,Tyrion Lannister,4.0,5
+High Sparrow,Maegor I Targaryen,4.0,4
+High Sparrow,Margaery Tyrell,4.0,11
+High Sparrow,Osney Kettleblack,4.0,4
+High Sparrow,Taena of Myr,4.0,4
+High Sparrow,Tommen Baratheon,4.0,7
+Horton Redfort,Yohn Royce,4.0,3
+Hotho Harlaw,Rodrik Harlaw,4.0,4
+Hotho Harlaw,Sigfryd Harlaw,4.0,4
+Hotho Harlaw,Victarion Greyjoy,4.0,4
+Hugo Vance,Jaime Lannister,4.0,3
+Humfrey Hewett,Victarion Greyjoy,4.0,4
+Hyle Hunt,Meribald,4.0,9
+Hyle Hunt,Podrick Payne,4.0,19
+Hyle Hunt,Randyll Tarly,4.0,5
+Hyle Hunt,Sandor Clegane,4.0,3
+Hyle Hunt,Sansa Stark,4.0,3
+Ilyn Payne,Jaime Lannister,4.0,30
+Ilyn Payne,Lyle Crakehall,4.0,6
+Ilyn Payne,Meryn Trant,4.0,5
+Ilyn Payne,Rafford,4.0,4
+Jaehaerys I Targaryen,Maegor I Targaryen,4.0,3
+Jaime Lannister,Josmyn Peckledon,4.0,14
+Jaime Lannister,Joy Hill,4.0,3
+Jaime Lannister,Karyl Vance,4.0,4
+Jaime Lannister,Kevan Lannister,4.0,6
+Jaime Lannister,Lancel Lannister,4.0,22
+Jaime Lannister,Lewys Piper,4.0,3
+Jaime Lannister,Loras Tyrell,4.0,10
+Jaime Lannister,Lyle Crakehall,4.0,9
+Jaime Lannister,Mace Tyrell,4.0,5
+Jaime Lannister,Margaery Tyrell,4.0,10
+Jaime Lannister,Mariya Darry,4.0,6
+Jaime Lannister,Melara Hetherspoon,4.0,3
+Jaime Lannister,Olenna Redwyne,4.0,3
+Jaime Lannister,Osmund Kettleblack,4.0,17
+Jaime Lannister,Pia,4.0,10
+Jaime Lannister,Pycelle,4.0,10
+Jaime Lannister,Qyburn,4.0,4
+Jaime Lannister,Rafford,4.0,3
+Jaime Lannister,Renly Baratheon,4.0,6
+Jaime Lannister,Rennifer Longwaters,4.0,3
+Jaime Lannister,Rhaegar Targaryen,4.0,7
+Jaime Lannister,Robb Stark,4.0,4
+Jaime Lannister,Robert Baratheon,4.0,12
+Jaime Lannister,Ronnet Connington,4.0,4
+Jaime Lannister,Ryman Frey,4.0,13
+Jaime Lannister,Sandor Clegane,4.0,9
+Jaime Lannister,Sansa Stark,4.0,6
+Jaime Lannister,Shadrich,4.0,3
+Jaime Lannister,Shitmouth,4.0,3
+Jaime Lannister,Sybell Spicer,4.0,4
+Jaime Lannister,Taena of Myr,4.0,4
+Jaime Lannister,Thoros of Myr,4.0,3
+Jaime Lannister,Tommen Baratheon,4.0,26
+Jaime Lannister,Tyrion Lannister,4.0,15
+Jaime Lannister,Tywin Lannister,4.0,14
+Jaime Lannister,Vargo Hoat,4.0,6
+Jaime Lannister,Varys,4.0,11
+Jaime Lannister,Walder Frey,4.0,5
+Jaime Lannister,Walder Rivers,4.0,4
+Jaime Lannister,Wylis Manderly,4.0,3
+Jaime Lannister,Zollo,4.0,3
+Jalabhar Xho,Lambert Turnberry,4.0,3
+Jalabhar Xho,Tallad,4.0,3
+Jeor Mormont,Samwell Tarly,4.0,3
+Jeyne Farman,Melara Hetherspoon,4.0,4
+Jeyne Westerling,Robb Stark,4.0,3
+Jocelyn Swyft,Osmund Kettleblack,4.0,3
+Jocelyn Swyft,Qyburn,4.0,3
+Jocelyn Swyft,Taena of Myr,4.0,4
+Joffrey Baratheon,Mace Tyrell,4.0,3
+Joffrey Baratheon,Margaery Tyrell,4.0,6
+Joffrey Baratheon,Myrcella Baratheon,4.0,6
+Joffrey Baratheon,Qyburn,4.0,3
+Joffrey Baratheon,Robert Baratheon,4.0,5
+Joffrey Baratheon,Sandor Clegane,4.0,4
+Joffrey Baratheon,Sansa Stark,4.0,6
+Joffrey Baratheon,Tommen Baratheon,4.0,23
+Joffrey Baratheon,Tyrion Lannister,4.0,9
+Jon Arryn,Lysa Arryn,4.0,3
+Jon Arryn,Petyr Baelish,4.0,3
+Jon Arryn,Robert Baratheon,4.0,3
+Jon Arryn,Tyrion Lannister,4.0,3
+Jon Snow,Robb Stark,4.0,3
+Jon Snow,Samwell Tarly,4.0,31
+Jon Snow,Stannis Baratheon,4.0,6
+Josmyn Peckledon,Pia,4.0,6
+Kevan Lannister,Lancel Lannister,4.0,10
+Kevan Lannister,Stannis Baratheon,4.0,3
+Kevan Lannister,Tommen Baratheon,4.0,6
+Kevan Lannister,Tyrion Lannister,4.0,4
+Kevan Lannister,Tywin Lannister,4.0,5
+Kindly Man,Waif,4.0,7
+Kojja Mo,Samwell Tarly,4.0,8
+Lambert Turnberry,Tallad,4.0,3
+Lancel Lannister,Moon Boy,4.0,11
+Lancel Lannister,Osmund Kettleblack,4.0,13
+Leo Tyrell,Pate,4.0,8
+Leo Tyrell,Roone,4.0,3
+Leo Tyrell,Samwell Tarly,4.0,3
+Lollys Stokeworth,Tanda Stokeworth,4.0,4
+Loras Tyrell,Margaery Tyrell,4.0,21
+Loras Tyrell,Osmund Kettleblack,4.0,13
+Loras Tyrell,Tommen Baratheon,4.0,13
+Loras Tyrell,Tyrion Lannister,4.0,3
+Lothor Brune,Mya Stone,4.0,6
+Lothor Brune,Petyr Baelish,4.0,3
+Lothor Brune,Robert Arryn,4.0,4
+Lothor Brune,Sansa Stark,4.0,3
+Lucas Codd,Red Oarsman,4.0,3
+Lucas Codd,Torwold Browntooth,4.0,3
+Luwin,Nan,4.0,3
+Lyn Corbray,Lyonel Corbray,4.0,4
+Lyn Corbray,Petyr Baelish,4.0,4
+Lyn Corbray,Robert Arryn,4.0,6
+Lyonel Corbray,Petyr Baelish,4.0,3
+Lysa Arryn,Marillion,4.0,5
+Lysa Arryn,Nestor Royce,4.0,12
+Lysa Arryn,Petyr Baelish,4.0,14
+Lysa Arryn,Robert Arryn,4.0,8
+Lysa Arryn,Sansa Stark,4.0,6
+Mace Tyrell,Margaery Tyrell,4.0,6
+Mace Tyrell,Mathis Rowan,4.0,3
+Mace Tyrell,Olenna Redwyne,4.0,4
+Mace Tyrell,Stannis Baratheon,4.0,4
+Mace Tyrell,Tommen Baratheon,4.0,10
+Mace Tyrell,Tyrion Lannister,4.0,3
+Mace Tyrell,Tywin Lannister,4.0,4
+Maddy,Mya Stone,4.0,4
+Maddy,Robert Arryn,4.0,7
+Maddy,Sansa Stark,4.0,3
+Maegor I Targaryen,Tommen Baratheon,4.0,5
+Maggy,Melara Hetherspoon,4.0,3
+Manfrey Martell,Ricasso,4.0,4
+Margaery Tyrell,Megga Tyrell,4.0,9
+Margaery Tyrell,Olenna Redwyne,4.0,3
+Margaery Tyrell,Orton Merryweather,4.0,4
+Margaery Tyrell,Osmund Kettleblack,4.0,8
+Margaery Tyrell,Osney Kettleblack,4.0,14
+Margaery Tyrell,Qyburn,4.0,6
+Margaery Tyrell,Robert Baratheon,4.0,5
+Margaery Tyrell,Sansa Stark,4.0,3
+Margaery Tyrell,Senelle,4.0,3
+Margaery Tyrell,Taena of Myr,4.0,15
+Margaery Tyrell,Tallad,4.0,3
+Margaery Tyrell,Tommen Baratheon,4.0,46
+Margaery Tyrell,Willas Tyrell,4.0,3
+Marillion,Petyr Baelish,4.0,5
+Marwyn,Samwell Tarly,4.0,6
+Meldred Merlyn,Victarion Greyjoy,4.0,3
+Melisandre,Stannis Baratheon,4.0,3
+Mellei,Morra,4.0,5
+Meribald,Narbert,4.0,4
+Meribald,Podrick Payne,4.0,14
+Meryn Trant,Osmund Kettleblack,4.0,9
+Meryn Trant,Rafford,4.0,4
+Mollander,Pate,4.0,3
+Mollander,Roone,4.0,7
+Moon Boy,Osmund Kettleblack,4.0,12
+Murenmure,Theon Greyjoy,4.0,3
+Mya Stone,Myranda Royce,4.0,6
+Mya Stone,Robert Arryn,4.0,9
+Myranda Royce,Robert Arryn,4.0,4
+Myranda Royce,Sansa Stark,4.0,3
+Myrcella Baratheon,Sylva Santagar,4.0,4
+Myrcella Baratheon,Tommen Baratheon,4.0,3
+Myrcella Baratheon,Trystane Martell,4.0,6
+Myrcella Baratheon,Tyrion Lannister,4.0,4
+Nestor Royce,Petyr Baelish,4.0,17
+Nestor Royce,Robert Arryn,4.0,7
+Nestor Royce,Sansa Stark,4.0,13
+Nestor Royce,Yohn Royce,4.0,3
+Nute,Ralf Stonehouse,4.0,3
+Nute,Rodrik Harlaw,4.0,6
+Nute,Victarion Greyjoy,4.0,11
+Nymeria Sand,Obara Sand,4.0,9
+Nymeria Sand,Tyene Sand,4.0,6
+Obara Sand,Tyene Sand,4.0,10
+Oberyn Martell,Tyene Sand,4.0,3
+Orton Merryweather,Petyr Baelish,4.0,5
+Orton Merryweather,Pycelle,4.0,5
+Orton Merryweather,Stannis Baratheon,4.0,3
+Orton Merryweather,Taena of Myr,4.0,4
+Orton Merryweather,Tommen Baratheon,4.0,3
+Osfryd Kettleblack,Osmund Kettleblack,4.0,4
+Osfryd Kettleblack,Osney Kettleblack,4.0,6
+Osmund Kettleblack,Osney Kettleblack,4.0,6
+Osmund Kettleblack,Pycelle,4.0,3
+Osmund Kettleblack,Qyburn,4.0,3
+Osmund Kettleblack,Tommen Baratheon,4.0,6
+Osmund Kettleblack,Tyrion Lannister,4.0,6
+Osney Kettleblack,Stannis Baratheon,4.0,3
+Osney Kettleblack,Taena of Myr,4.0,3
+Osney Kettleblack,Tommen Baratheon,4.0,6
+Pate,Quill,4.0,4
+Pate,Rosey,4.0,9
+Pate,Tommen Baratheon,4.0,4
+Pate,Walgrave,4.0,10
+Paxter Redwyne,Samwell Tarly,4.0,4
+Petyr Baelish,Pycelle,4.0,4
+Petyr Baelish,Robert Arryn,4.0,22
+Petyr Baelish,Sansa Stark,4.0,18
+Petyr Baelish,Symond Templeton,4.0,5
+Petyr Baelish,Tyrion Lannister,4.0,5
+Petyr Baelish,Yohn Royce,4.0,12
+Pia,Qyburn,4.0,3
+Pia,Tyrion Lannister,4.0,3
+Puckens,Pycelle,4.0,3
+Puckens,Shortear,4.0,3
+Pycelle,Qyburn,4.0,10
+Pycelle,Stannis Baratheon,4.0,6
+Pycelle,Tywin Lannister,4.0,4
+Pycelle,Varys,4.0,4
+Pycelle,Walder Frey,4.0,3
+Pyg,Shagwell,4.0,8
+Pyg,Timeon,4.0,7
+Pyg,Vargo Hoat,4.0,3
+Pypar,Samwell Tarly,4.0,3
+Qhorin Halfhand,Samwell Tarly,4.0,3
+Quellon Greyjoy,Victarion Greyjoy,4.0,4
+Quentyn Martell,Trystane Martell,4.0,3
+Quhuru Mo,Samwell Tarly,4.0,4
+Quhuru Mo,Xhondo,4.0,4
+Qyburn,Stannis Baratheon,4.0,3
+Ralf,Victarion Greyjoy,4.0,4
+Ralf Stonehouse,Victarion Greyjoy,4.0,3
+Randyll Tarly,Samwell Tarly,4.0,4
+Raynard,Torbert,4.0,4
+Renly Baratheon,Robert Baratheon,4.0,5
+Renly Baratheon,Sansa Stark,4.0,3
+Renly Baratheon,Stannis Baratheon,4.0,4
+Rennifer Longwaters,Rugen,4.0,3
+Rhaegar Targaryen,Robert Baratheon,4.0,6
+Rickon Stark,Robb Stark,4.0,5
+Robb Stark,Sansa Stark,4.0,3
+Robert Arryn,Sansa Stark,4.0,8
+Robert Arryn,Terrance Lynderly,4.0,4
+Robert Arryn,Yohn Royce,4.0,4
+Robert Baratheon,Stannis Baratheon,4.0,4
+Robert Baratheon,Taena of Myr,4.0,5
+Robert Baratheon,Tommen Baratheon,4.0,5
+Robert Baratheon,Tyrion Lannister,4.0,6
+Rodrik Harlaw,Sigfryd Harlaw,4.0,3
+Rodrik Harlaw,Victarion Greyjoy,4.0,3
+Roose Bolton,Stannis Baratheon,4.0,5
+Roslin Frey,Walder Frey,4.0,3
+Ryman Frey,Walder Rivers,4.0,5
+Samwell Tarly,Stannis Baratheon,4.0,11
+Samwell Tarly,Theobald,4.0,7
+Samwell Tarly,Xhondo,4.0,18
+Sandor Clegane,Sansa Stark,4.0,3
+Sandor Clegane,Thoros of Myr,4.0,3
+Sandor Clegane,Tickler,4.0,4
+Sandor Clegane,Timeon,4.0,4
+Sandor Clegane,Tyrion Lannister,4.0,3
+Sansa Stark,Tyrion Lannister,4.0,6
+Sansa Stark,Tywin Lannister,4.0,3
+Sansa Stark,Yohn Royce,4.0,3
+Sarella Sand,Tyene Sand,4.0,3
+Shae,Tyrion Lannister,4.0,3
+Shagwell,Timeon,4.0,6
+Shagwell,Zollo,4.0,3
+Stannis Baratheon,Tommen Baratheon,4.0,6
+Stannis Baratheon,Tyrion Lannister,4.0,3
+Stannis Baratheon,Tywin Lannister,4.0,4
+Sylva Santagar,Tyene Sand,4.0,3
+Symond Templeton,Yohn Royce,4.0,4
+Taena of Myr,Tommen Baratheon,4.0,8
+Taena of Myr,Tyrion Lannister,4.0,3
+Talbert Serry,Victarion Greyjoy,4.0,10
+Tommen Baratheon,Tyrion Lannister,4.0,5
+Tommen Baratheon,Tywin Lannister,4.0,6
+Tyrion Lannister,Tywin Lannister,4.0,9
+Tyrion Lannister,Varys,4.0,7

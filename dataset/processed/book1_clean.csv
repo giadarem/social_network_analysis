@@ -1,0 +1,685 @@
+Source,Target,book,weight
+Addam Marbrand,Jaime Lannister,1.0,3
+Addam Marbrand,Tywin Lannister,1.0,6
+Aegon I Targaryen,Daenerys Targaryen,1.0,5
+Aegon I Targaryen,Eddard Stark,1.0,4
+Aemon Targaryen,Alliser Thorne,1.0,4
+Aemon Targaryen,Bowen Marsh,1.0,4
+Aemon Targaryen,Chett,1.0,9
+Aemon Targaryen,Clydas,1.0,5
+Aemon Targaryen,Jeor Mormont,1.0,13
+Aemon Targaryen,Jon Snow,1.0,34
+Aemon Targaryen,Samwell Tarly,1.0,5
+Aerys II Targaryen,Brandon Stark,1.0,4
+Aerys II Targaryen,Eddard Stark,1.0,10
+Aerys II Targaryen,Gerold Hightower,1.0,3
+Aerys II Targaryen,Jaime Lannister,1.0,5
+Aerys II Targaryen,Jon Arryn,1.0,3
+Aerys II Targaryen,Robert Baratheon,1.0,12
+Aggo,Daenerys Targaryen,1.0,11
+Aggo,Drogo,1.0,6
+Aggo,Jhogo,1.0,4
+Aggo,Jorah Mormont,1.0,5
+Aggo,Quaro,1.0,3
+Aggo,Rakharo,1.0,7
+Albett,Halder,1.0,3
+Albett,Jon Snow,1.0,5
+Albett,Rast,1.0,3
+Alliser Thorne,Bowen Marsh,1.0,3
+Alliser Thorne,Grenn,1.0,3
+Alliser Thorne,Halder,1.0,4
+Alliser Thorne,Jeor Mormont,1.0,10
+Alliser Thorne,Jon Snow,1.0,32
+Alliser Thorne,Pypar,1.0,4
+Alliser Thorne,Rast,1.0,5
+Alliser Thorne,Samwell Tarly,1.0,8
+Alliser Thorne,Tyrion Lannister,1.0,7
+Alyn,Eddard Stark,1.0,11
+Alyn,Harwin,1.0,6
+Alyn,Jory Cassel,1.0,8
+Alyn,Robert Baratheon,1.0,4
+Alyn,Tomard,1.0,3
+Arthur Dayne,Gerold Hightower,1.0,4
+Arya Stark,Benjen Stark,1.0,3
+Arya Stark,Bran Stark,1.0,14
+Arya Stark,Catelyn Stark,1.0,5
+Arya Stark,Cersei Lannister,1.0,12
+Arya Stark,Desmond,1.0,3
+Arya Stark,Eddard Stark,1.0,30
+Arya Stark,Ilyn Payne,1.0,5
+Arya Stark,Jeyne Poole,1.0,10
+Arya Stark,Joffrey Baratheon,1.0,39
+Arya Stark,Jon Snow,1.0,37
+Arya Stark,Jory Cassel,1.0,12
+Arya Stark,Meryn Trant,1.0,4
+Arya Stark,Mordane,1.0,39
+Arya Stark,Mycah,1.0,18
+Arya Stark,Myrcella Baratheon,1.0,13
+Arya Stark,Petyr Baelish,1.0,3
+Arya Stark,Rickon Stark,1.0,7
+Arya Stark,Robb Stark,1.0,15
+Arya Stark,Robert Baratheon,1.0,8
+Arya Stark,Rodrik Cassel,1.0,3
+Arya Stark,Sandor Clegane,1.0,7
+Arya Stark,Sansa Stark,1.0,104
+Arya Stark,Syrio Forel,1.0,20
+Arya Stark,Tomard,1.0,6
+Arya Stark,Tommen Baratheon,1.0,5
+Arya Stark,Vayon Poole,1.0,4
+Arya Stark,Yoren,1.0,4
+Arys Oakheart,Cersei Lannister,1.0,3
+Balon Greyjoy,Eddard Stark,1.0,3
+Balon Greyjoy,Robert Baratheon,1.0,4
+Balon Swann,Renly Baratheon,1.0,3
+Balon Swann,Sandor Clegane,1.0,3
+Barristan Selmy,Boros Blount,1.0,3
+Barristan Selmy,Cersei Lannister,1.0,12
+Barristan Selmy,Eddard Stark,1.0,28
+Barristan Selmy,Jaime Lannister,1.0,4
+Barristan Selmy,Joffrey Baratheon,1.0,6
+Barristan Selmy,Jon Arryn,1.0,4
+Barristan Selmy,Meryn Trant,1.0,3
+Barristan Selmy,Petyr Baelish,1.0,7
+Barristan Selmy,Pycelle,1.0,8
+Barristan Selmy,Renly Baratheon,1.0,13
+Barristan Selmy,Robert Baratheon,1.0,40
+Barristan Selmy,Sandor Clegane,1.0,3
+Barristan Selmy,Sansa Stark,1.0,3
+Barristan Selmy,Varys,1.0,9
+Benjen Stark,Bran Stark,1.0,6
+Benjen Stark,Cersei Lannister,1.0,3
+Benjen Stark,Jaremy Rykker,1.0,3
+Benjen Stark,Jeor Mormont,1.0,9
+Benjen Stark,Jon Snow,1.0,41
+Benjen Stark,Luwin,1.0,7
+Benjen Stark,Mance Rayder,1.0,3
+Benjen Stark,Robb Stark,1.0,7
+Benjen Stark,Robert Baratheon,1.0,3
+Benjen Stark,Theon Greyjoy,1.0,4
+Benjen Stark,Tyrion Lannister,1.0,8
+Benjen Stark,Waymar Royce,1.0,3
+Benjen Stark,Yoren,1.0,4
+Beric Dondarrion,Eddard Stark,1.0,3
+Beric Dondarrion,Gregor Clegane,1.0,6
+Beric Dondarrion,Loras Tyrell,1.0,5
+Beric Dondarrion,Robert Baratheon,1.0,5
+Beric Dondarrion,Sansa Stark,1.0,4
+Beric Dondarrion,Thoros of Myr,1.0,5
+Boros Blount,Cersei Lannister,1.0,9
+Boros Blount,Joffrey Baratheon,1.0,3
+Boros Blount,Meryn Trant,1.0,5
+Boros Blount,Sansa Stark,1.0,6
+Bowen Marsh,Jeor Mormont,1.0,8
+Bowen Marsh,Jon Snow,1.0,10
+Bowen Marsh,Samwell Tarly,1.0,3
+Bran Stark,Catelyn Stark,1.0,18
+Bran Stark,Cersei Lannister,1.0,6
+Bran Stark,Eddard Stark,1.0,19
+Bran Stark,Hali,1.0,3
+Bran Stark,Hallis Mollen,1.0,3
+Bran Stark,Hodor,1.0,29
+Bran Stark,Hullen,1.0,3
+Bran Stark,Jeor Mormont,1.0,4
+Bran Stark,Joffrey Baratheon,1.0,3
+Bran Stark,Jon Arryn,1.0,7
+Bran Stark,Jon Snow,1.0,56
+Bran Stark,Jory Cassel,1.0,11
+Bran Stark,Joseth,1.0,4
+Bran Stark,Luwin,1.0,65
+Bran Stark,Nan,1.0,17
+Bran Stark,Osha,1.0,12
+Bran Stark,Petyr Baelish,1.0,3
+Bran Stark,Renly Baratheon,1.0,3
+Bran Stark,Rickard Karstark,1.0,4
+Bran Stark,Rickard Stark,1.0,4
+Bran Stark,Rickon Stark,1.0,32
+Bran Stark,Robb Stark,1.0,112
+Bran Stark,Robert Baratheon,1.0,11
+Bran Stark,Rodrik Cassel,1.0,6
+Bran Stark,Sansa Stark,1.0,10
+Bran Stark,Stiv,1.0,4
+Bran Stark,Theon Greyjoy,1.0,23
+Bran Stark,Tommen Baratheon,1.0,5
+Bran Stark,Tyrion Lannister,1.0,31
+Bran Stark,Yoren,1.0,3
+Brandon Stark,Eddard Stark,1.0,11
+Brandon Stark,Lyanna Stark,1.0,4
+Brandon Stark,Petyr Baelish,1.0,14
+Brandon Stark,Rickard Stark,1.0,3
+Brandon Stark,Robert Baratheon,1.0,5
+Bronn,Catelyn Stark,1.0,6
+Bronn,Chiggen,1.0,8
+Bronn,Marillion,1.0,4
+Bronn,Rodrik Cassel,1.0,4
+Bronn,Shae,1.0,3
+Bronn,Shagga,1.0,3
+Bronn,Tyrion Lannister,1.0,61
+Bronn,Tywin Lannister,1.0,4
+Bronn,Vardis Egen,1.0,11
+Bronn,Willis Wode,1.0,5
+Brynden Tully,Catelyn Stark,1.0,16
+Brynden Tully,Edmure Tully,1.0,3
+Brynden Tully,Hoster Tully,1.0,5
+Brynden Tully,Jaime Lannister,1.0,7
+Brynden Tully,Lysa Arryn,1.0,10
+Brynden Tully,Nestor Royce,1.0,3
+Brynden Tully,Robb Stark,1.0,9
+Brynden Tully,Theon Greyjoy,1.0,6
+Brynden Tully,Tyrion Lannister,1.0,4
+Brynden Tully,Tywin Lannister,1.0,3
+Brynden Tully,Walder Frey,1.0,3
+Catelyn Stark,Cersei Lannister,1.0,12
+Catelyn Stark,Colemon,1.0,3
+Catelyn Stark,Donnel Waynwood,1.0,3
+Catelyn Stark,Eddard Stark,1.0,64
+Catelyn Stark,Edmure Tully,1.0,7
+Catelyn Stark,Eon Hunter,1.0,3
+Catelyn Stark,Hallis Mollen,1.0,10
+Catelyn Stark,Hoster Tully,1.0,6
+Catelyn Stark,Jaime Lannister,1.0,9
+Catelyn Stark,Joffrey Baratheon,1.0,4
+Catelyn Stark,Jon Arryn,1.0,11
+Catelyn Stark,Jon Snow,1.0,14
+Catelyn Stark,Jon Umber,1.0,4
+Catelyn Stark,Luwin,1.0,14
+Catelyn Stark,Lysa Arryn,1.0,33
+Catelyn Stark,Marillion,1.0,6
+Catelyn Stark,Masha Heddle,1.0,5
+Catelyn Stark,Moreo Tumitis,1.0,3
+Catelyn Stark,Mya Stone,1.0,9
+Catelyn Stark,Mychel Redfort,1.0,3
+Catelyn Stark,Nestor Royce,1.0,3
+Catelyn Stark,Petyr Baelish,1.0,22
+Catelyn Stark,Rickard Karstark,1.0,6
+Catelyn Stark,Rickon Stark,1.0,3
+Catelyn Stark,Robb Stark,1.0,49
+Catelyn Stark,Robert Arryn,1.0,3
+Catelyn Stark,Robert Baratheon,1.0,22
+Catelyn Stark,Rodrik Cassel,1.0,25
+Catelyn Stark,Sansa Stark,1.0,9
+Catelyn Stark,Stevron Frey,1.0,5
+Catelyn Stark,Theon Greyjoy,1.0,9
+Catelyn Stark,Tyrion Lannister,1.0,49
+Catelyn Stark,Tytos Blackwood,1.0,4
+Catelyn Stark,Tywin Lannister,1.0,7
+Catelyn Stark,Vardis Egen,1.0,5
+Catelyn Stark,Varys,1.0,10
+Catelyn Stark,Walder Frey,1.0,13
+Catelyn Stark,Wendel Manderly,1.0,3
+Catelyn Stark,Willis Wode,1.0,5
+Cayn,Eddard Stark,1.0,7
+Cayn,Renly Baratheon,1.0,3
+Cayn,Tomard,1.0,6
+Cersei Lannister,Eddard Stark,1.0,69
+Cersei Lannister,Ilyn Payne,1.0,4
+Cersei Lannister,Jaime Lannister,1.0,16
+Cersei Lannister,Janos Slynt,1.0,4
+Cersei Lannister,Joffrey Baratheon,1.0,42
+Cersei Lannister,Jon Arryn,1.0,7
+Cersei Lannister,Jon Snow,1.0,4
+Cersei Lannister,Jory Cassel,1.0,5
+Cersei Lannister,Meryn Trant,1.0,4
+Cersei Lannister,Mordane,1.0,3
+Cersei Lannister,Myrcella Baratheon,1.0,7
+Cersei Lannister,Petyr Baelish,1.0,13
+Cersei Lannister,Pycelle,1.0,9
+Cersei Lannister,Renly Baratheon,1.0,5
+Cersei Lannister,Robert Baratheon,1.0,72
+Cersei Lannister,Sandor Clegane,1.0,5
+Cersei Lannister,Sansa Stark,1.0,29
+Cersei Lannister,Stannis Baratheon,1.0,5
+Cersei Lannister,Tommen Baratheon,1.0,4
+Cersei Lannister,Tyrion Lannister,1.0,27
+Cersei Lannister,Tywin Lannister,1.0,10
+Cersei Lannister,Varys,1.0,19
+Cersei Lannister,Vayon Poole,1.0,4
+Chella,Tyrion Lannister,1.0,5
+Chett,Jon Snow,1.0,4
+Chett,Samwell Tarly,1.0,6
+Chiggen,Tyrion Lannister,1.0,5
+Chiggen,Willis Wode,1.0,3
+Clement Piper,Karyl Vance,1.0,4
+Cohollo,Daenerys Targaryen,1.0,7
+Cohollo,Drogo,1.0,9
+Cohollo,Haggo,1.0,7
+Cohollo,Qotho,1.0,6
+Colemon,Vardis Egen,1.0,4
+Conn,Coratt,1.0,5
+Conn,Shagga,1.0,9
+Conn,Tyrion Lannister,1.0,6
+Daenerys Targaryen,Doreah,1.0,15
+Daenerys Targaryen,Drogo,1.0,101
+Daenerys Targaryen,Eddard Stark,1.0,5
+Daenerys Targaryen,Eroeh,1.0,5
+Daenerys Targaryen,Haggo,1.0,12
+Daenerys Targaryen,Illyrio Mopatis,1.0,24
+Daenerys Targaryen,Irri,1.0,25
+Daenerys Targaryen,Jhiqui,1.0,26
+Daenerys Targaryen,Jhogo,1.0,17
+Daenerys Targaryen,Jorah Mormont,1.0,75
+Daenerys Targaryen,Mirri Maz Duur,1.0,31
+Daenerys Targaryen,Qotho,1.0,18
+Daenerys Targaryen,Quaro,1.0,5
+Daenerys Targaryen,Rakharo,1.0,4
+Daenerys Targaryen,Rhaegar Targaryen,1.0,4
+Daenerys Targaryen,Robert Baratheon,1.0,11
+Daenerys Targaryen,Varys,1.0,5
+Daenerys Targaryen,Viserys Targaryen,1.0,37
+Danwell Frey,Hosteen Frey,1.0,3
+Danwell Frey,Jared Frey,1.0,3
+Danwell Frey,Walder Frey,1.0,3
+Dareon,Jon Snow,1.0,6
+Daryn Hornwood,Eddard Stark,1.0,3
+Daryn Hornwood,Torrhen Karstark,1.0,3
+Desmond,Eddard Stark,1.0,4
+Dolf,Shagga,1.0,7
+Donal Noye,Jon Snow,1.0,7
+Doreah,Drogo,1.0,5
+Doreah,Irri,1.0,14
+Doreah,Jhiqui,1.0,11
+Doreah,Jorah Mormont,1.0,3
+Doreah,Viserys Targaryen,1.0,3
+Drogo,Haggo,1.0,9
+Drogo,Illyrio Mopatis,1.0,16
+Drogo,Irri,1.0,9
+Drogo,Jhiqui,1.0,5
+Drogo,Jhogo,1.0,7
+Drogo,Jommo,1.0,3
+Drogo,Jorah Mormont,1.0,16
+Drogo,Mirri Maz Duur,1.0,12
+Drogo,Ogo,1.0,11
+Drogo,Qotho,1.0,13
+Drogo,Quaro,1.0,3
+Drogo,Rakharo,1.0,4
+Drogo,Rhaego,1.0,5
+Drogo,Robert Baratheon,1.0,3
+Drogo,Viserys Targaryen,1.0,19
+Dywen,Jon Snow,1.0,4
+Eddard Stark,Edmure Tully,1.0,3
+Eddard Stark,Galbart Glover,1.0,4
+Eddard Stark,Gendry,1.0,3
+Eddard Stark,Gerold Hightower,1.0,3
+Eddard Stark,Gregor Clegane,1.0,10
+Eddard Stark,Harwin,1.0,5
+Eddard Stark,High Septon,1.0,4
+Eddard Stark,Howland Reed,1.0,3
+Eddard Stark,Ilyn Payne,1.0,6
+Eddard Stark,Jacks,1.0,4
+Eddard Stark,Jaime Lannister,1.0,27
+Eddard Stark,Janos Slynt,1.0,4
+Eddard Stark,Joffrey Baratheon,1.0,26
+Eddard Stark,Jon Arryn,1.0,47
+Eddard Stark,Jon Snow,1.0,38
+Eddard Stark,Jory Cassel,1.0,32
+Eddard Stark,Joss,1.0,5
+Eddard Stark,Loras Tyrell,1.0,12
+Eddard Stark,Luwin,1.0,16
+Eddard Stark,Lyanna Stark,1.0,19
+Eddard Stark,Lysa Arryn,1.0,12
+Eddard Stark,Marq Piper,1.0,3
+Eddard Stark,Mordane,1.0,11
+Eddard Stark,Mycah,1.0,3
+Eddard Stark,Petyr Baelish,1.0,81
+Eddard Stark,Porther,1.0,4
+Eddard Stark,Pycelle,1.0,33
+Eddard Stark,Raymun Darry,1.0,4
+Eddard Stark,Renly Baratheon,1.0,33
+Eddard Stark,Rhaegar Targaryen,1.0,10
+Eddard Stark,Rickard Karstark,1.0,4
+Eddard Stark,Rickon Stark,1.0,4
+Eddard Stark,Robb Stark,1.0,16
+Eddard Stark,Robert Baratheon,1.0,291
+Eddard Stark,Rodrik Cassel,1.0,7
+Eddard Stark,Sandor Clegane,1.0,10
+Eddard Stark,Sansa Stark,1.0,34
+Eddard Stark,Stannis Baratheon,1.0,18
+Eddard Stark,Syrio Forel,1.0,6
+Eddard Stark,Theon Greyjoy,1.0,5
+Eddard Stark,Tobho Mott,1.0,7
+Eddard Stark,Tomard,1.0,15
+Eddard Stark,Torrhen Karstark,1.0,5
+Eddard Stark,Tregar,1.0,4
+Eddard Stark,Tyrion Lannister,1.0,21
+Eddard Stark,Tywin Lannister,1.0,18
+Eddard Stark,Varly,1.0,4
+Eddard Stark,Varys,1.0,61
+Eddard Stark,Vayon Poole,1.0,12
+Eddard Stark,Wyl,1.0,3
+Eddard Stark,Wylla,1.0,3
+Edmure Tully,Hoster Tully,1.0,7
+Edmure Tully,Jaime Lannister,1.0,4
+Edmure Tully,Karyl Vance,1.0,4
+Edmure Tully,Lysa Arryn,1.0,5
+Edmure Tully,Marq Piper,1.0,3
+Edmure Tully,Petyr Baelish,1.0,4
+Edmure Tully,Robb Stark,1.0,5
+Edmure Tully,Tytos Blackwood,1.0,3
+Eon Hunter,Lysa Arryn,1.0,3
+Eon Hunter,Vardis Egen,1.0,3
+Fogo,Ogo,1.0,4
+Galbart Glover,Jaime Lannister,1.0,3
+Galbart Glover,Jon Umber,1.0,4
+Galbart Glover,Rickard Karstark,1.0,4
+Galbart Glover,Robb Stark,1.0,5
+Galbart Glover,Roose Bolton,1.0,3
+Gared,Jeor Mormont,1.0,4
+Gared,Waymar Royce,1.0,13
+Gared,Will,1.0,12
+Gerold Hightower,Oswell Whent,1.0,3
+Gerold Hightower,Robert Baratheon,1.0,4
+Gregor Clegane,Jaime Lannister,1.0,3
+Gregor Clegane,Loras Tyrell,1.0,10
+Gregor Clegane,Marq Piper,1.0,6
+Gregor Clegane,Petyr Baelish,1.0,3
+Gregor Clegane,Pycelle,1.0,3
+Gregor Clegane,Robert Baratheon,1.0,4
+Gregor Clegane,Sandor Clegane,1.0,11
+Gregor Clegane,Sansa Stark,1.0,5
+Gregor Clegane,Tyrion Lannister,1.0,7
+Gregor Clegane,Tywin Lannister,1.0,6
+Grenn,Halder,1.0,6
+Grenn,Jeor Mormont,1.0,3
+Grenn,Jon Snow,1.0,31
+Grenn,Pypar,1.0,27
+Grenn,Samwell Tarly,1.0,8
+Grenn,Todder,1.0,7
+Gunthor son of Gurn,Tyrion Lannister,1.0,7
+Haggo,Mirri Maz Duur,1.0,3
+Haggo,Qotho,1.0,11
+Haggo,Rakharo,1.0,3
+Halder,Jon Snow,1.0,23
+Halder,Pypar,1.0,8
+Halder,Rast,1.0,3
+Halder,Samwell Tarly,1.0,6
+Halder,Todder,1.0,3
+Hallis Mollen,Luwin,1.0,4
+Hallis Mollen,Robb Stark,1.0,13
+Hallis Mollen,Theon Greyjoy,1.0,7
+Harwin,Hullen,1.0,3
+Harwin,Jory Cassel,1.0,4
+Harys Swyft,Jaime Lannister,1.0,3
+Heward,Jory Cassel,1.0,5
+Heward,Wyl,1.0,3
+High Septon,Joffrey Baratheon,1.0,4
+Hobb,Jon Snow,1.0,5
+Hodor,Luwin,1.0,10
+Hodor,Nan,1.0,8
+Hodor,Robb Stark,1.0,5
+Hosteen Frey,Jared Frey,1.0,3
+Hoster Tully,Lysa Arryn,1.0,3
+Hoster Tully,Robert Baratheon,1.0,3
+Hugh,Jon Arryn,1.0,3
+Hullen,Jory Cassel,1.0,5
+Hullen,Luwin,1.0,3
+Hullen,Robb Stark,1.0,3
+Hullen,Rodrik Cassel,1.0,3
+Illyrio Mopatis,Irri,1.0,3
+Illyrio Mopatis,Jorah Mormont,1.0,7
+Illyrio Mopatis,Robert Baratheon,1.0,6
+Illyrio Mopatis,Viserys Targaryen,1.0,14
+Ilyn Payne,Jeyne Poole,1.0,3
+Ilyn Payne,Joffrey Baratheon,1.0,4
+Ilyn Payne,Loras Tyrell,1.0,3
+Ilyn Payne,Robert Baratheon,1.0,4
+Ilyn Payne,Sansa Stark,1.0,9
+Ilyn Payne,Varys,1.0,5
+Irri,Jhiqui,1.0,14
+Irri,Jhogo,1.0,7
+Irri,Jorah Mormont,1.0,4
+Irri,Viserys Targaryen,1.0,5
+Jafer Flowers,Jaremy Rykker,1.0,3
+Jaime Lannister,Joffrey Baratheon,1.0,12
+Jaime Lannister,Jon Arryn,1.0,5
+Jaime Lannister,Jory Cassel,1.0,4
+Jaime Lannister,Kevan Lannister,1.0,4
+Jaime Lannister,Loras Tyrell,1.0,3
+Jaime Lannister,Lysa Arryn,1.0,6
+Jaime Lannister,Petyr Baelish,1.0,7
+Jaime Lannister,Renly Baratheon,1.0,4
+Jaime Lannister,Rickard Karstark,1.0,3
+Jaime Lannister,Robb Stark,1.0,9
+Jaime Lannister,Robert Baratheon,1.0,24
+Jaime Lannister,Rodrik Cassel,1.0,3
+Jaime Lannister,Sandor Clegane,1.0,12
+Jaime Lannister,Sansa Stark,1.0,3
+Jaime Lannister,Tyrion Lannister,1.0,36
+Jaime Lannister,Tywin Lannister,1.0,16
+Jaime Lannister,Varys,1.0,3
+Jaime Lannister,Wyl,1.0,3
+Janos Slynt,Joffrey Baratheon,1.0,4
+Janos Slynt,Petyr Baelish,1.0,3
+Janos Slynt,Pycelle,1.0,3
+Janos Slynt,Robert Baratheon,1.0,4
+Janos Slynt,Sansa Stark,1.0,3
+Jaremy Rykker,Jeor Mormont,1.0,11
+Jaremy Rykker,Jon Snow,1.0,7
+Jeor Mormont,Jon Snow,1.0,81
+Jeor Mormont,Robert Baratheon,1.0,4
+Jeor Mormont,Samwell Tarly,1.0,8
+Jeor Mormont,Tyrion Lannister,1.0,23
+Jeor Mormont,Yoren,1.0,3
+Jeyne Poole,Loras Tyrell,1.0,4
+Jeyne Poole,Mordane,1.0,7
+Jeyne Poole,Robert Baratheon,1.0,3
+Jeyne Poole,Sansa Stark,1.0,27
+Jhiqui,Jorah Mormont,1.0,4
+Jhogo,Jorah Mormont,1.0,5
+Jhogo,Mirri Maz Duur,1.0,3
+Joffrey Baratheon,Jon Snow,1.0,10
+Joffrey Baratheon,Loras Tyrell,1.0,3
+Joffrey Baratheon,Meryn Trant,1.0,3
+Joffrey Baratheon,Mordane,1.0,9
+Joffrey Baratheon,Mycah,1.0,14
+Joffrey Baratheon,Myrcella Baratheon,1.0,5
+Joffrey Baratheon,Petyr Baelish,1.0,11
+Joffrey Baratheon,Pycelle,1.0,4
+Joffrey Baratheon,Renly Baratheon,1.0,9
+Joffrey Baratheon,Robb Stark,1.0,19
+Joffrey Baratheon,Robert Baratheon,1.0,30
+Joffrey Baratheon,Rodrik Cassel,1.0,9
+Joffrey Baratheon,Sandor Clegane,1.0,24
+Joffrey Baratheon,Sansa Stark,1.0,87
+Joffrey Baratheon,Stannis Baratheon,1.0,7
+Joffrey Baratheon,Tommen Baratheon,1.0,8
+Joffrey Baratheon,Tyrion Lannister,1.0,13
+Joffrey Baratheon,Tywin Lannister,1.0,3
+Joffrey Baratheon,Varys,1.0,7
+Jommo,Ogo,1.0,3
+Jon Arryn,Lysa Arryn,1.0,12
+Jon Arryn,Petyr Baelish,1.0,4
+Jon Arryn,Pycelle,1.0,11
+Jon Arryn,Robert Baratheon,1.0,32
+Jon Arryn,Stannis Baratheon,1.0,13
+Jon Arryn,Tyrion Lannister,1.0,5
+Jon Arryn,Varys,1.0,5
+Jon Snow,Jory Cassel,1.0,3
+Jon Snow,Luwin,1.0,10
+Jon Snow,Matthar,1.0,3
+Jon Snow,Mordane,1.0,4
+Jon Snow,Othor,1.0,5
+Jon Snow,Pypar,1.0,45
+Jon Snow,Rast,1.0,8
+Jon Snow,Rickon Stark,1.0,11
+Jon Snow,Robb Stark,1.0,53
+Jon Snow,Robert Baratheon,1.0,18
+Jon Snow,Rodrik Cassel,1.0,3
+Jon Snow,Samwell Tarly,1.0,81
+Jon Snow,Sansa Stark,1.0,8
+Jon Snow,Theon Greyjoy,1.0,8
+Jon Snow,Todder,1.0,13
+Jon Snow,Tyrion Lannister,1.0,56
+Jon Snow,Yoren,1.0,6
+Jon Umber,Maege Mormont,1.0,5
+Jon Umber,Rickard Karstark,1.0,7
+Jon Umber,Robb Stark,1.0,8
+Jon Umber,Roose Bolton,1.0,3
+Jon Umber,Theon Greyjoy,1.0,5
+Jon Umber,Tywin Lannister,1.0,3
+Jonos Bracken,Tytos Blackwood,1.0,3
+Jorah Mormont,Mirri Maz Duur,1.0,5
+Jorah Mormont,Qotho,1.0,7
+Jorah Mormont,Rhaegar Targaryen,1.0,5
+Jorah Mormont,Robert Baratheon,1.0,3
+Jorah Mormont,Viserys Targaryen,1.0,15
+Jory Cassel,Mordane,1.0,3
+Jory Cassel,Petyr Baelish,1.0,8
+Jory Cassel,Robb Stark,1.0,9
+Jory Cassel,Robert Baratheon,1.0,7
+Jory Cassel,Rodrik Cassel,1.0,5
+Jory Cassel,Sansa Stark,1.0,9
+Jory Cassel,Stannis Baratheon,1.0,3
+Jory Cassel,Theon Greyjoy,1.0,3
+Jory Cassel,Tomard,1.0,5
+Jory Cassel,Vayon Poole,1.0,5
+Jory Cassel,Wyl,1.0,6
+Joseth,Luwin,1.0,3
+Jyck,Morrec,1.0,5
+Jyck,Tyrion Lannister,1.0,6
+Karyl Vance,Marq Piper,1.0,3
+Kevan Lannister,Tyrion Lannister,1.0,15
+Kevan Lannister,Tywin Lannister,1.0,9
+Kurleket,Tyrion Lannister,1.0,5
+Lancel Lannister,Robert Baratheon,1.0,3
+Leo Lefford,Tyrion Lannister,1.0,4
+Loras Tyrell,Mace Tyrell,1.0,3
+Loras Tyrell,Petyr Baelish,1.0,5
+Loras Tyrell,Renly Baratheon,1.0,5
+Loras Tyrell,Robert Baratheon,1.0,4
+Loras Tyrell,Rodrik Cassel,1.0,3
+Loras Tyrell,Sandor Clegane,1.0,4
+Loras Tyrell,Sansa Stark,1.0,14
+Luwin,Nan,1.0,4
+Luwin,Osha,1.0,16
+Luwin,Rickard Karstark,1.0,3
+Luwin,Rickon Stark,1.0,9
+Luwin,Robb Stark,1.0,20
+Luwin,Rodrik Cassel,1.0,3
+Luwin,Theon Greyjoy,1.0,10
+Luwin,Tommen Baratheon,1.0,3
+Luwin,Tyrion Lannister,1.0,10
+Lyanna Stark,Robert Baratheon,1.0,9
+Lyanna Stark,Sansa Stark,1.0,4
+Lyn Corbray,Lysa Arryn,1.0,3
+Lysa Arryn,Petyr Baelish,1.0,4
+Lysa Arryn,Robert Arryn,1.0,8
+Lysa Arryn,Robert Baratheon,1.0,5
+Lysa Arryn,Stannis Baratheon,1.0,4
+Lysa Arryn,Tyrion Lannister,1.0,25
+Lysa Arryn,Vardis Egen,1.0,5
+Mace Tyrell,Paxter Redwyne,1.0,3
+Maege Mormont,Rickard Karstark,1.0,3
+Maegor I Targaryen,Sansa Stark,1.0,4
+Marillion,Rodrik Cassel,1.0,5
+Marillion,Tyrion Lannister,1.0,10
+Marillion,Willis Wode,1.0,4
+Marq Piper,Tywin Lannister,1.0,3
+Meryn Trant,Robert Baratheon,1.0,3
+Meryn Trant,Sandor Clegane,1.0,4
+Meryn Trant,Sansa Stark,1.0,5
+Meryn Trant,Syrio Forel,1.0,5
+Mirri Maz Duur,Qotho,1.0,9
+Mord,Tyrion Lannister,1.0,20
+Mordane,Myrcella Baratheon,1.0,12
+Mordane,Petyr Baelish,1.0,3
+Mordane,Robert Baratheon,1.0,7
+Mordane,Sansa Stark,1.0,43
+Morrec,Tyrion Lannister,1.0,5
+Mycah,Sandor Clegane,1.0,5
+Mycah,Sansa Stark,1.0,10
+Myrcella Baratheon,Robert Baratheon,1.0,3
+Myrcella Baratheon,Sansa Stark,1.0,8
+Myrcella Baratheon,Tommen Baratheon,1.0,6
+Nan,Robb Stark,1.0,4
+Osha,Robb Stark,1.0,3
+Petyr Baelish,Pycelle,1.0,14
+Petyr Baelish,Renly Baratheon,1.0,12
+Petyr Baelish,Robert Baratheon,1.0,30
+Petyr Baelish,Rodrik Cassel,1.0,7
+Petyr Baelish,Sandor Clegane,1.0,3
+Petyr Baelish,Sansa Stark,1.0,8
+Petyr Baelish,Tomard,1.0,4
+Petyr Baelish,Tyrion Lannister,1.0,11
+Petyr Baelish,Varys,1.0,29
+Pycelle,Renly Baratheon,1.0,7
+Pycelle,Robert Baratheon,1.0,26
+Pycelle,Sansa Stark,1.0,8
+Pycelle,Stannis Baratheon,1.0,3
+Pycelle,Tywin Lannister,1.0,4
+Pycelle,Varys,1.0,17
+Pypar,Rast,1.0,4
+Pypar,Samwell Tarly,1.0,11
+Pypar,Todder,1.0,8
+Qotho,Quaro,1.0,4
+Quaro,Rakharo,1.0,6
+Randyll Tarly,Samwell Tarly,1.0,5
+Rast,Samwell Tarly,1.0,3
+Raymun Darry,Robert Baratheon,1.0,8
+Renly Baratheon,Robb Stark,1.0,3
+Renly Baratheon,Robert Baratheon,1.0,42
+Renly Baratheon,Sandor Clegane,1.0,7
+Renly Baratheon,Sansa Stark,1.0,5
+Renly Baratheon,Stannis Baratheon,1.0,19
+Renly Baratheon,Tyrion Lannister,1.0,4
+Renly Baratheon,Varys,1.0,9
+Rhaegar Targaryen,Robert Baratheon,1.0,22
+Rhaegar Targaryen,Sansa Stark,1.0,3
+Rhaegar Targaryen,Tywin Lannister,1.0,4
+Rhaegar Targaryen,Viserys Targaryen,1.0,5
+Rickard Karstark,Robb Stark,1.0,9
+Rickard Karstark,Roose Bolton,1.0,3
+Rickon Stark,Robb Stark,1.0,20
+Rickon Stark,Sansa Stark,1.0,8
+Rickon Stark,Tyrion Lannister,1.0,4
+Robb Stark,Robert Baratheon,1.0,6
+Robb Stark,Rodrik Cassel,1.0,15
+Robb Stark,Roose Bolton,1.0,6
+Robb Stark,Samwell Tarly,1.0,4
+Robb Stark,Sansa Stark,1.0,13
+Robb Stark,Stiv,1.0,3
+Robb Stark,Theon Greyjoy,1.0,37
+Robb Stark,Torrhen Karstark,1.0,3
+Robb Stark,Tyrion Lannister,1.0,11
+Robb Stark,Tywin Lannister,1.0,9
+Robb Stark,Walder Frey,1.0,7
+Robb Stark,Wendel Manderly,1.0,3
+Robb Stark,Yoren,1.0,3
+Robert Arryn,Tyrion Lannister,1.0,9
+Robert Baratheon,Sandor Clegane,1.0,9
+Robert Baratheon,Sansa Stark,1.0,26
+Robert Baratheon,Stannis Baratheon,1.0,21
+Robert Baratheon,Tommen Baratheon,1.0,3
+Robert Baratheon,Tyrion Lannister,1.0,18
+Robert Baratheon,Tywin Lannister,1.0,13
+Robert Baratheon,Varys,1.0,36
+Robert Baratheon,Vayon Poole,1.0,3
+Robert Baratheon,Viserys Targaryen,1.0,7
+Rodrik Cassel,Theon Greyjoy,1.0,6
+Rodrik Cassel,Tyrion Lannister,1.0,10
+Rodrik Cassel,Willis Wode,1.0,7
+Roose Bolton,Tywin Lannister,1.0,4
+Sandor Clegane,Sansa Stark,1.0,23
+Sandor Clegane,Tyrion Lannister,1.0,5
+Sansa Stark,Stannis Baratheon,1.0,3
+Sansa Stark,Tomard,1.0,3
+Sansa Stark,Tyrion Lannister,1.0,3
+Sansa Stark,Varys,1.0,4
+Shae,Tyrion Lannister,1.0,12
+Shagga,Timett,1.0,4
+Shagga,Tyrion Lannister,1.0,17
+Shagga,Ulf son of Umar,1.0,4
+Stannis Baratheon,Tywin Lannister,1.0,4
+Stannis Baratheon,Varys,1.0,5
+Stevron Frey,Walder Frey,1.0,3
+Theon Greyjoy,Tyrion Lannister,1.0,3
+Theon Greyjoy,Tywin Lannister,1.0,3
+Theon Greyjoy,Walder Frey,1.0,4
+Timett,Tyrion Lannister,1.0,3
+Tommen Baratheon,Tyrion Lannister,1.0,3
+Tyrion Lannister,Tywin Lannister,1.0,40
+Tyrion Lannister,Vardis Egen,1.0,9
+Tyrion Lannister,Varys,1.0,3
+Tyrion Lannister,Willis Wode,1.0,4
+Tyrion Lannister,Yoren,1.0,10
+Tywin Lannister,Varys,1.0,4
+Tywin Lannister,Walder Frey,1.0,8
+Waymar Royce,Will,1.0,18
